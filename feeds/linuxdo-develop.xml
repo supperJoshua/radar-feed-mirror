@@ -1,0 +1,610 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:discourse="http://www.discourse.org/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>开发调优 - LINUX DO</title>
+    <link>https://linux.do/c/develop/4</link>
+    <description>Topics in the &#39;开发调优&#39; category 此版块包含开发、测试、调试、部署、优化、安全等方面的内容。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://linux.do/c/develop/4.rss" rel="self" type="application/rss+xml" />
+    <atom:link href="https://linux.do/c/develop/4.md" rel="alternate" type="text/markdown" />
+      <lastBuildDate>Thu, 03 Dec 2026 09:19:50 +0000</lastBuildDate>
+        <item>
+          <title>一键制作解压音乐视频</title>
+          <dc:creator><![CDATA[Gorden Sun]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <h4><a name="p-25609993-h-1" class="anchor" href="https://linux.do#p-25609993-h-1" aria-label="标题链接"></a><strong>本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：</strong></h4>
+<ul>
+<li>
+<p><strong>我的帖子已经打上 <a href="https://linux.do/tag/2234-tag/2234">开源推广</a> 标签：</strong> 是</p>
+</li>
+<li>
+<p><strong>我的开源项目完整开源，无未开源部分：</strong> 是</p>
+</li>
+<li>
+<p><strong>我的开源项目已链接认可 LINUX DO 社区：</strong> 是</p>
+</li>
+<li>
+<p><strong>我帖子内的项目介绍，AI生成、润色内容部分已截图发出：</strong> 是</p>
+</li>
+<li>
+<p><strong>以上选择我承诺是永久有效的，接受社区和佬友监督：</strong> 是</p>
+</li>
+</ul>
+<p><em>以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出</em></p>
+<p>使用我这个技能，可以一键生成小球坠落的视频。效果如视频：</p>
+<iframe src="https://player.bilibili.com/player.html?isOutside=true&amp;aid=117721127719318&amp;bvid=BV1XAkkzbEj7&amp;cid=44129717486&amp;p=1" frameborder="no" allowfullscreen="true"></iframe>
+<p>基本任意模型都能用，实测DeepSeek 1017效果很好。为了兼容能力弱的模型，缩减了发散性，更多的是提供预设内容让模型选择而不是现场发挥。</p>
+<p>使用方法见仓库，让你的Agent操作即可。</p>
+<p>GitHub链接： <a href="https://github.com/GordenSun/marble-drop-mv" class="inline-onebox" rel="noopener nofollow ugc">GitHub - GordenSun/marble-drop-mv: 小球坠落视频通用版：一条命令把一首歌做成小球沿墙弹跳下落的卡点 MV（人声逐字卡点、真实歌词上墙、按歌词配道具和贴纸、首尾无缝循环）。不需要语音识别和图片模型。 · GitHub</a></p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://linux.do/t/topic/3294578">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294578</link>
+          <pubDate>Thu, 03 Dec 2026 09:19:50 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294578</guid>
+          <source url="https://linux.do/t/topic/3294578.rss">一键制作解压音乐视频</source>
+        </item>
+        <item>
+          <title>求：codex移动项目文件路径并且保持对话记录的方法</title>
+          <dc:creator><![CDATA[01lin]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>一开始项目文件夹在c盘，现在长期开发导致c盘空间不够，有没有移动项目文件路径并且可以保持codex对话记录的方法呢 <img src="https://cdn.ldstatic.com/images/emoji/twemoji/sweat_smile.png?v=16" title=":sweat_smile:" class="emoji" alt=":sweat_smile:" loading="lazy" width="20" height="20"></p>
+            <p><small>2 posts - 2 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294560">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294560</link>
+          <pubDate>Thu, 03 Dec 2026 09:17:38 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294560</guid>
+          <source url="https://linux.do/t/topic/3294560.rss">求：codex移动项目文件路径并且保持对话记录的方法</source>
+        </item>
+        <item>
+          <title>原计划要不续订gpt 20x，全力gemini 和claude， 今天这情况</title>
+          <dc:creator><![CDATA[approachai]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>gemini掉了  原来计划要稍微调整了</p>
+<p>gpt通知我7号再不续费就掉号了</p>
+<ul>
+<li>我还有四天时间缓冲区，要不永久放弃gpt， 要不订阅个gpt 5x。</li>
+<li>gemini还得想个稳妥渠道</li>
+<li>claude pro也要提上日程了</li>
+</ul>
+            <p><small>3 posts - 2 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294520">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294520</link>
+          <pubDate>Thu, 03 Dec 2026 09:13:42 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294520</guid>
+          <source url="https://linux.do/t/topic/3294520.rss">原计划要不续订gpt 20x，全力gemini 和claude， 今天这情况</source>
+        </item>
+        <item>
+          <title>领到了qoder的鸡蛋</title>
+          <dc:creator><![CDATA[小兔子]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/a/c/8/ac8165533645439d98026910d9ba67073556f12c.png" data-download-href="/uploads/short-url/oC3lXk0FcWftO90iIs6qOai7oYs.png?dl=1" title="1bc1b1edd86eb3d5dd7adc99cfbfccbf" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/a/c/8/ac8165533645439d98026910d9ba67073556f12c_2_690x250.png" alt="1bc1b1edd86eb3d5dd7adc99cfbfccbf" data-base62-sha1="oC3lXk0FcWftO90iIs6qOai7oYs" width="690" height="250" srcset="https://cdn3.ldstatic.com/optimized/4X/a/c/8/ac8165533645439d98026910d9ba67073556f12c_2_690x250.png, https://cdn3.ldstatic.com/optimized/4X/a/c/8/ac8165533645439d98026910d9ba67073556f12c_2_1035x375.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/a/c/8/ac8165533645439d98026910d9ba67073556f12c_2_1380x500.png 2x" data-dominant-color="FBFBFB"></a></div><br>
+两万积分的SOTA模型，模型指纹测到是gpt6.1，还以为会是fable <img src="https://cdn.ldstatic.com/images/emoji/twemoji/kissing_face.png?v=16" title=":kissing_face:" class="emoji" alt=":kissing_face:" loading="lazy" width="20" height="20"><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/f/8/8/f881c1b34dacc7471e1e462638f1526bc8146791.png" data-download-href="/uploads/short-url/zsopJeXNZHYx8YxmpcWC23A8RaN.png?dl=1" title="8921609745684b3663c821ba629d71b2" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/f/8/8/f881c1b34dacc7471e1e462638f1526bc8146791_2_690x195.png" alt="8921609745684b3663c821ba629d71b2" data-base62-sha1="zsopJeXNZHYx8YxmpcWC23A8RaN" width="690" height="195" srcset="https://cdn3.ldstatic.com/optimized/4X/f/8/8/f881c1b34dacc7471e1e462638f1526bc8146791_2_690x195.png, https://cdn3.ldstatic.com/optimized/4X/f/8/8/f881c1b34dacc7471e1e462638f1526bc8146791_2_1035x292.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/f/8/8/f881c1b34dacc7471e1e462638f1526bc8146791_2_1380x390.png 2x" data-dominant-color="1B1A1B"></a></div><p></p>
+<p>问了三个指纹测试问题花了二百点</p>
+            <p><small>2 posts - 2 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294510">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294510</link>
+          <pubDate>Thu, 03 Dec 2026 09:12:53 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294510</guid>
+          <source url="https://linux.do/t/topic/3294510.rss">领到了qoder的鸡蛋</source>
+        </item>
+        <item>
+          <title>佬们,Codex最适合编程的模型是哪个</title>
+          <dc:creator><![CDATA[Yuki_Wan]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>刚开了pro，用6.2感觉又蠢又慢，佬们都用的什么啊</p>
+            <p><small>6 posts - 5 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294491">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294491</link>
+          <pubDate>Thu, 03 Dec 2026 09:11:09 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294491</guid>
+          <source url="https://linux.do/t/topic/3294491.rss">佬们,Codex最适合编程的模型是哪个</source>
+        </item>
+        <item>
+          <title>3000里拉打算开claude pro</title>
+          <dc:creator><![CDATA[L1AN9]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p><img src="https://cdn.ldstatic.com/images/emoji/twemoji/melting_face.png?v=16" title=":melting_face:" class="emoji" alt=":melting_face:" loading="lazy" width="20" height="20"> 打算原地上车，被罚站72H了，到时候也不能上了吧，留着3000里拉也不知道干啥了，到时候打算开一个claude玩玩，挂在GCP的机子上，是不是比本地用要好一点？</p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/4/e/4/4e47520e0d0e3da4ba58cfe41f296303001e8d90.png" data-download-href="/uploads/short-url/bau2RFkh9CfBm3djvn1jJxdPaY8.png?dl=1" title="584e4660080ddef843588e8c3e37c366" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/4/e/4/4e47520e0d0e3da4ba58cfe41f296303001e8d90_2_230x500.png" alt="584e4660080ddef843588e8c3e37c366" data-base62-sha1="bau2RFkh9CfBm3djvn1jJxdPaY8" width="230" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/4/e/4/4e47520e0d0e3da4ba58cfe41f296303001e8d90_2_230x500.png, https://cdn3.ldstatic.com/optimized/4X/4/e/4/4e47520e0d0e3da4ba58cfe41f296303001e8d90_2_345x750.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/4/e/4/4e47520e0d0e3da4ba58cfe41f296303001e8d90_2_460x1000.png 2x" data-dominant-color="1D1D1D"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/5/3/a/53a5776517df29c4bb34b4a88bd39bc5f74830a6.jpeg" data-download-href="/uploads/short-url/bVY8GIsZWoaLJ3wxkjMh4KK9kFg.jpeg?dl=1" title="17a1c0d3d414ad759cc4f7a5b1c0d685_720" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/5/3/a/53a5776517df29c4bb34b4a88bd39bc5f74830a6_2_230x500.jpeg" alt="17a1c0d3d414ad759cc4f7a5b1c0d685_720" data-base62-sha1="bVY8GIsZWoaLJ3wxkjMh4KK9kFg" width="230" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/5/3/a/53a5776517df29c4bb34b4a88bd39bc5f74830a6_2_230x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/5/3/a/53a5776517df29c4bb34b4a88bd39bc5f74830a6_2_345x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/5/3/a/53a5776517df29c4bb34b4a88bd39bc5f74830a6_2_460x1000.jpeg 2x" data-dominant-color="101011"></a></div><p></p>
+            <p><small>3 posts - 2 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294490">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294490</link>
+          <pubDate>Thu, 03 Dec 2026 09:10:56 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294490</guid>
+          <source url="https://linux.do/t/topic/3294490.rss">3000里拉打算开claude pro</source>
+        </item>
+        <item>
+          <title>刷课求大佬推荐</title>
+          <dc:creator><![CDATA[jingwenwen]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>求大佬推荐一下GitHub里面刷卡的开源项目，佬友们帮帮期末了</p>
+            <p><small>10 posts - 4 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294469">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294469</link>
+          <pubDate>Thu, 03 Dec 2026 09:09:00 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294469</guid>
+          <source url="https://linux.do/t/topic/3294469.rss">刷课求大佬推荐</source>
+        </item>
+        <item>
+          <title>see all plan的土区20X掉了，苹果余额还能做什么？</title>
+          <dc:creator><![CDATA[肥鱼之大一锅炖不下]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>好消息是，我的订阅周期是5号，还没扣款，所以还不用申请退款。坏消息是，我30号的时候提前充进去了<br>
+然后现在两个苹果ID，一个里面₺2,706.67，另一个里面₺3,339.11<br>
+拿着苹果余额四处茫然<br>
+<a href="https://linux.do/t/topic/3149243">苹果礼品卡充值的土耳其里拉余额还能做什么？ - 开发调优 - LINUX DO</a><br>
+之前也问过类似的问题，但是没找到渠道啊。那钱现在还在我账户余额里躺着呢，然后今天大批量掉这么多，有没有其他的佬，有更好的办法？</p>
+            <p><small>8 posts - 8 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294436">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294436</link>
+          <pubDate>Thu, 03 Dec 2026 09:06:18 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294436</guid>
+          <source url="https://linux.do/t/topic/3294436.rss">see all plan的土区20X掉了，苹果余额还能做什么？</source>
+        </item>
+        <item>
+          <title>做了一个流程图小工具GraphSmith：画图导出 LangGraph 代码，也能反向读代码</title>
+          <dc:creator><![CDATA[Wilbur]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <h4><a name="p-25608993-h-1" class="anchor" href="https://linux.do#p-25608993-h-1" aria-label="标题链接"></a>本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：</h4>
+<ul>
+<li><strong>我的帖子已经打上 <a class="hashtag-cooked" href="https://linux.do/tag/2234-tag/2234" data-type="tag" data-slug="开源推广" data-id="2234" data-style-type="icon" data-icon="tag"><span class="hashtag-icon-placeholder"><svg class="fa d-icon d-icon-square-full svg-icon svg-node"><use href="#square-full"></use></svg></span><span>开源推广</span></a> 标签：</strong> 是</li>
+<li><strong>我的开源项目完整开源，无未开源部分：</strong> 是</li>
+<li><strong>我的开源项目已链接认可 LINUX DO 社区：</strong> 是</li>
+<li><strong>我帖子内的项目介绍，AI生成、润色内容部分已截图发出：</strong> 是</li>
+<li><strong>以上选择我承诺是永久有效的，接受社区和佬友监督：</strong> 是</li>
+</ul>
+<p><em>以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出</em></p>
+<hr>
+<p>这个项目可以在你接手别人LangGraph项目的时候，可以导入LangGraph代码生成流程图等等，来让你理清楚业务逻辑。</p>
+<p>也可以自然语言生成流程图，比如导入项目的md文档，也可以生成流程图，可以自己配模型</p>
+<p>是纯前端的，浏览器里可以拖拽流程图，能导出来compile的LangGraph代码。<br>
+也能LangGraph代码粘贴，生成流程图（不执行代码）<br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/d/1/7/d178f7b12eef0d4156ee9155cafbb2748ca7e2a8.jpeg" data-download-href="/uploads/short-url/tT4XI9p0vjwTZSWx06RXyEPCQbK.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/d/1/7/d178f7b12eef0d4156ee9155cafbb2748ca7e2a8_2_690x431.jpeg" alt="image" data-base62-sha1="tT4XI9p0vjwTZSWx06RXyEPCQbK" width="690" height="431" srcset="https://cdn3.ldstatic.com/optimized/4X/d/1/7/d178f7b12eef0d4156ee9155cafbb2748ca7e2a8_2_690x431.jpeg, https://cdn3.ldstatic.com/optimized/4X/d/1/7/d178f7b12eef0d4156ee9155cafbb2748ca7e2a8_2_1035x646.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/d/1/7/d178f7b12eef0d4156ee9155cafbb2748ca7e2a8_2_1380x862.jpeg 2x" data-dominant-color="0F0F10"></a></div><p></p>
+<p>支持条件边，子流程，状态图，ER图（也可以转sql建表）。</p>
+<p>可以链接ollama，llm studio，任意openai接口，用提示词生成底稿。</p>
+<p>没后端和账号，数据只存在浏览器里，不经过中转。<br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/9/a/5/9a518f73db6d44f603a2461568d022b97e55e719.jpeg" data-download-href="/uploads/short-url/m1agUkkaqX6KhIuo8j80mKXODeV.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/9/a/5/9a518f73db6d44f603a2461568d022b97e55e719_2_690x431.jpeg" alt="image" data-base62-sha1="m1agUkkaqX6KhIuo8j80mKXODeV" width="690" height="431" srcset="https://cdn3.ldstatic.com/optimized/4X/9/a/5/9a518f73db6d44f603a2461568d022b97e55e719_2_690x431.jpeg, https://cdn3.ldstatic.com/optimized/4X/9/a/5/9a518f73db6d44f603a2461568d022b97e55e719_2_1035x646.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/9/a/5/9a518f73db6d44f603a2461568d022b97e55e719_2_1380x862.jpeg 2x" data-dominant-color="121315"></a></div><p></p>
+<p>这个是一个设计工具和导出代码脚手架的项目，导出来的节点函数还是需要TODO的，也不能再页面里运行流程。</p>
+<p>项目地址：<br>
+github：<a href="https://github.com/2119065647-a11y/GraphSmith" class="inline-onebox" rel="noopener nofollow ugc">GitHub - 2119065647-a11y/GraphSmith · GitHub</a><br>
+gitee：<a href="https://gitee.com/wang-longwei777/graph-smith" class="inline-onebox" rel="noopener nofollow ugc">super-long/GraphSmith</a></p>
+<p>欢迎提意见和 Issue</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://linux.do/t/topic/3294420">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294420</link>
+          <pubDate>Thu, 03 Dec 2026 09:04:29 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294420</guid>
+          <source url="https://linux.do/t/topic/3294420.rss">做了一个流程图小工具GraphSmith：画图导出 LangGraph 代码，也能反向读代码</source>
+        </item>
+        <item>
+          <title>minimax M4测试中，案例效果好于opus 5.5，股价拉升23%</title>
+          <dc:creator><![CDATA[Xiwis Homed]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/8/0/8807da4fae379cd5f515ac2329117b0fa838fa57.jpeg" data-download-href="/uploads/short-url/jpnL9hVsyCRGPRjuKAIkIMXPaFF.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/8/8/0/8807da4fae379cd5f515ac2329117b0fa838fa57_2_449x500.jpeg" alt="image" data-base62-sha1="jpnL9hVsyCRGPRjuKAIkIMXPaFF" width="449" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/8/8/0/8807da4fae379cd5f515ac2329117b0fa838fa57_2_449x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/8/8/0/8807da4fae379cd5f515ac2329117b0fa838fa57_2_673x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/8/8/0/8807da4fae379cd5f515ac2329117b0fa838fa57_2_898x1000.jpeg 2x" data-dominant-color="AC5750"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/3/2/7/32794e834d0bc0261e9cb2ebad4bcfa3977a5582.jpeg" data-download-href="/uploads/short-url/7cvLRdAHNxMkcHBtGJMafkznnLc.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/3/2/7/32794e834d0bc0261e9cb2ebad4bcfa3977a5582_2_547x499.jpeg" alt="image" data-base62-sha1="7cvLRdAHNxMkcHBtGJMafkznnLc" width="547" height="499" srcset="https://cdn3.ldstatic.com/optimized/4X/3/2/7/32794e834d0bc0261e9cb2ebad4bcfa3977a5582_2_547x499.jpeg, https://cdn3.ldstatic.com/optimized/4X/3/2/7/32794e834d0bc0261e9cb2ebad4bcfa3977a5582_2_820x748.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/3/2/7/32794e834d0bc0261e9cb2ebad4bcfa3977a5582.jpeg 2x" data-dominant-color="7E8086"></a></div><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/a/4/8a4469765a1ed91b5de045f1a29b02f8f4042dcf.jpeg" data-download-href="/uploads/short-url/jJasHi3dKDuKqw14ix0WMqlKyf5.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/8/a/4/8a4469765a1ed91b5de045f1a29b02f8f4042dcf_2_483x500.jpeg" alt="image" data-base62-sha1="jJasHi3dKDuKqw14ix0WMqlKyf5" width="483" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/8/a/4/8a4469765a1ed91b5de045f1a29b02f8f4042dcf_2_483x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/8/a/4/8a4469765a1ed91b5de045f1a29b02f8f4042dcf_2_724x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/8/a/4/8a4469765a1ed91b5de045f1a29b02f8f4042dcf_2_966x1000.jpeg 2x" data-dominant-color="F1F1F3"></a></div><p></p>
+<p>x上很多人发了案例，如果是真的没和k3.1一样用tripo作弊的情况下，效果非常惊艳</p>
+            <p><small>3 posts - 3 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294397">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294397</link>
+          <pubDate>Thu, 03 Dec 2026 09:02:01 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294397</guid>
+          <source url="https://linux.do/t/topic/3294397.rss">minimax M4测试中，案例效果好于opus 5.5，股价拉升23%</source>
+        </item>
+        <item>
+          <title>Plus可以用dot了！</title>
+          <dc:creator><![CDATA[狐狐漱漱]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>居然可以用dot了吗<br>
+是什么时候开始的？<br>
+我才看见聊天栏上面有一个dot  ٩(^ᗜ^ )و ´-</p>
+            <p><small>10 posts - 9 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294381">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294381</link>
+          <pubDate>Thu, 03 Dec 2026 08:59:37 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294381</guid>
+          <source url="https://linux.do/t/topic/3294381.rss">Plus可以用dot了！</source>
+        </item>
+        <item>
+          <title>非sku 3折ios土区还有活着的吗</title>
+          <dc:creator><![CDATA[陈超]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>我是账号被封了，今天续费 没续上，好急啊，不知道号还能不能解，解了还能不能续上也是问题</p>
+            <p><small>6 posts - 6 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294363">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294363</link>
+          <pubDate>Thu, 03 Dec 2026 08:58:05 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294363</guid>
+          <source url="https://linux.do/t/topic/3294363.rss">非sku 3折ios土区还有活着的吗</source>
+        </item>
+        <item>
+          <title>分享我撬开oracle龟壳的经历</title>
+          <dc:creator><![CDATA[BeautyAppear]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>前面半年经历了无数次ABC已经放弃了（gmail,outlook,163,中英姓名地址，校验完信用卡等1分钟等），但是近期据说oracle龟壳松动，于是11月30日，开无痕无代理，姓名地址那些就用拼音替代，QQ邮箱+国内手机号+招行全币种，区域选的日本大阪（很久之前做功课开了好多vultr实例测东京、大阪，据说东京难开，大阪容易开一点，vultr大阪也还算稳定），信用卡校验完马上点开始试用，破天荒的开了，激动的心颤抖的手，准备开个2C12G 150G，正准备开香槟，弹出“Out of host capacity”，浇了一盆冷水。行吧，不就是没机器了吗，那我等呗，突然灵机一动，不都说他们是脚本抢的吗，他们都可以我为啥不能开脚本，于是喊GPT写了个定时脚本开机器，10-20分钟随机开（时间不要太短，很容易429限流，就10-20分钟之间随机，就讲究一个玄学。）。怀着忐忑的心情又等了两天，不对啊，都尝试了200次有余了还是没得，看到一篇帖子<a href="https://linux.do/t/topic/3160315">https://linux.do/t/topic/3160315</a> 有评论说刚注册成功立马升级PAYG(Pay As You Go)，立马就有开机器成功了，好家伙，oracle你行。可能是一鼓作气，再而衰，三而竭？如果不一鼓作气后续还是可能会弹出ABC。我心想，注意点别乱开机器、设置秘钥、密码复杂一些，应该不至于被oracle反薅吧？于是乎又怀着忐忑的心情开通PAYG,上面又显示“Your upgrade is in progress. You will receive an email confirmation when your upgrade is completed<br>
+”我等呀等，过了几分钟还是这个状态，又来L站看看，有人说慢的有人等了一个月，这么倒霉的事不会轮到我吧，不能够吧 <img src="https://cdn.ldstatic.com/images/emoji/twemoji/joy.png?v=16" title=":joy:" class="emoji" alt=":joy:" loading="lazy" width="20" height="20">好在经历了不是很漫长的等待，半个小时就给我通过了，oh yeah。接下来就是见证奇迹（玄学的）时候，2C12G我来啦</p>
+<p>oracle: Out of host capacity</p>
+<p>我：囧</p>
+<p>我：淡定、谨慎，那我就1C6G 50G硬盘吧，拿来吧你</p>
+<p>oracle：恭喜您获得免费1C6G 50G 大阪vps一枚！</p>
+<p>我：太爱你了大善人oracle</p>
+<p>…</p>
+<p>所以说开oracle真的是挺玄乎的，有点抽奖的意思了。后来就是慢慢的先把硬盘加到150G,等待原地升级到2C12G了（还是改脚本，30-60分钟扫一遍），没想到半夜4点就升级成功了，早上一觉醒来看到升级成功的信息有些梦幻，确定后人都精神不少，所谓人逢喜事精神爽说的就是这样吧。<br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/9/9/9/999fc0b9241e039047882594e736633afc929a3f.png" data-download-href="/uploads/short-url/lV1jX6zJNPLWRT4TjAKZks4CofJ.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/9/9/9/999fc0b9241e039047882594e736633afc929a3f.png" alt="image" data-base62-sha1="lV1jX6zJNPLWRT4TjAKZks4CofJ" width="690" height="497" data-dominant-color="ECECEC"></a></div><p></p>
+            <p><small>9 posts - 5 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294361">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294361</link>
+          <pubDate>Thu, 03 Dec 2026 08:57:59 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294361</guid>
+          <source url="https://linux.do/t/topic/3294361.rss">分享我撬开oracle龟壳的经历</source>
+        </item>
+        <item>
+          <title>神了，MiniMax M4 Max 网页直出万花筒</title>
+          <dc:creator><![CDATA[洪哥]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>提示词就是一句话，耗时57分钟完成：</p>
+<blockquote>
+<p>开发一个网页版的万花筒，使用gpu渲染技术，支持更换不同的万花筒，并透过万花筒观看，可以控制万花筒</p>
+</blockquote>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/a/f/4/af42cceb4f022d40a339cf036628734ec2eb18c1.jpeg" data-download-href="/uploads/short-url/p0qFX6qRW6qH79RsYCETdgZhyG5.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/a/f/4/af42cceb4f022d40a339cf036628734ec2eb18c1_2_690x327.jpeg" alt="image" data-base62-sha1="p0qFX6qRW6qH79RsYCETdgZhyG5" width="690" height="327" srcset="https://cdn3.ldstatic.com/optimized/4X/a/f/4/af42cceb4f022d40a339cf036628734ec2eb18c1_2_690x327.jpeg, https://cdn3.ldstatic.com/optimized/4X/a/f/4/af42cceb4f022d40a339cf036628734ec2eb18c1_2_1035x490.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/a/f/4/af42cceb4f022d40a339cf036628734ec2eb18c1_2_1380x654.jpeg 2x" data-dominant-color="989799"></a></div><p></p>
+<p>之前也用glm-5.4 和 gpt-6.2-astra 的最高思考跑过，都不尽人意，也就没公开分享。这次的直出效果，个人认为算很好了，我把单文件丢上来，大家可以直接玩。</p>
+<p><a class="attachment" href="https://linux.do/uploads/short-url/8bKXctdwQO0BxRG5jEh86Nm6kIQ.zip">kaleidoscope-minimax-m4-max.zip</a> (24.5 KB)</p>
+            <p><small>10 posts - 9 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294357">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294357</link>
+          <pubDate>Thu, 03 Dec 2026 08:57:31 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294357</guid>
+          <source url="https://linux.do/t/topic/3294357.rss">神了，MiniMax M4 Max 网页直出万花筒</source>
+        </item>
+        <item>
+          <title>求gemini破甲</title>
+          <dc:creator><![CDATA[rasin]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>有没有什么gemini 4 neon 破甲的办法啊。</p>
+            <p><small>10 posts - 7 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294354">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294354</link>
+          <pubDate>Thu, 03 Dec 2026 08:57:25 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294354</guid>
+          <source url="https://linux.do/t/topic/3294354.rss">求gemini破甲</source>
+        </item>
+        <item>
+          <title>google ultra 20x掉了 好难受 还有便宜的渠道么</title>
+          <dc:creator><![CDATA[tiger12110]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>现在打开就是200刀了 正价购买好贵啊!</p>
+            <p><small>6 posts - 6 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294348">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294348</link>
+          <pubDate>Thu, 03 Dec 2026 08:57:04 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294348</guid>
+          <source url="https://linux.do/t/topic/3294348.rss">google ultra 20x掉了 好难受 还有便宜的渠道么</source>
+        </item>
+        <item>
+          <title>拉完了gpt</title>
+          <dc:creator><![CDATA[Geo]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p><strong>Claude 与谷歌 200 美元 AI 订阅等效 API 价值均超 1 万美元</strong></p>
+<p>SemiAnalysis 测算，按官方 API 标价，月费 200 美元的 Claude Ultra 使用 Opus 5.5 时月度额度值 11,726 美元，是月费的 58.6 倍；谷歌 AI Ultra(20x)使用 Gemini 4 Neon 时值 10,436 美元，是月费的 52.2 倍。同价位的 ChatGPT Pro 200 使用 GPT-6.2 Sol 时为 4,484 美元，是月费的 22.4 倍。</p>
+<p>高倍数仅适用于各家主力模型，切换到顶级旗舰模型后额度会大幅缩水。Claude Ultra 在 Fable 5.2 上降至 2,460 美元，谷歌 AI Ultra(20x)在 Gemini 4 Carbon 上降至 3,477 美元。</p>
+<h2><a name="p-25608228-openai-11-26-chatgpt-pro-gpt-62-25-44-1" class="anchor" href="https://linux.do#p-25608228-openai-11-26-chatgpt-pro-gpt-62-25-44-1" aria-label="标题链接"></a>此外，OpenAI 于 11 月 26 日修复了少扣用量的计费漏洞，导致 ChatGPT Pro 在 GPT-6.2 上的等效价值缩水 25%至 44%。</h2>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/f/9/c/f9cfc887a62672c50ba98263f85dbd663ef9e2cf.jpeg" data-download-href="/uploads/short-url/zDW3XrAvtjyqTPnNvbU34cIUFWv.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/f/9/c/f9cfc887a62672c50ba98263f85dbd663ef9e2cf_2_300x375.jpeg" alt="image" data-base62-sha1="zDW3XrAvtjyqTPnNvbU34cIUFWv" width="300" height="375" srcset="https://cdn3.ldstatic.com/optimized/4X/f/9/c/f9cfc887a62672c50ba98263f85dbd663ef9e2cf_2_300x375.jpeg, https://cdn3.ldstatic.com/optimized/4X/f/9/c/f9cfc887a62672c50ba98263f85dbd663ef9e2cf_2_450x562.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/f/9/c/f9cfc887a62672c50ba98263f85dbd663ef9e2cf_2_600x750.jpeg 2x" data-dominant-color="1E1C1C"></a></div><p></p>
+<p><a href="https://x.com/SemiAnalysis_/status/2128294227326926985?a=cUIJ6HawpKiDaIyit9Q" class="onebox" target="_blank" rel="noopener nofollow ugc">https://x.com/SemiAnalysis_/status/2128294227326926985?a=cUIJ6HawpKiDaIyit9Q</a></p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://linux.do/t/topic/3294315">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294315</link>
+          <pubDate>Thu, 03 Dec 2026 08:53:18 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294315</guid>
+          <source url="https://linux.do/t/topic/3294315.rss">拉完了gpt</source>
+        </item>
+        <item>
+          <title>gptplus现在还有好价吗</title>
+          <dc:creator><![CDATA[user0619]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>想用codex了 现在还有什么渠道是好价的吗 土区吗  没关注过gpt的情况 有佬解答一下吗</p>
+            <p><small>12 posts - 8 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294268">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294268</link>
+          <pubDate>Thu, 03 Dec 2026 08:48:40 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294268</guid>
+          <source url="https://linux.do/t/topic/3294268.rss">gptplus现在还有好价吗</source>
+        </item>
+        <item>
+          <title>【开源自荐】受够了 Electron 剪贴板吃内存，用 Rust + GPUI 撸了个待机 2.2MB、双库全量加密的跨平台剪贴板工具 ClipboardX</title>
+          <dc:creator><![CDATA[748297973]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <h4><a name="p-25607513-h-1" class="anchor" href="https://linux.do#p-25607513-h-1" aria-label="标题链接"></a>本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：</h4>
+<ul>
+<li><strong>我的帖子已经打上 <a class="hashtag-cooked" href="https://linux.do/tag/2234-tag/2234" data-type="tag" data-slug="开源推广" data-id="2234" data-style-type="icon" data-icon="tag"><span class="hashtag-icon-placeholder"><svg class="fa d-icon d-icon-square-full svg-icon svg-node"><use href="#square-full"></use></svg></span><span>开源推广</span></a> 标签：</strong> 是</li>
+<li><strong>我的开源项目完整开源，无未开源部分：</strong> 是</li>
+<li><strong>我的开源项目已链接认可 LINUX DO 社区：</strong> 是</li>
+<li><strong>我帖子内的项目介绍，AI生成、润色内容部分已截图发出：</strong> 是</li>
+<li><strong>以上选择我承诺是永久有效的，接受社区和佬友监督：</strong> 是</li>
+</ul>
+<p><em>以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出</em></p>
+<hr>
+<p>佬友们好，前面第一次发没理解透规则，以为附对话图就行，刚把 AI 润色的项目介绍正文全部做成图片重发，给版主和大家添麻烦了抱歉！</p>
+<p>自己用 Rust + GPUI 写了个跨平台剪贴板工具 <strong>ClipboardX</strong>（目前已发到 v0.5.0，MIT 完全开源、纯离线零遥测），欢迎三端佬友体验拍砖：</p>
+<ul>
+<li><strong>GitHub 仓库</strong>：<a href="https://github.com/GXSZone/ClipboardX" class="inline-onebox" rel="noopener nofollow ugc">GitHub - GXSZone/ClipboardX: Fast, 100% offline, encrypted cross-platform clipboard manager &amp; account vault built with Rust + GPUI — floating mini-capsule, smart hover preview, native OCR &amp; zero telemetry. · GitHub</a></li>
+<li><strong>全平台下载（Win / macOS / Linux）</strong>：<a href="https://github.com/GXSZone/ClipboardX/releases/latest" class="inline-onebox" rel="noopener nofollow ugc">Release v0.3.0 · GXSZone/ClipboardX · GitHub</a></li>
+</ul>
+<h3><a name="p-25607513-ai-2" class="anchor" href="https://linux.do#p-25607513-ai-2" aria-label="标题链接"></a>项目介绍（AI 润色内容按规截图发出）</h3>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/e/e/a/eea88f187a538951bc5d6a8ecac9aaa62c8f0db1.jpeg" data-download-href="/uploads/short-url/y3gLYPl26XOhfrOg8nxe6B0UkWR.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/e/e/a/eea88f187a538951bc5d6a8ecac9aaa62c8f0db1_2_293x500.jpeg" alt="image" data-base62-sha1="y3gLYPl26XOhfrOg8nxe6B0UkWR" width="293" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/e/e/a/eea88f187a538951bc5d6a8ecac9aaa62c8f0db1_2_293x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/e/e/a/eea88f187a538951bc5d6a8ecac9aaa62c8f0db1_2_439x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/e/e/a/eea88f187a538951bc5d6a8ecac9aaa62c8f0db1_2_586x1000.jpeg 2x" data-dominant-color="EDEFF2"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/1/f/8/1f8b439257963ec9e9b9388cde53e3ba78a26217.jpeg" data-download-href="/uploads/short-url/4v3aJSf5veqigoYF1qCt9OnBlNt.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/1/f/8/1f8b439257963ec9e9b9388cde53e3ba78a26217_2_289x500.jpeg" alt="image" data-base62-sha1="4v3aJSf5veqigoYF1qCt9OnBlNt" width="289" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/1/f/8/1f8b439257963ec9e9b9388cde53e3ba78a26217_2_289x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/1/f/8/1f8b439257963ec9e9b9388cde53e3ba78a26217_2_433x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/1/f/8/1f8b439257963ec9e9b9388cde53e3ba78a26217_2_578x1000.jpeg 2x" data-dominant-color="EEF0F4"></a></div><p></p>
+<hr>
+<h3><a name="p-25607513-h-3" class="anchor" href="https://linux.do#p-25607513-h-3" aria-label="标题链接"></a>动图与实机界面预览</h3>
+<p><img src="https://cdn3.ldstatic.com/original/4X/2/a/8/2a87d7e0958c14de989ed71e009005022b54ebe7.webp" alt="promo-zh" data-base62-sha1="64f5ZqbqRq4XdlAIAdUpzUvi4Sz" width="690" height="388" class="animated"></p>
+<div class="md-table">
+<table>
+<thead>
+<tr>
+<th style="text-align:center">双栏主面板（Light）</th>
+<th style="text-align:center">Night 暗夜主题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/5/b/d/5bd4f921ffd770a5d3bc486859b60995fc1c5b47.png" data-download-href="/uploads/short-url/d6nK34iVo5h1ZoxOwUn42zSVCsL.png?dl=1" title="zh-light-dual" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/5/b/d/5bd4f921ffd770a5d3bc486859b60995fc1c5b47_2_690x388.png" alt="zh-light-dual" data-base62-sha1="d6nK34iVo5h1ZoxOwUn42zSVCsL" width="690" height="388" srcset="https://cdn3.ldstatic.com/optimized/4X/5/b/d/5bd4f921ffd770a5d3bc486859b60995fc1c5b47_2_690x388.png, https://cdn3.ldstatic.com/optimized/4X/5/b/d/5bd4f921ffd770a5d3bc486859b60995fc1c5b47_2_1035x582.png 1.5x, https://cdn3.ldstatic.com/original/4X/5/b/d/5bd4f921ffd770a5d3bc486859b60995fc1c5b47.png 2x" data-dominant-color="E6ECF6"></a></div></td>
+<td style="text-align:center"><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/0/9/6/0968ac5a05b495a132ed2065c57df3b135f7797b.png" data-download-href="/uploads/short-url/1leyDolJNwWDt2fheuSreJSYt8T.png?dl=1" title="zh-night-theme" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/0/9/6/0968ac5a05b495a132ed2065c57df3b135f7797b_2_690x388.png" alt="zh-night-theme" data-base62-sha1="1leyDolJNwWDt2fheuSreJSYt8T" width="690" height="388" srcset="https://cdn3.ldstatic.com/optimized/4X/0/9/6/0968ac5a05b495a132ed2065c57df3b135f7797b_2_690x388.png, https://cdn3.ldstatic.com/optimized/4X/0/9/6/0968ac5a05b495a132ed2065c57df3b135f7797b_2_1035x582.png 1.5x, https://cdn3.ldstatic.com/original/4X/0/9/6/0968ac5a05b495a132ed2065c57df3b135f7797b.png 2x" data-dominant-color="141822"></a></div></td>
+</tr>
+</tbody>
+</table>
+</div><div class="md-table">
+<table>
+<thead>
+<tr>
+<th style="text-align:center">冰雾白贴边胶囊（38×58）</th>
+<th style="text-align:center">加密保险箱与低内存实测</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/9/1/1/9110b1fbc66e62f3d47ed7961ef5f42599c89c80.png" data-download-href="/uploads/short-url/kHj0a4c4IquU3ElZTgWlX3bueI0.png?dl=1" title="zh-light-capsule" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/9/1/1/9110b1fbc66e62f3d47ed7961ef5f42599c89c80_2_690x388.png" alt="zh-light-capsule" data-base62-sha1="kHj0a4c4IquU3ElZTgWlX3bueI0" width="690" height="388" srcset="https://cdn3.ldstatic.com/optimized/4X/9/1/1/9110b1fbc66e62f3d47ed7961ef5f42599c89c80_2_690x388.png, https://cdn3.ldstatic.com/optimized/4X/9/1/1/9110b1fbc66e62f3d47ed7961ef5f42599c89c80_2_1035x582.png 1.5x, https://cdn3.ldstatic.com/original/4X/9/1/1/9110b1fbc66e62f3d47ed7961ef5f42599c89c80.png 2x" data-dominant-color="E6EBF7"></a></div></td>
+<td style="text-align:center"><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/7/7/6/776320959e514863accdbf9057936812ed988647.png" data-download-href="/uploads/short-url/h29chUsF96BxHQDBSlvsqLygDuD.png?dl=1" title="zh-light-vault-ram" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/7/7/6/776320959e514863accdbf9057936812ed988647_2_690x388.png" alt="zh-light-vault-ram" data-base62-sha1="h29chUsF96BxHQDBSlvsqLygDuD" width="690" height="388" srcset="https://cdn3.ldstatic.com/optimized/4X/7/7/6/776320959e514863accdbf9057936812ed988647_2_690x388.png, https://cdn3.ldstatic.com/optimized/4X/7/7/6/776320959e514863accdbf9057936812ed988647_2_1035x582.png 1.5x, https://cdn3.ldstatic.com/original/4X/7/7/6/776320959e514863accdbf9057936812ed988647.png 2x" data-dominant-color="E2EAF4"></a></div></td>
+</tr>
+</tbody>
+</table>
+</div><div class="md-table">
+<table>
+<thead>
+<tr>
+<th style="text-align:center">拼音极速检索与色卡 WCAG 解析</th>
+<th style="text-align:center">图片预览与离线 OCR 识别</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/9/7/897ba18a5cabbaf2c254fad1bbd597a8c7ab61e9.png" data-download-href="/uploads/short-url/jCei5eFMXew8jszIAFEq7k38IkN.png?dl=1" title="zh-light-search-color" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/8/9/7/897ba18a5cabbaf2c254fad1bbd597a8c7ab61e9_2_690x388.png" alt="zh-light-search-color" data-base62-sha1="jCei5eFMXew8jszIAFEq7k38IkN" width="690" height="388" srcset="https://cdn3.ldstatic.com/optimized/4X/8/9/7/897ba18a5cabbaf2c254fad1bbd597a8c7ab61e9_2_690x388.png, https://cdn3.ldstatic.com/optimized/4X/8/9/7/897ba18a5cabbaf2c254fad1bbd597a8c7ab61e9_2_1035x582.png 1.5x, https://cdn3.ldstatic.com/original/4X/8/9/7/897ba18a5cabbaf2c254fad1bbd597a8c7ab61e9.png 2x" data-dominant-color="DEE5F6"></a></div></td>
+<td style="text-align:center"><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/7/d/87d6931631c151982ebb6d8fe4df457636fc95b8.png" data-download-href="/uploads/short-url/jnGbj4aWFIV2aOTGTwpQBgatVk4.png?dl=1" title="zh-light-ocr" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/8/7/d/87d6931631c151982ebb6d8fe4df457636fc95b8_2_690x388.png" alt="zh-light-ocr" data-base62-sha1="jnGbj4aWFIV2aOTGTwpQBgatVk4" width="690" height="388" srcset="https://cdn3.ldstatic.com/optimized/4X/8/7/d/87d6931631c151982ebb6d8fe4df457636fc95b8_2_690x388.png, https://cdn3.ldstatic.com/optimized/4X/8/7/d/87d6931631c151982ebb6d8fe4df457636fc95b8_2_1035x582.png 1.5x, https://cdn3.ldstatic.com/original/4X/8/7/d/87d6931631c151982ebb6d8fe4df457636fc95b8.png 2x" data-dominant-color="DFE4F2"></a></div></td>
+</tr>
+</tbody>
+</table>
+</div><hr>
+<h3><a name="p-25607513-h-4" class="anchor" href="https://linux.do#p-25607513-h-4" aria-label="标题链接"></a>下载补充说明</h3>
+<p>macOS 包为开源 ad-hoc 签名，首次打开若 Gatekeeper 拦住，拖进 <code>/Applications</code> 后终端跑一下这行就行：</p>
+<pre data-code-wrap="bash"><code class="lang-bash">xattr -dr com.apple.quarantine /Applications/ClipboardX.app
+</code></pre>
+社区链接认可证明（README 已挂 LINUX DO 徽章） <a href="https://linux.do/t/topic/3294222/1">(click for more details)</a>
+<p>有啥 Bug 或想要的功能直接楼下说或者提 Issue，好用顺手的话求点个 Star <img src="https://cdn.ldstatic.com/images/emoji/twemoji/star.png?v=16" title=":star:" class="emoji" alt=":star:" loading="lazy" width="20" height="20"></p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://linux.do/t/topic/3294222">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294222</link>
+          <pubDate>Thu, 03 Dec 2026 08:43:47 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294222</guid>
+          <source url="https://linux.do/t/topic/3294222.rss">【开源自荐】受够了 Electron 剪贴板吃内存，用 Rust + GPUI 撸了个待机 2.2MB、双库全量加密的跨平台剪贴板工具 ClipboardX</source>
+        </item>
+        <item>
+          <title>佬们，土区没掉的还要不要续啊</title>
+          <dc:creator><![CDATA[tine1997]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/f/6/f/f6fdf0ec7f06c8faa2dce06ab1ab1ca6e9174f1e.png" data-download-href="/uploads/short-url/zeZwuqXEBSv1Ld2fizfQbrUbllI.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/f/6/f/f6fdf0ec7f06c8faa2dce06ab1ab1ca6e9174f1e_2_690x237.png" alt="image" data-base62-sha1="zeZwuqXEBSv1Ld2fizfQbrUbllI" width="690" height="237" srcset="https://cdn3.ldstatic.com/optimized/4X/f/6/f/f6fdf0ec7f06c8faa2dce06ab1ab1ca6e9174f1e_2_690x237.png, https://cdn3.ldstatic.com/optimized/4X/f/6/f/f6fdf0ec7f06c8faa2dce06ab1ab1ca6e9174f1e_2_1035x355.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/f/6/f/f6fdf0ec7f06c8faa2dce06ab1ab1ca6e9174f1e_2_1380x474.png 2x" data-dominant-color="F6F6F5"></a></div><p></p>
+
+<ul>
+<li>续</li>
+<li>不续</li>
+</ul>
+<p><a href="https://linux.do/t/topic/3294209/1">Click to view the poll.</a></p>
+            <p><small>3 posts - 3 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294209">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294209</link>
+          <pubDate>Thu, 03 Dec 2026 08:42:31 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294209</guid>
+          <source url="https://linux.do/t/topic/3294209.rss">佬们，土区没掉的还要不要续啊</source>
+        </item>
+        <item>
+          <title>正价的gemini pro 那个渠道是好价啊 年付的话</title>
+          <dc:creator><![CDATA[rts60]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>有个号的pro的掉了，想开一个了，一直用n还是挺好用的</p>
+            <p><small>3 posts - 3 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294195">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294195</link>
+          <pubDate>Thu, 03 Dec 2026 08:41:23 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294195</guid>
+          <source url="https://linux.do/t/topic/3294195.rss">正价的gemini pro 那个渠道是好价啊 年付的话</source>
+        </item>
+        <item>
+          <title>dot可以啊这配置</title>
+          <dc:creator><![CDATA[Anya Forger]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>今天我的plus也终于灰度了，这个配置确实不错，就有点不太聪明呢？<img src="https://cdn.ldstatic.com/images/emoji/twemoji/nerd_face.png?v=16" title=":nerd_face:" class="emoji" alt=":nerd_face:" loading="lazy" width="20" height="20"><img src="https://cdn.ldstatic.com/images/emoji/twemoji/nerd_face.png?v=16" title=":nerd_face:" class="emoji" alt=":nerd_face:" loading="lazy" width="20" height="20"></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/1/e/81ea4e5caa7b154998ed414cfdb11fe2f176ca56.jpeg" data-download-href="/uploads/short-url/ixhAIoGie5iksGubHc8MQ15wwnk.jpeg?dl=1" title="1000052215.jpg" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/8/1/e/81ea4e5caa7b154998ed414cfdb11fe2f176ca56_2_224x500.jpeg" alt="1000052215.jpg" data-base62-sha1="ixhAIoGie5iksGubHc8MQ15wwnk" width="224" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/8/1/e/81ea4e5caa7b154998ed414cfdb11fe2f176ca56_2_224x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/8/1/e/81ea4e5caa7b154998ed414cfdb11fe2f176ca56_2_336x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/8/1/e/81ea4e5caa7b154998ed414cfdb11fe2f176ca56_2_448x1000.jpeg 2x" data-dominant-color="E3E6E9"></a></div><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/e/f/c/efcccc9a9934f473b4135a7ece0853f73a53dd7e.jpeg" data-download-href="/uploads/short-url/ydmTxlFuYPhA7XIE6IY0chaF2hw.jpeg?dl=1" title="1000052216.jpg" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/e/f/c/efcccc9a9934f473b4135a7ece0853f73a53dd7e_2_224x500.jpeg" alt="1000052216.jpg" data-base62-sha1="ydmTxlFuYPhA7XIE6IY0chaF2hw" width="224" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/e/f/c/efcccc9a9934f473b4135a7ece0853f73a53dd7e_2_224x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/e/f/c/efcccc9a9934f473b4135a7ece0853f73a53dd7e_2_336x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/e/f/c/efcccc9a9934f473b4135a7ece0853f73a53dd7e_2_448x1000.jpeg 2x" data-dominant-color="E5E8EA"></a></div><p></p>
+            <p><small>5 posts - 4 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294162">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294162</link>
+          <pubDate>Thu, 03 Dec 2026 08:39:08 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294162</guid>
+          <source url="https://linux.do/t/topic/3294162.rss">dot可以啊这配置</source>
+        </item>
+        <item>
+          <title>刚续费土区三折20x有佬友掉了吗</title>
+          <dc:creator><![CDATA[Zirun]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>如题，下午刚续费完20x，现在还没有退款，有同样情况的佬友吗？<br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/2/9/3/293ce1cac2a35f343790ae366f4b7029b2ac50e3.jpeg" data-download-href="/uploads/short-url/5SO0X5BnfBcHnGH2J6AilTsn7i3.jpeg?dl=1" title="2c5edbb3333dc08e0556f18643812544" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/2/9/3/293ce1cac2a35f343790ae366f4b7029b2ac50e3_2_231x500.jpeg" alt="2c5edbb3333dc08e0556f18643812544" data-base62-sha1="5SO0X5BnfBcHnGH2J6AilTsn7i3" width="231" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/2/9/3/293ce1cac2a35f343790ae366f4b7029b2ac50e3_2_231x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/2/9/3/293ce1cac2a35f343790ae366f4b7029b2ac50e3_2_346x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/2/9/3/293ce1cac2a35f343790ae366f4b7029b2ac50e3_2_462x1000.jpeg 2x" data-dominant-color="E4E4E6"></a></div><p></p>
+            <p><small>12 posts - 8 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294154">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294154</link>
+          <pubDate>Thu, 03 Dec 2026 08:38:26 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294154</guid>
+          <source url="https://linux.do/t/topic/3294154.rss">刚续费土区三折20x有佬友掉了吗</source>
+        </item>
+        <item>
+          <title>gpt新上的Dot助手，经常造成电脑卡死</title>
+          <dc:creator><![CDATA[nuan_dong]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>佬们有遇到吗，无论是网页版的gpt还是codex，我一点到这个dot的tab整个电脑直接卡死，怕不是有啥bug</p>
+            <p><small>2 posts - 2 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294151">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294151</link>
+          <pubDate>Thu, 03 Dec 2026 08:37:54 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294151</guid>
+          <source url="https://linux.do/t/topic/3294151.rss">gpt新上的Dot助手，经常造成电脑卡死</source>
+        </item>
+        <item>
+          <title>关于谷歌账号多账户问题停用的恢复焚决</title>
+          <dc:creator><![CDATA[holozemanon]]></dc:creator>
+          <category>开发调优</category>
+          <description><![CDATA[
+            <p>低价渠道白嫖了差不多10个谷歌pro，全都登陆在手机的google app里。前两天登大号弹多账户导致账号被停用，先是正常申诉了一次没通过，接下来是焚决。<br>
+找一个没有登陆过，或是只登陆了两三个谷歌邮箱的设备，尝试登录你这个已经被停用的号，用这个账号进行申诉，以下是模板，最好用英语：<br>
+Dear Google Support Team:</p>
+<p>This account is used by me personally for normal purposes, and I have not engaged in any violating activities. Recently, there might have been a system misjudgment due to network environment fluctuations or device switches. This account is extremely important to me. I am willing to cooperate with any necessary identity verification. I kindly request a manual review of my account!</p>
+<p>Thank you very much!<br>
+今天一觉睡醒就申诉通过了</p>
+            <p><small>3 posts - 2 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294147">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294147</link>
+          <pubDate>Thu, 03 Dec 2026 08:37:39 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294147</guid>
+          <source url="https://linux.do/t/topic/3294147.rss">关于谷歌账号多账户问题停用的恢复焚决</source>
+        </item>
+  </channel>
+</rss>

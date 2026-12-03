@@ -32,7 +32,7 @@ F = [
     ("v2ex-free", "v2ex", "V2EX · 免费赠送", "https://www.v2ex.com/api/topics/show.json?node_name=free"),
     ("v2ex-deals", "v2ex", "V2EX · 优惠信息", "https://www.v2ex.com/api/topics/show.json?node_name=deals"),
     ("cheapshark-free", "cheapshark", "CheapShark 免费/1 美元内",
-     "https://www.cheapshark.com/api/1.0/deals?upperPrice=1&pageSize=40&onSale=1"),
+     "https://www.cheapshark.com/api/1.0/deals?upperPrice=1&pageSize=40"),
     ("steam-free", "steam", "Steam 限时免费",
      "https://store.steampowered.com/search/results/?query&start=0&count=50&maxprice=free&specials=1&infinite=1&cc=us&l=schinese"),
     ("tg-freegamesnews", "tg", "TG · freegamesnews", "https://t.me/s/freegamesnews"),
@@ -44,17 +44,30 @@ F = [
 ]
 
 
-def fetch(url, tries=3):
+def fetch(url, tries=2):
+    """直连失败（403/429/超时）时退到 r.jina.ai 文本代理再试一次。"""
+    headers = [
+        {"User-Agent": UA, "Accept": "*/*"},
+        {"User-Agent": "radar-feed-mirror/1.0 (+https://github.com/supperJoshua/radar-feed-mirror)", "Accept": "*/*"},
+    ]
     last = "unknown"
     for i in range(tries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-            with urllib.request.urlopen(req, timeout=30) as r:
+            req = urllib.request.Request(url, headers=headers[i % len(headers)])
+            with urllib.request.urlopen(req, timeout=25) as r:
                 return r.status, r.read()
         except Exception as e:  # noqa: BLE001
             last = f"{type(e).__name__}: {e}"
-            time.sleep(2 + 2 * i)
-    raise RuntimeError(last)
+            time.sleep(2)
+    try:
+        req = urllib.request.Request(
+            "https://r.jina.ai/" + url,
+            headers={"User-Agent": UA, "x-return-format": "text", "Accept": "*/*"},
+        )
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return r.status, r.read()
+    except Exception as e:  # noqa: BLE001
+        raise RuntimeError(f"{last}；jina 兜底也失败：{type(e).__name__}: {e}")
 
 
 def dt(v=None):

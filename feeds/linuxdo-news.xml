@@ -7,7 +7,73 @@
     <language>zh-CN</language>
     <atom:link href="https://linux.do/c/news/34.rss" rel="self" type="application/rss+xml" />
     <atom:link href="https://linux.do/c/news/34.md" rel="alternate" type="text/markdown" />
-      <lastBuildDate>Thu, 03 Dec 2026 08:20:15 +0000</lastBuildDate>
+      <lastBuildDate>Thu, 03 Dec 2026 08:55:57 +0000</lastBuildDate>
+        <item>
+          <title>Anthropic 未破解加密技术，比特币与互联网仍安全的原因</title>
+          <dc:creator><![CDATA[忒]]></dc:creator>
+          <category>前沿快讯</category>
+          <description><![CDATA[
+            <p>今天各类消息比较多，这个被破解，那个被破解。造成了恐慌，这篇文章算是个解释。<br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/1/9/5/195df657d54e0d4cc1c234ebe9152c1eca260d34.jpeg" data-download-href="/uploads/short-url/3Cpfv33kw5pjRwk5sP2UIhCvn2k.jpeg?dl=1" title="screencapture-a-foresightnews-pro-article-detail-102116-2026-12-03-16_54_34" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/1/9/5/195df657d54e0d4cc1c234ebe9152c1eca260d34_2_100x500.jpeg" alt="screencapture-a-foresightnews-pro-article-detail-102116-2026-12-03-16_54_34" data-base62-sha1="3Cpfv33kw5pjRwk5sP2UIhCvn2k" width="100" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/1/9/5/195df657d54e0d4cc1c234ebe9152c1eca260d34_2_100x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/1/9/5/195df657d54e0d4cc1c234ebe9152c1eca260d34_2_150x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/1/9/5/195df657d54e0d4cc1c234ebe9152c1eca260d34_2_200x1000.jpeg 2x" data-dominant-color="F3F4F5"></a></div><br>
+原始链接：<a href="https://a.foresightnews.pro/article/detail/102116" rel="noopener nofollow ugc">https://a.foresightnews.pro/article/detail/102116</a><p></p>
+            <p><small>6 posts - 6 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294337">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294337</link>
+          <pubDate>Thu, 03 Dec 2026 08:55:57 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294337</guid>
+          <source url="https://linux.do/t/topic/3294337.rss">Anthropic 未破解加密技术，比特币与互联网仍安全的原因</source>
+        </item>
+        <item>
+          <title>PaddleOCR-VL-1.8 开源发布：生僻字/少数民族文字/复杂表格等全面加强</title>
+          <dc:creator><![CDATA[fengchris]]></dc:creator>
+          <category>前沿快讯</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/5/c/c/5cc7ef1831a58fe812cd3ca13b3f96d6629b589c.jpeg" data-download-href="/uploads/short-url/deMhB0z2yglzOsssXSsG1pnjwWo.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/5/c/c/5cc7ef1831a58fe812cd3ca13b3f96d6629b589c_2_690x402.jpeg" alt="image" data-base62-sha1="deMhB0z2yglzOsssXSsG1pnjwWo" width="690" height="402" srcset="https://cdn3.ldstatic.com/optimized/4X/5/c/c/5cc7ef1831a58fe812cd3ca13b3f96d6629b589c_2_690x402.jpeg, https://cdn3.ldstatic.com/optimized/4X/5/c/c/5cc7ef1831a58fe812cd3ca13b3f96d6629b589c_2_1035x603.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/5/c/c/5cc7ef1831a58fe812cd3ca13b3f96d6629b589c_2_1380x804.jpeg 2x" data-dominant-color="DFD9DA"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/f/8/e/f8ed0dffb491b8d53361899d2cf7b41fae9c5c95.jpeg" data-download-href="/uploads/short-url/zw6iB9nSu7UIhBv2j7mSH0aY6Nv.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/f/8/e/f8ed0dffb491b8d53361899d2cf7b41fae9c5c95_2_690x380.jpeg" alt="image" data-base62-sha1="zw6iB9nSu7UIhBv2j7mSH0aY6Nv" width="690" height="380" srcset="https://cdn3.ldstatic.com/optimized/4X/f/8/e/f8ed0dffb491b8d53361899d2cf7b41fae9c5c95_2_690x380.jpeg, https://cdn3.ldstatic.com/optimized/4X/f/8/e/f8ed0dffb491b8d53361899d2cf7b41fae9c5c95_2_1035x570.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/f/8/e/f8ed0dffb491b8d53361899d2cf7b41fae9c5c95_2_1380x760.jpeg 2x" data-dominant-color="F1F1F4"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/6/e/b/6eb683cc91d23f0d6868b03a65d13ad5746bc729.png" data-download-href="/uploads/short-url/fNpyAUUQovrBilEVV6doJPyBd8J.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/6/e/b/6eb683cc91d23f0d6868b03a65d13ad5746bc729_2_351x500.png" alt="image" data-base62-sha1="fNpyAUUQovrBilEVV6doJPyBd8J" width="351" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/6/e/b/6eb683cc91d23f0d6868b03a65d13ad5746bc729_2_351x500.png, https://cdn3.ldstatic.com/optimized/4X/6/e/b/6eb683cc91d23f0d6868b03a65d13ad5746bc729_2_526x750.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/6/e/b/6eb683cc91d23f0d6868b03a65d13ad5746bc729_2_702x1000.png 2x" data-dominant-color="F2F2F3"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/3/f/3/3f31dfdc26fd6b151be8a8ed478501e04b505801.png" data-download-href="/uploads/short-url/912W2BoaTH5jWC7GxIUWhXhkkut.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/3/f/3/3f31dfdc26fd6b151be8a8ed478501e04b505801_2_350x500.png" alt="image" data-base62-sha1="912W2BoaTH5jWC7GxIUWhXhkkut" width="350" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/3/f/3/3f31dfdc26fd6b151be8a8ed478501e04b505801_2_350x500.png, https://cdn3.ldstatic.com/optimized/4X/3/f/3/3f31dfdc26fd6b151be8a8ed478501e04b505801_2_525x750.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/3/f/3/3f31dfdc26fd6b151be8a8ed478501e04b505801_2_700x1000.png 2x" data-dominant-color="F2F2F3"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/e/8/1/e81072e25fe5746d9d1c645f8f0181bcb1d005a9.png" data-download-href="/uploads/short-url/x6W0TBftTJcLB53M8ow2dni70i5.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/e/8/1/e81072e25fe5746d9d1c645f8f0181bcb1d005a9_2_399x500.png" alt="image" data-base62-sha1="x6W0TBftTJcLB53M8ow2dni70i5" width="399" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/e/8/1/e81072e25fe5746d9d1c645f8f0181bcb1d005a9_2_399x500.png, https://cdn3.ldstatic.com/optimized/4X/e/8/1/e81072e25fe5746d9d1c645f8f0181bcb1d005a9_2_598x750.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/e/8/1/e81072e25fe5746d9d1c645f8f0181bcb1d005a9_2_798x1000.png 2x" data-dominant-color="F1F1F2"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/0/8/6/0869f796d79aa9ae918cb05a2e250ad96117fe1e.png" data-download-href="/uploads/short-url/1cqQUbnzBaTAa61CPSbWQVG3ez4.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/0/8/6/0869f796d79aa9ae918cb05a2e250ad96117fe1e_2_479x500.png" alt="image" data-base62-sha1="1cqQUbnzBaTAa61CPSbWQVG3ez4" width="479" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/0/8/6/0869f796d79aa9ae918cb05a2e250ad96117fe1e_2_479x500.png, https://cdn3.ldstatic.com/optimized/4X/0/8/6/0869f796d79aa9ae918cb05a2e250ad96117fe1e_2_718x750.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/0/8/6/0869f796d79aa9ae918cb05a2e250ad96117fe1e_2_958x1000.png 2x" data-dominant-color="F2F3F3"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/4/c/b/4cb65052873e0e45195751563a7ab9377a6100e7.png" data-download-href="/uploads/short-url/aWCTnogoONjq9YbgCgKsdEw7in5.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/4/c/b/4cb65052873e0e45195751563a7ab9377a6100e7_2_288x500.png" alt="image" data-base62-sha1="aWCTnogoONjq9YbgCgKsdEw7in5" width="288" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/4/c/b/4cb65052873e0e45195751563a7ab9377a6100e7_2_288x500.png, https://cdn3.ldstatic.com/optimized/4X/4/c/b/4cb65052873e0e45195751563a7ab9377a6100e7_2_432x750.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/4/c/b/4cb65052873e0e45195751563a7ab9377a6100e7_2_576x1000.png 2x" data-dominant-color="F2F3F3"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/9/8/f/98fae8e29c165f8008ea0e842137640e20d102a0.png" data-download-href="/uploads/short-url/lPk97mN5QbvMAIQeHr6WbCVf0mQ.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/9/8/f/98fae8e29c165f8008ea0e842137640e20d102a0_2_368x500.png" alt="image" data-base62-sha1="lPk97mN5QbvMAIQeHr6WbCVf0mQ" width="368" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/9/8/f/98fae8e29c165f8008ea0e842137640e20d102a0_2_368x500.png, https://cdn3.ldstatic.com/optimized/4X/9/8/f/98fae8e29c165f8008ea0e842137640e20d102a0_2_552x750.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/9/8/f/98fae8e29c165f8008ea0e842137640e20d102a0_2_736x1000.png 2x" data-dominant-color="F2F2F3"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/e/2/a/e2a658b6f43b8edbb40ff5b37ce6e49c03f81488.png" data-download-href="/uploads/short-url/wl2iR7RGrop94aVYvsRWsnBTpe8.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/e/2/a/e2a658b6f43b8edbb40ff5b37ce6e49c03f81488_2_687x500.png" alt="image" data-base62-sha1="wl2iR7RGrop94aVYvsRWsnBTpe8" width="687" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/e/2/a/e2a658b6f43b8edbb40ff5b37ce6e49c03f81488_2_687x500.png, https://cdn3.ldstatic.com/optimized/4X/e/2/a/e2a658b6f43b8edbb40ff5b37ce6e49c03f81488_2_1030x750.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/e/2/a/e2a658b6f43b8edbb40ff5b37ce6e49c03f81488_2_1374x1000.png 2x" data-dominant-color="F2F2F3"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/2/f/1/2f1d38fc687ec0284bbaaafb2d6b3a083840cd2c.jpeg" data-download-href="/uploads/short-url/6IN379104XMSlA3lZzstFG7bFNi.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/2/f/1/2f1d38fc687ec0284bbaaafb2d6b3a083840cd2c_2_690x298.jpeg" alt="image" data-base62-sha1="6IN379104XMSlA3lZzstFG7bFNi" width="690" height="298" srcset="https://cdn3.ldstatic.com/optimized/4X/2/f/1/2f1d38fc687ec0284bbaaafb2d6b3a083840cd2c_2_690x298.jpeg, https://cdn3.ldstatic.com/optimized/4X/2/f/1/2f1d38fc687ec0284bbaaafb2d6b3a083840cd2c_2_1035x447.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/2/f/1/2f1d38fc687ec0284bbaaafb2d6b3a083840cd2c_2_1380x596.jpeg 2x" data-dominant-color="F1F1F2"></a></div><p></p>
+<p>权重：<a href="https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8" class="inline-onebox" rel="noopener nofollow ugc">PaddlePaddle/PaddleOCR-VL-1.8 · Hugging Face</a></p>
+<p>仓库：<a href="https://github.com/PaddlePaddle/PaddleOCR" class="inline-onebox" rel="noopener nofollow ugc">GitHub - PaddlePaddle/PaddleOCR: Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. · GitHub</a></p>
+            <p><small>9 posts - 7 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294236">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294236</link>
+          <pubDate>Thu, 03 Dec 2026 08:45:07 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294236</guid>
+          <source url="https://linux.do/t/topic/3294236.rss">PaddleOCR-VL-1.8 开源发布：生僻字/少数民族文字/复杂表格等全面加强</source>
+        </item>
+        <item>
+          <title>ChatGPT付费用户突破1亿</title>
+          <dc:creator><![CDATA[Everyday4189]]></dc:creator>
+          <category>前沿快讯</category>
+          <description><![CDATA[
+            <p>ChatGPT在上线已经四年后达成了一个关键里程碑，其付费用户规模突破1亿，这也代表着该模型的开发者OpenAI跻身拥有庞大订阅用户的科技公司行列，与苹果、谷歌等巨头并驾齐驱。</p>
+<p>OpenAI在周三的新闻发布会上宣布了这一成绩，称目前ChatGPT每周活跃用户数已达12亿，付费订阅用户数超过1亿。</p>
+<p><a href="https://mp.weixin.qq.com/s/ObSqtpK9aW3i5GDzWM36cg" class="onebox" target="_blank" rel="noopener nofollow ugc">https://mp.weixin.qq.com/s/ObSqtpK9aW3i5GDzWM36cg</a></p>
+            <p><small>8 posts - 8 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3294091">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3294091</link>
+          <pubDate>Thu, 03 Dec 2026 08:33:51 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3294091</guid>
+          <source url="https://linux.do/t/topic/3294091.rss">ChatGPT付费用户突破1亿</source>
+        </item>
         <item>
           <title>中国央行警示AI相关金融风险</title>
           <dc:creator><![CDATA[kmj]]></dc:creator>
@@ -16,7 +82,7 @@
             <hr>
 <h2><a name="p-25605779-title-ai-url-httpscnwsjcomarticleschinacentral-bank-warns-against-ai-related-financial-risks-13d3c761-1" class="anchor" href="https://linux.do#p-25605779-title-ai-url-httpscnwsjcomarticleschinacentral-bank-warns-against-ai-related-financial-risks-13d3c761-1" aria-label="标题链接"></a>title: “中国央行警示AI相关金融风险”<br>
 url: “<a href="https://cn.wsj.com/articles/chinacentral-bank-warns-against-ai-related-financial-risks-13d3c761" rel="noopener nofollow ugc">https://cn.wsj.com/articles/chinacentral-bank-warns-against-ai-related-financial-risks-13d3c761</a>”</h2>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/f/d/8fd0e16e8dce90c641a443f6642f0fe0eb73abef.jpeg" data-download-href="/uploads/short-url/kwfNMh3av4xUfUiptolvaqjmJkz.jpeg?dl=1" title="" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/8/f/d/8fd0e16e8dce90c641a443f6642f0fe0eb73abef.jpeg" alt="" role="presentation" data-dominant-color="8E8980" width="690" height="460"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/f/d/8fd0e16e8dce90c641a443f6642f0fe0eb73abef.jpeg" data-download-href="/uploads/short-url/kwfNMh3av4xUfUiptolvaqjmJkz.jpeg?dl=1" title="" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/8/f/d/8fd0e16e8dce90c641a443f6642f0fe0eb73abef.jpeg" alt="" data-base62-sha1="kwfNMh3av4xUfUiptolvaqjmJkz" role="presentation" width="690" height="460" data-dominant-color="8E8980"></a></div><p></p>
 <p>图片来源：KIM KYUNG HOON / REUTERS</p>
 <p>中国央行行长警告称，全球人工智能(AI)投资热潮中的金融风险正不断上升，并对海外巨额资金涌入该领域表达了谨慎态度。</p>
 <p>中国央行行长潘功胜周四在讲话中表示，有些国家人工智能投资高度依赖高风险借贷和影子银行。他还指出，一些大型人工智能企业债务融资规模快速扩张，并为相关中小企业提供融资，实际上变成类金融企业。他没有点名具体国家或企业。</p>
@@ -29,7 +95,7 @@ url: “<a href="https://cn.wsj.com/articles/chinacentral-bank-warns-against-ai-
 <p>潘功胜表示，中国包括人工智能在内的科技创新和产业发展深度融合，有力推动了中国经济转型升级和高质量发展，并深刻改变着中国资本市场的结构。他指出，中国资本市场从过去传统产业占较大比重，逐步转变为科技创新企业占更大比重。</p>
 <p>潘功胜称，中国央行将继续加强研究，分析评估人工智能对经济增长、货币政策和金融稳定的影响，进一步完善人工智能企业融资支持体系。</p>
 <p><em>（本文来自道琼斯通讯社）</em></p>
-            <p><small>1 post - 1 participant</small></p>
+            <p><small>3 posts - 3 participants</small></p>
             <p><a href="https://linux.do/t/topic/3293963">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3293963</link>
@@ -91,7 +157,7 @@ url: “<a href="https://cn.wsj.com/articles/chinacentral-bank-warns-against-ai-
 <p>尽管FDA已批准更新后的配方，CDC仍未发布全面建议。相反，该机构建议美国人与医生讨论是否接种疫苗。</p>
 <p>尽管如此，包括<a href="https://www.aafp.org/media-center/press-releases/aafp-announces-fall-immunization-recommendations-to-protect-patients-and-communities" rel="noopener nofollow ugc">美国家庭医生学会</a>和<a href="https://publications.aap.org/pediatrics/article/158/5/e2026079045/208785/Recommendations-for-COVID-19-Vaccines-in-Infants?autologincheck=redirected" rel="noopener nofollow ugc">美国儿科学会</a>在内的主要医学团体坚定支持疫苗。</p>
 <p>至于谨慎的美国人是否真的会卷起袖子，则是另一回事。根据CDC，截至10月31日，只有<a href="https://www.cdc.gov/respiratory-viruses/data/vaccination-trends.html" rel="noopener nofollow ugc">13.9%的美国成年人和仅5.6%的儿童</a>接种了更新版新冠疫苗。</p>
-            <p><small>6 posts - 5 participants</small></p>
+            <p><small>12 posts - 10 participants</small></p>
             <p><a href="https://linux.do/t/topic/3293869">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3293869</link>
@@ -124,7 +190,7 @@ url: “<a href="https://cn.wsj.com/articles/chinacentral-bank-warns-against-ai-
 </aside>
 
 <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/9/c/e/9cee0403addee283ec4ddccc46063588ec1f6697.png" data-download-href="/uploads/short-url/mogqLcIuvZAsFKNoqWZKvSGQb5R.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/9/c/e/9cee0403addee283ec4ddccc46063588ec1f6697.png" alt="image" data-base62-sha1="mogqLcIuvZAsFKNoqWZKvSGQb5R" width="376" height="108"></a></div><p></p>
-            <p><small>1 post - 1 participant</small></p>
+            <p><small>2 posts - 2 participants</small></p>
             <p><a href="https://linux.do/t/topic/3293832">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3293832</link>
@@ -141,7 +207,7 @@ url: “<a href="https://cn.wsj.com/articles/chinacentral-bank-warns-against-ai-
           <category>前沿快讯</category>
           <description><![CDATA[
             <p>重置了，已经，pro的重置到了，刚刚重置。</p>
-            <p><small>11 posts - 10 participants</small></p>
+            <p><small>14 posts - 13 participants</small></p>
             <p><a href="https://linux.do/t/topic/3293765">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3293765</link>
@@ -177,7 +243,7 @@ url: “<a href="https://cn.wsj.com/articles/chinacentral-bank-warns-against-ai-
           <description><![CDATA[
             <p>很难受，20000积分要是只能用 sonus 就亏麻了，一个鹈鹕就花掉了200积分，sonus 用的模型应该一眼就看出来了吧，还没办法切到 opus，有没有佬领到了能使用国内模型的，想用 Qwen4max<img src="https://cdn.ldstatic.com/images/emoji/twemoji/sob.png?v=16" title=":sob:" class="emoji" alt=":sob:" loading="lazy" width="20" height="20"><br>
 </p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/b/8/f/b8f61957eee8ca035cf05b80088766f6a8a2be21.jpeg" data-download-href="/uploads/short-url/qof7okPBkNrNJjr8urmaQxWUu7T.jpeg?dl=1" title="1000142244.jpg" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/b/8/f/b8f61957eee8ca035cf05b80088766f6a8a2be21_2_690x425.jpeg" alt="1000142244.jpg" data-base62-sha1="qof7okPBkNrNJjr8urmaQxWUu7T" width="690" height="425" srcset="https://cdn3.ldstatic.com/optimized/4X/b/8/f/b8f61957eee8ca035cf05b80088766f6a8a2be21_2_690x425.jpeg, https://cdn3.ldstatic.com/optimized/4X/b/8/f/b8f61957eee8ca035cf05b80088766f6a8a2be21_2_1035x637.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/b/8/f/b8f61957eee8ca035cf05b80088766f6a8a2be21_2_1380x850.jpeg 2x" data-dominant-color="EDEAE7"></a></div><p></p>
-            <p><small>6 posts - 4 participants</small></p>
+            <p><small>7 posts - 5 participants</small></p>
             <p><a href="https://linux.do/t/topic/3293740">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3293740</link>
@@ -450,7 +516,7 @@ damn</p>
 <div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/b/e/5/be5f4f665c02612e08a2ef029b695b09f241601f.jpeg" data-download-href="/uploads/short-url/ra6V4dtVynPrOnSwwLffiy5peDJ.jpeg?dl=1" title="IMG_3474" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/b/e/5/be5f4f665c02612e08a2ef029b695b09f241601f_2_383x500.jpeg" alt="IMG_3474" data-base62-sha1="ra6V4dtVynPrOnSwwLffiy5peDJ" width="383" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/b/e/5/be5f4f665c02612e08a2ef029b695b09f241601f_2_383x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/b/e/5/be5f4f665c02612e08a2ef029b695b09f241601f_2_574x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/b/e/5/be5f4f665c02612e08a2ef029b695b09f241601f_2_766x1000.jpeg 2x" data-dominant-color="F6F6F7"></a></div><br>
 <div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/c/9/1/c91315824b3da8039ccb386543d3bad9a0cb59e8.jpeg" data-download-href="/uploads/short-url/sGMRfxUP5bUdDyogISZHHSPqOKs.jpeg?dl=1" title="IMG_3472" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/c/9/1/c91315824b3da8039ccb386543d3bad9a0cb59e8_2_381x500.jpeg" alt="IMG_3472" data-base62-sha1="sGMRfxUP5bUdDyogISZHHSPqOKs" width="381" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/c/9/1/c91315824b3da8039ccb386543d3bad9a0cb59e8_2_381x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/c/9/1/c91315824b3da8039ccb386543d3bad9a0cb59e8_2_571x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/c/9/1/c91315824b3da8039ccb386543d3bad9a0cb59e8_2_762x1000.jpeg 2x" data-dominant-color="F6F6F7"></a></div><p></p>
 </div>
-            <p><small>16 posts - 13 participants</small></p>
+            <p><small>22 posts - 19 participants</small></p>
             <p><a href="https://linux.do/t/topic/3293171">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3293171</link>
@@ -580,7 +646,7 @@ damn</p>
 我是6号订阅的<br>
 </p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/7/6/7/767da4f3783e852421cf0ed4d98f546771aba151.jpeg" data-download-href="/uploads/short-url/gUdx3TbtlrzkXGutUqi7EE9eiCR.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/7/6/7/767da4f3783e852421cf0ed4d98f546771aba151_2_656x500.jpeg" alt="image" data-base62-sha1="gUdx3TbtlrzkXGutUqi7EE9eiCR" width="656" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/7/6/7/767da4f3783e852421cf0ed4d98f546771aba151_2_656x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/7/6/7/767da4f3783e852421cf0ed4d98f546771aba151_2_984x750.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/7/6/7/767da4f3783e852421cf0ed4d98f546771aba151.jpeg 2x" data-dominant-color="353536"></a></div><p></p>
 <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/6/9/3/693d3a0bbe99c152ae77b3f04cc6731799511ab6.jpeg" data-download-href="/uploads/short-url/f0ZjlETDCQiO358912NAa18K2pM.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/6/9/3/693d3a0bbe99c152ae77b3f04cc6731799511ab6_2_690x478.jpeg" alt="image" data-base62-sha1="f0ZjlETDCQiO358912NAa18K2pM" width="690" height="478" srcset="https://cdn3.ldstatic.com/optimized/4X/6/9/3/693d3a0bbe99c152ae77b3f04cc6731799511ab6_2_690x478.jpeg, https://cdn3.ldstatic.com/optimized/4X/6/9/3/693d3a0bbe99c152ae77b3f04cc6731799511ab6_2_1035x717.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/6/9/3/693d3a0bbe99c152ae77b3f04cc6731799511ab6.jpeg 2x" data-dominant-color="201E1F"></a></div><p></p>
-            <p><small>100 posts - 71 participants</small></p>
+            <p><small>101 posts - 72 participants</small></p>
             <p><a href="https://linux.do/t/topic/3292838">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3292838</link>
@@ -598,7 +664,7 @@ damn</p>
           <description><![CDATA[
             <p><a href="https://x.com/OpenAI/status/2128337212819357795" class="onebox" target="_blank" rel="noopener nofollow ugc">https://x.com/OpenAI/status/2128337212819357795</a><br>
 </p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/4/9/c/49cf4fa82e2e9cb64d946b553930a9c4c788ab26.jpeg" data-download-href="/uploads/short-url/awX155UMghjkjVxNegk8xyumm6G.jpeg?dl=1" title="图片_241050e1b597d824" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/4/9/c/49cf4fa82e2e9cb64d946b553930a9c4c788ab26_2_414x500.jpeg" alt="图片_241050e1b597d824" data-base62-sha1="awX155UMghjkjVxNegk8xyumm6G" width="414" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/4/9/c/49cf4fa82e2e9cb64d946b553930a9c4c788ab26_2_414x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/4/9/c/49cf4fa82e2e9cb64d946b553930a9c4c788ab26_2_621x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/4/9/c/49cf4fa82e2e9cb64d946b553930a9c4c788ab26_2_828x1000.jpeg 2x" data-dominant-color="B9D1EC"></a></div><p></p>
-            <p><small>8 posts - 5 participants</small></p>
+            <p><small>12 posts - 7 participants</small></p>
             <p><a href="https://linux.do/t/topic/3292663">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3292663</link>
@@ -647,7 +713,7 @@ damn</p>
 <p>将 OpenSSH 等 sshd 更新到最新版并尽快轮换为 ssh-mldsa44-ed25519 密钥</p>
 <p>NSA PP-26-4956 原文: <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF" rel="noopener nofollow ugc">https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF</a></p>
 <p>Read more: <a href="https://words.filippo.io/nsa-advisory" class="inline-onebox" rel="noopener nofollow ugc">What to Make of the NSA Advisory</a></p>
-            <p><small>17 posts - 10 participants</small></p>
+            <p><small>19 posts - 12 participants</small></p>
             <p><a href="https://linux.do/t/topic/3292451">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3292451</link>
@@ -665,7 +731,7 @@ damn</p>
           <description><![CDATA[
             <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/a/0/0/a00edd73bd32873e427f3e8357b10061a4d0b5b2.jpeg" data-download-href="/uploads/short-url/mPWf5Yc1HMn3iopunfQ9AXoaXmy.jpeg?dl=1" title="Screenshot_2026-12-03-13-17-10-791_com.microsoft.emmx" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/a/0/0/a00edd73bd32873e427f3e8357b10061a4d0b5b2_2_225x500.jpeg" alt="Screenshot_2026-12-03-13-17-10-791_com.microsoft.emmx" data-base62-sha1="mPWf5Yc1HMn3iopunfQ9AXoaXmy" width="225" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/a/0/0/a00edd73bd32873e427f3e8357b10061a4d0b5b2_2_225x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/a/0/0/a00edd73bd32873e427f3e8357b10061a4d0b5b2_2_337x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/a/0/0/a00edd73bd32873e427f3e8357b10061a4d0b5b2_2_450x1000.jpeg 2x" data-dominant-color="EDEEEF"></a></div><p></p>
 <p>不用再费劲巴叉地换地区到美国地区了，香港可以直接用了，有没有人试验一下？</p>
-            <p><small>29 posts - 24 participants</small></p>
+            <p><small>30 posts - 25 participants</small></p>
             <p><a href="https://linux.do/t/topic/3292422">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3292422</link>
@@ -675,76 +741,6 @@ damn</p>
           <discourse:topicArchived>No</discourse:topicArchived>
           <guid isPermaLink="false">linux.do-topic-3292422</guid>
           <source url="https://linux.do/t/topic/3292422.rss">香港可以用 antigravity 了</source>
-        </item>
-        <item>
-          <title>TRAE 独家上线匿名模型 Kuka-T，全部用户限免两周</title>
-          <dc:creator><![CDATA[MineMine]]></dc:creator>
-          <category>前沿快讯</category>
-          <description><![CDATA[
-            <p><a href="https://mp.weixin.qq.com/s/ulzv3V4s3beInUaRj1eZ_A" class="onebox" target="_blank" rel="noopener nofollow ugc">https://mp.weixin.qq.com/s/ulzv3V4s3beInUaRj1eZ_A</a></p>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/d/4/9/d49b8a4cbdc771a3c8f8d0d4bc75ea4c605886ab.jpeg" data-download-href="/uploads/short-url/ukOsXIzBhjeZJE8Fa1us2O4jnib.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/d/4/9/d49b8a4cbdc771a3c8f8d0d4bc75ea4c605886ab_2_690x294.jpeg" alt="image" data-base62-sha1="ukOsXIzBhjeZJE8Fa1us2O4jnib" width="690" height="294" srcset="https://cdn3.ldstatic.com/optimized/4X/d/4/9/d49b8a4cbdc771a3c8f8d0d4bc75ea4c605886ab_2_690x294.jpeg, https://cdn3.ldstatic.com/original/4X/d/4/9/d49b8a4cbdc771a3c8f8d0d4bc75ea4c605886ab.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/d/4/9/d49b8a4cbdc771a3c8f8d0d4bc75ea4c605886ab.jpeg 2x" data-dominant-color="5B6571"></a></div><p></p>
-            <p><small>13 posts - 11 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3292408">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3292408</link>
-          <pubDate>Thu, 03 Dec 2026 05:17:06 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3292408</guid>
-          <source url="https://linux.do/t/topic/3292408.rss">TRAE 独家上线匿名模型 Kuka-T，全部用户限免两周</source>
-        </item>
-        <item>
-          <title>Gemini 4 Neon 猫榜编程分数 | 又一个 Perfect 档位</title>
-          <dc:creator><![CDATA[Eeevan]]></dc:creator>
-          <category>前沿快讯</category>
-          <description><![CDATA[
-            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/5/2/e/52ea9b0be2a850096c10c3ec0bb3c6ba25f6959b.png" data-download-href="/uploads/short-url/bPvN9LHdasaf3lXxMDu0jfIoFS3.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/5/2/e/52ea9b0be2a850096c10c3ec0bb3c6ba25f6959b_2_690x425.png" alt="image" data-base62-sha1="bPvN9LHdasaf3lXxMDu0jfIoFS3" width="690" height="425" srcset="https://cdn3.ldstatic.com/optimized/4X/5/2/e/52ea9b0be2a850096c10c3ec0bb3c6ba25f6959b_2_690x425.png, https://cdn3.ldstatic.com/optimized/4X/5/2/e/52ea9b0be2a850096c10c3ec0bb3c6ba25f6959b_2_1035x637.png 1.5x, https://cdn3.ldstatic.com/original/4X/5/2/e/52ea9b0be2a850096c10c3ec0bb3c6ba25f6959b.png 2x" data-dominant-color="ECEBE0"></a></div><p></p>
-<div class="md-table">
-<table>
-<thead>
-<tr>
-<th>任务Q批注</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/5/e/85e156f060b2bdedd649fdb654796cf94e4e7493.png" data-download-href="/uploads/short-url/j6mi4k8hC2NWm5aV8ImpDHwVrFx.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/8/5/e/85e156f060b2bdedd649fdb654796cf94e4e7493.png" alt="image" data-base62-sha1="j6mi4k8hC2NWm5aV8ImpDHwVrFx" width="380" height="119"></a></div></td>
-</tr>
-</tbody>
-</table>
-</div><p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/d/6/3/d630e8b3e537e0833d6535c075c315092e55e9f6.png" data-download-href="/uploads/short-url/uyOXScP8wf3EX0UUDCB2sZUl7vw.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/d/6/3/d630e8b3e537e0833d6535c075c315092e55e9f6_2_690x213.png" alt="image" data-base62-sha1="uyOXScP8wf3EX0UUDCB2sZUl7vw" width="690" height="213" srcset="https://cdn3.ldstatic.com/optimized/4X/d/6/3/d630e8b3e537e0833d6535c075c315092e55e9f6_2_690x213.png, https://cdn3.ldstatic.com/optimized/4X/d/6/3/d630e8b3e537e0833d6535c075c315092e55e9f6_2_1035x319.png 1.5x, https://cdn3.ldstatic.com/original/4X/d/6/3/d630e8b3e537e0833d6535c075c315092e55e9f6.png 2x" data-dominant-color="F8F7F7"></a></div><p></p>
-<p>榜单：<a href="https://llm2014.github.io/llm_benchmark/#category=code_v3&amp;dataset=code_v3%7C2026-12%7C0" class="inline-onebox" rel="noopener nofollow ugc">致知｜大模型智力长期追踪榜单</a></p>
-<p>评测文章尚未发布</p>
-            <p><small>12 posts - 12 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3292287">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3292287</link>
-          <pubDate>Thu, 03 Dec 2026 04:53:01 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3292287</guid>
-          <source url="https://linux.do/t/topic/3292287.rss">Gemini 4 Neon 猫榜编程分数 | 又一个 Perfect 档位</source>
-        </item>
-        <item>
-          <title>香港地区也可以使用反重力了</title>
-          <dc:creator><![CDATA[sdj123]]></dc:creator>
-          <category>前沿快讯</category>
-          <description><![CDATA[
-            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/5/5/b/55bdeb51d39be0d2d6780ea9956719e9cda98fb2.jpeg" data-download-href="/uploads/short-url/cevu4tltyYtLuMJ9NLpLq5WWs8y.jpeg?dl=1" title="5cba8b7e5b3c3c81175286b6888a527c_720" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/5/5/b/55bdeb51d39be0d2d6780ea9956719e9cda98fb2_2_225x500.jpeg" alt="5cba8b7e5b3c3c81175286b6888a527c_720" data-base62-sha1="cevu4tltyYtLuMJ9NLpLq5WWs8y" width="225" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/5/5/b/55bdeb51d39be0d2d6780ea9956719e9cda98fb2_2_225x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/5/5/b/55bdeb51d39be0d2d6780ea9956719e9cda98fb2_2_337x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/5/5/b/55bdeb51d39be0d2d6780ea9956719e9cda98fb2_2_450x1000.jpeg 2x" data-dominant-color="191A19"></a></div><p></p>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/f/6/6/f6651bc6273c207613cc59c9ec6c649d86460ec7.png" data-download-href="/uploads/short-url/z9I53XJj5M58nDg9sFHHPpg3VfV.png?dl=1" title="e6a7a0d6d5227625ffb50341831fb103" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/f/6/6/f6651bc6273c207613cc59c9ec6c649d86460ec7.png" alt="e6a7a0d6d5227625ffb50341831fb103" data-base62-sha1="z9I53XJj5M58nDg9sFHHPpg3VfV" width="571" height="392"></a></div><p></p>
-<p>包含之前用香港卡支付，现在通通可以使用4n模型了</p>
-            <p><small>17 posts - 14 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3292201">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3292201</link>
-          <pubDate>Thu, 03 Dec 2026 04:34:01 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3292201</guid>
-          <source url="https://linux.do/t/topic/3292201.rss">香港地区也可以使用反重力了</source>
         </item>
   </channel>
 </rss>

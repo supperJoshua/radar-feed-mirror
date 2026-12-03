@@ -1,7 +1,408 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-<updated>2026-12-03T08:37:23Z</updated>
-<id>https://rss.reddit.com/</id>
-<link rel="self" href="https://rss.reddit.com/" type="application/atom+xml" />
-<title>Not Found</title>
-</feed>
+<rss version="2.0"><channel>
+<title>Reddit · FreeEBOOKS</title>
+<link>https://api.pullpush.io/reddit/search/submission/?subreddit=FreeEBOOKS&amp;size=30&amp;sort=desc&amp;sort_type=created_utc</link>
+<description>Reddit · FreeEBOOKS（GitHub Actions 镜像）</description>
+<lastBuildDate>Thu, 03 Dec 2026 09:34:14 +0000</lastBuildDate>
+<item>
+<title>&quot;A Half-Second Too Late&quot;</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x50vdr/a_halfsecond_too_late/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x50vdr/a_halfsecond_too_late/</guid>
+<pubDate>Tue, 13 Oct 2026 16:11:57 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Fantasy</category>
+</item>
+<item>
+<title>[Kindle] Work Less, Not Faster: AI Automation for Beginners. Free until Oct 18</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x50o1s/kindle_work_less_not_faster_ai_automation_for/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x50o1s/kindle_work_less_not_faster_ai_automation_for/</guid>
+<pubDate>Tue, 13 Oct 2026 16:04:18 +0000</pubDate>
+<description><![CDATA[Hey, i wrote this one and its free on kindle for the next 3 days (until oct 15, US time)
+
+its a beginners guide to automating the boring parts of your job with AI, but the tools dont show up until chapter 7 on purpose. most automation fails because people automate a messy process, so the book is about cleaning up the work first and only then letting a machine do the rule based steps. no coding needed
+
+you follow one real task from your own job through the whole thing, plus an example of an invoicing process that goes from 11 steps down to 4.
+
+[Link a Amazon](https://www.amazon.com/dp/B0HKY4BHCN)
+
+if you read it, an honest review on amazon would help a lot, good or bad. thanks]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Nonfiction</category>
+</item>
+<item>
+<title>[Fantasy] The Crown of the Black Swan by Sofia Lazuli — a Swan Lake retelling from the black swan&#x27;s point of view (FREE on Kindle)</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x50jq8/fantasy_the_crown_of_the_black_swan_by_sofia/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x50jq8/fantasy_the_crown_of_the_black_swan_by_sofia/</guid>
+<pubDate>Tue, 13 Oct 2026 16:00:11 +0000</pubDate>
+<description><![CDATA[Hi everyone! I'm the author of The Crown of the Black Swan, and it's free on Kindle for a limited time (through \[END DATE\]).
+
+What if the "villain" of Swan Lake was just the daughter nobody looked at?
+
+Odile and Odette are twin princesses. When the Crystal of the Realm answers Odette with golden light and answers Odile with darkness, their father, King Rothbart, decides who is worthy of the crown and who must "learn her place." So Odile learns to smile like her sister, walk like her sister, even laugh like her sister... until one night in a village square, a stubborn peasant named Siegfried and a song nobody told her to sing make her wonder what she could be if she stopped asking permission.
+
+What you can expect:
+
+• A familiar fairy tale told from the side it never bothered to tell
+
+• Twin sisters, a ruling father who happens to be a powerful mage, and a crown that only has room for one
+
+• Sharp banter, a slow-burn spark with an unlikely companion, and a heroine with plenty of pride and plenty of flaws
+
+• A quick, atmospheric read (about 117 Kindle pages)
+
+Content note: this story leans into strong emotions and character traits like narcissism, self-love, and a fair bit of second]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Fantasy</category>
+</item>
+<item>
+<title>[Free] The Reseller&#x27;s Guide to World Domination (Well, Sort of...) by Michael Markuson [Business]</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x50doc/free_the_resellers_guide_to_world_domination_well/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x50doc/free_the_resellers_guide_to_world_domination_well/</guid>
+<pubDate>Tue, 13 Oct 2026 15:53:47 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>I&#x27;m an Author!</category>
+</item>
+<item>
+<title>The Bourbon Heir’s Secret</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4zyjp/the_bourbon_heirs_secret/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4zyjp/the_bourbon_heirs_secret/</guid>
+<pubDate>Tue, 13 Oct 2026 15:37:45 +0000</pubDate>
+<description><![CDATA[Spicy and sweet romance. Small mountain town. ]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Romance</category>
+</item>
+<item>
+<title>Best Friend Effort Struggle  - Two Friends, One Promise, A thousand Struggles   [Romanc]   [FREE]</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4zxcv/best_friend_effort_struggle_two_friends_one/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4zxcv/best_friend_effort_struggle_two_friends_one/</guid>
+<pubDate>Tue, 13 Oct 2026 15:36:30 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Romance</category>
+</item>
+<item>
+<title>[ Removed by moderator ]</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4zv38/free_until_oct_15_someone_hands_you_a_guitar_and/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4zv38/free_until_oct_15_someone_hands_you_a_guitar_and/</guid>
+<pubDate>Tue, 13 Oct 2026 15:34:15 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>I&#x27;m an Author!</category>
+</item>
+<item>
+<title>🎄 Um namoro de mentira. Um prazo pra acabar. E sentimentos que não estavam no combinado.</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4ygvq/um_namoro_de_mentira_um_prazo_pra_acabar_e/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4ygvq/um_namoro_de_mentira_um_prazo_pra_acabar_e/</guid>
+<pubDate>Tue, 13 Oct 2026 14:40:54 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Romance</category>
+</item>
+<item>
+<title>[Kindle] The Compounding Life: Wealth, Health, and Judgement Engineered, by Jason Hsieh - FREE until October 16th</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4x4kb/kindle_the_compounding_life_wealth_health_and/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4x4kb/kindle_the_compounding_life_wealth_health_and/</guid>
+<pubDate>Tue, 13 Oct 2026 13:48:26 +0000</pubDate>
+<description><![CDATA[https://www.amazon.com/dp/B0HMPNJGL2]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Nonfiction</category>
+</item>
+<item>
+<title>The Hidden Love Letters: A Later In Life Romance Mystery</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4v7i5/the_hidden_love_letters_a_later_in_life_romance/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4v7i5/the_hidden_love_letters_a_later_in_life_romance/</guid>
+<pubDate>Tue, 13 Oct 2026 12:23:54 +0000</pubDate>
+<description><![CDATA[Cozy mystery. Later-in-life romance. ]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Fiction</category>
+</item>
+<item>
+<title>What AI Can Do For Your Business: A 40-Minute Audit to Find the Work AI Should Do, Use the AI You Already Pay For, and Know What Never to Hand Over</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4uh50/what_ai_can_do_for_your_business_a_40minute_audit/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4uh50/what_ai_can_do_for_your_business_a_40minute_audit/</guid>
+<pubDate>Tue, 13 Oct 2026 11:47:39 +0000</pubDate>
+<description><![CDATA[https://www.amazon.com/dp/B0HM35SGS9]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Nonfiction</category>
+</item>
+<item>
+<title>Amazon.com: When Admin Eats Billable Time: Why Professional Services Lose Hours — and How to Get Them Back (Stratiform Field Manuals Book 1) eBook : R, DS: Kindle Store</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4u1wv/amazoncom_when_admin_eats_billable_time_why/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4u1wv/amazoncom_when_admin_eats_billable_time_why/</guid>
+<pubDate>Tue, 13 Oct 2026 11:25:02 +0000</pubDate>
+<description><![CDATA[A focused, practical guide to admin billable — done properly.
+
+This book delivers on its title with clear, honest content and practical takeaways you can use straight away. Whether you're coming to the topic fresh or want to go deeper, you'll find genuine value and actionable ideas throughout. Pick it up free today and start making progress.
+
+🇬🇧 UK: [https://www.amazon.co.uk/dp/B0GHZKDD5M](https://www.amazon.co.uk/dp/B0GHZKDD5M)
+
+🇺🇸 US: [https://www.amazon.com/dp/B0GHZKDD5M](https://www.amazon.com/dp/B0GHZKDD5M)]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>I&#x27;m an Author!</category>
+</item>
+<item>
+<title>[FREE] Moment of Truth — A Dark Psychological Horror Novella (Kindle, Oct 13–17)</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4tp22/free_moment_of_truth_a_dark_psychological_horror/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4tp22/free_moment_of_truth_a_dark_psychological_horror/</guid>
+<pubDate>Tue, 13 Oct 2026 11:05:08 +0000</pubDate>
+<description><![CDATA[What if your darkest wish actually came true?
+
+Consumed by jealousy, Ray wishes for the impossible: to become a mouse and secretly spy on his wife. But some wishes come with a price. And Ray is about to discover that getting exactly what you want can be worse than your worst nightmare.
+
+**Moment of Truth** is a dark psychological horror story about obsession, jealousy, and the terrifying consequences of a desperate wish. **Free on Kindle October 13–17, 2026.** No Kindle Unlimited subscription required.
+
+https://www.amazon.com/dp/B0HM3Z35G9]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Horror</category>
+</item>
+<item>
+<title>[Free] Newborn Baby Care: Complete Guide for 0 to 1 Year Old Baby Care For Every New Mother</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4tj6g/free_newborn_baby_care_complete_guide_for_0_to_1/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4tj6g/free_newborn_baby_care_complete_guide_for_0_to_1/</guid>
+<pubDate>Tue, 13 Oct 2026 10:56:35 +0000</pubDate>
+<description><![CDATA[FREE for 5 Days Only! (Oct 13-17, 2026)
+
+\*\*Book:\*\* Newborn Baby Care - Complete Guide for 0 to 1 Year Old Baby Care For Every New Mother
+
+\*\*Author:\*\* Advocate Ramkrishna Gupta
+
+\*\*Description:\*\*
+A complete survival guide for new parents! Covers:
+- Feeding & Breastfeeding
+- Sleep Routines & Soothing Techniques
+- Diapering, Bathing & Health Care
+- Bonding & First Month Development
+
+Perfect for every new mom!
+
+\*\*Amazon Link:\*\* [https://a.co/d/0g2xf5N7](https://a.co/d/0g2xf5N7)
+
+\*\*Genre:\*\* Parenting / Newborn Care / Motherhood
+
+Free on Kindle - Limited Time!]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Nonfiction</category>
+</item>
+<item>
+<title>Free: IOH: GODCODE</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4tese/free_ioh_godcode/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4tese/free_ioh_godcode/</guid>
+<pubDate>Tue, 13 Oct 2026 10:50:03 +0000</pubDate>
+<description><![CDATA[https://www.amazon.com/dp/B0HH7L17MS]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category> Science Fiction</category>
+</item>
+<item>
+<title>&quot;The Dance of the Mayflies&quot; by Casey B. Knight - psychological horror</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4t915/the_dance_of_the_mayflies_by_casey_b_knight/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4t915/the_dance_of_the_mayflies_by_casey_b_knight/</guid>
+<pubDate>Tue, 13 Oct 2026 10:40:52 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Horror</category>
+</item>
+<item>
+<title>[Kindle] Air Fryer Cookbook for Beginners and Families by Mikhail Mishin [Free until: October 14, 2026]</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4t55y/kindle_air_fryer_cookbook_for_beginners_and/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4t55y/kindle_air_fryer_cookbook_for_beginners_and/</guid>
+<pubDate>Tue, 13 Oct 2026 10:34:19 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>I&#x27;m an Author!</category>
+</item>
+<item>
+<title>Arc readers wanted for Kids book</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4s15z/arc_readers_wanted_for_kids_book/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4s15z/arc_readers_wanted_for_kids_book/</guid>
+<pubDate>Tue, 13 Oct 2026 09:25:53 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Kids</category>
+</item>
+<item>
+<title>[Kindle] Scrap to Sovereign: Book 1 – Floor Zero: A LitRPG Progression Fantasy by Divyansh (Free through Oct 15)</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4qznb/kindle_scrap_to_sovereign_book_1_floor_zero_a/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4qznb/kindle_scrap_to_sovereign_book_1_floor_zero_a/</guid>
+<pubDate>Tue, 13 Oct 2026 08:17:07 +0000</pubDate>
+<description><![CDATA[https://mybook.to/Scrap_to_sovereignity]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Fantasy</category>
+</item>
+<item>
+<title>[PDF] A Very Fast U-Turn - T. O&#x27;Shea</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4qm5l/pdf_a_very_fast_uturn_t_oshea/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4qm5l/pdf_a_very_fast_uturn_t_oshea/</guid>
+<pubDate>Tue, 13 Oct 2026 07:51:57 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>I&#x27;m an Author!</category>
+</item>
+<item>
+<title>Free for the next 5 days on Kindle - The Wasted Half Hour: Why Your One-to-Ones Aren&#x27;t Working</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4q1sc/free_for_the_next_5_days_on_kindle_the_wasted/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4q1sc/free_for_the_next_5_days_on_kindle_the_wasted/</guid>
+<pubDate>Tue, 13 Oct 2026 07:14:20 +0000</pubDate>
+<description><![CDATA[Look at your calendar. Somewhere in there are the one-to-ones — thirty minutes each, recurring, sitting quietly among the things that feel more urgent.  
+  
+You have probably cancelled one this month. They are probably status updates. You probably come out knowing nothing you did not know going in.  
+  
+That is not because you are a bad manager. It is because you were given a recurring calendar slot and no instructions about what to put in it.  
+  
+This book fixes the structure around the half hour. You will learn what a one-to-one is actually for.   
+  
+Five practical tools, a worked example from a real workplace in every chapter, and a checklist you can use tomorrow.  
+  
+Stop wasting your most useful half hour. Buy now
+
+GB - [https://www.amazon.co.uk/dp/B0HM9MPQY3](https://www.amazon.co.uk/dp/B0HM9MPQY3)
+
+US - [https://www.amazon.com/dp/B0HM9MPQY3](https://www.amazon.com/dp/B0HM9MPQY3)]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>I&#x27;m an Author!</category>
+</item>
+<item>
+<title>https://luxevisionglobal.gumroad.com/l/ektjsf</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4oyb7/httpsluxevisionglobalgumroadcomlektjsf/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4oyb7/httpsluxevisionglobalgumroadcomlektjsf/</guid>
+<pubDate>Tue, 13 Oct 2026 06:05:40 +0000</pubDate>
+<description><![CDATA[https://luxevisionglobal.gumroad.com/l/ektjsf]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>I&#x27;m an Author!</category>
+</item>
+<item>
+<title>The September 2026 edit of CLASSICAL MECHANICS by Konstantin K. Likharev, the first part of his Essential Graduate Physics series of lecture notes and solved problems, is available for download from Stony Brook University&#x27;s Academic Commons – no fee, no registration.</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4oxn6/the_september_2026_edit_of_classical_mechanics_by/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4oxn6/the_september_2026_edit_of_classical_mechanics_by/</guid>
+<pubDate>Tue, 13 Oct 2026 06:04:30 +0000</pubDate>
+<description><![CDATA[Besides the standard graduate-level CM curriculum topics, this course includes interrelated chapters on Deformation and Elasticity, Fluid Mechanics, and Deterministic Chaos.]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Science &amp; Nature</category>
+</item>
+<item>
+<title>[FREE] High-Protein Meal Prep for Beginners — 8 Weekly Plans with 30 g+ Protein in Every Lunch and Dinner, Macros Calculated from USDA Data, One Shopping List and One Sunday Cook Session a Week (Kindle, free until Oct 17)</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4k9oj/free_highprotein_meal_prep_for_beginners_8_weekly/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4k9oj/free_highprotein_meal_prep_for_beginners_8_weekly/</guid>
+<pubDate>Tue, 13 Oct 2026 01:53:07 +0000</pubDate>
+<description><![CDATA[Author here. Real high-protein meals, and numbers you can trust.
+
+
+
+• One shopping list for two
+
+• One Sunday cook session
+
+• A plan for every breakfast
+
+• A freezer box for Friday
+
+• Starter Week
+
+
+
+Free on Kindle until Oct 17. If you try a recipe, an honest review helps a lot.]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Cooking</category>
+</item>
+<item>
+<title>[Free] Boring Luck, a comic fantasy about the world&#x27;s most unqualified detective (Kindle, 14th - 16th)</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4iufa/free_boring_luck_a_comic_fantasy_about_the_worlds/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4iufa/free_boring_luck_a_comic_fantasy_about_the_worlds/</guid>
+<pubDate>Tue, 13 Oct 2026 00:43:57 +0000</pubDate>
+<description><![CDATA[Tobias Pell can't add, can't remember speeches, and has never once done anything on purpose. He's now the king's Plot Finder. Free on Kindle from 14th - 16th October.]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Humor</category>
+</item>
+<item>
+<title>[Free] Boring Luck, a comic fantasy about the world&#x27;s most unqualified detective (Kindle, 13th - 16th)</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4ipdf/free_boring_luck_a_comic_fantasy_about_the_worlds/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4ipdf/free_boring_luck_a_comic_fantasy_about_the_worlds/</guid>
+<pubDate>Tue, 13 Oct 2026 00:36:51 +0000</pubDate>
+<description><![CDATA[&#x200B;
+
+Tobias Pell can't add, can't remember speeches, and has never once done anything on purpose. He's now the king's Plot Finder. Free on Kindle until 16th of October ]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Humor</category>
+</item>
+<item>
+<title>My novels for free</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4h7h8/my_novels_for_free/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4h7h8/my_novels_for_free/</guid>
+<pubDate>Mon, 12 Oct 2026 23:26:23 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Thriller</category>
+</item>
+<item>
+<title>[FREE KINDLE] The Lie We Live by Dana Konja | Psychological Suspense Thriller | Free October 12–14</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4f776/free_kindle_the_lie_we_live_by_dana_konja/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4f776/free_kindle_the_lie_we_live_by_dana_konja/</guid>
+<pubDate>Mon, 12 Oct 2026 21:56:40 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Thriller</category>
+</item>
+<item>
+<title>Free on Amazon &amp; Kindle U GRAM BAGS: Bad Decisions, a dark comedy memoir, free Oct 12–13</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4f06e/free_on_amazon_kindle_u_gram_bags_bad_decisions_a/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4f06e/free_on_amazon_kindle_u_gram_bags_bad_decisions_a/</guid>
+<pubDate>Mon, 12 Oct 2026 21:48:20 +0000</pubDate>
+<description><![CDATA[A friend of mine wrote this memoir and it's free on Amazon today and tomorrow, so I'm helping spread the word. I'm reading it right now and so far it's hilarious. It's his true story of growing up in small-town NorCal and ignoring every bit of good advice he ever got, and fair warning, there's drugs, crime, and plenty of swearing.]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Humor</category>
+</item>
+<item>
+<title>The Librarian&#x27;s Stockings by Brenda Martin – Erotica [FREE Till Friday 16th October] [Erotic Romance] [Online Dating] [Stockings &amp; Heels]</title>
+<link>https://www.reddit.com/r/FreeEBOOKS/comments/1x4ejdg/the_librarians_stockings_by_brenda_martin_erotica/</link>
+<guid>https://www.reddit.com/r/FreeEBOOKS/comments/1x4ejdg/the_librarians_stockings_by_brenda_martin_erotica/</guid>
+<pubDate>Mon, 12 Oct 2026 21:28:48 +0000</pubDate>
+<description><![CDATA[In September 2025, I sat down to write a short erotic story about a middle-aged librarian called Eva. I had no idea I'd still be writing about her a year later.
+
+That experiment became *The Librarian's Stockings*, the first short story of what has now grown into a series of 15 adventures following Eva as she explores her desires and gradually discovers a confidence she never knew she had.
+
+Eva isn't a glamorous twenty-something heroine. She's an ordinary, middle-aged woman whose life has become rather predictable. But when she joins a dating app and a flirtatious stranger asks her to wear stockings and heels for their first date, she finds herself considering possibilities she'd never previously entertained.
+
+What starts with a simple request becomes the beginning of a much bigger adventure.
+
+I never intended to write a series when I created Eva. But as I wrote one story, I became curious about her, what would happen next? what else might she say yes to?
+
+A year later, I'm still exploring those questions.
+
+*The Librarian's Stockings* will always have a special place in my heart. It marks the beginning of Eva's journey, but also the beginning of mine as a fiction writer.
+
+**The Kind]]></description>
+<category>reddit</category>
+<category>FreeEBOOKS</category>
+<category>Erotica</category>
+</item>
+</channel></rss>

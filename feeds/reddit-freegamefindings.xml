@@ -1,7 +1,348 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-<updated>2026-12-03T08:37:22Z</updated>
-<id>https://rss.reddit.com/</id>
-<link rel="self" href="https://rss.reddit.com/" type="application/atom+xml" />
-<title>Not Found</title>
-</feed>
+<rss version="2.0"><channel>
+<title>Reddit · FreeGameFindings</title>
+<link>https://api.pullpush.io/reddit/search/submission/?subreddit=FreeGameFindings&amp;size=30&amp;sort=desc&amp;sort_type=created_utc</link>
+<description>Reddit · FreeGameFindings（GitHub Actions 镜像）</description>
+<lastBuildDate>Thu, 03 Dec 2026 09:34:03 +0000</lastBuildDate>
+<item>
+<title>[Browser] (Game) Arsenal Zero – free collect-and-extract game, mobile + PC</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x4q6fc/browser_game_arsenal_zero_free_collectandextract/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x4q6fc/browser_game_arsenal_zero_free_collectandextract/</guid>
+<pubDate>Tue, 13 Oct 2026 07:22:37 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Random</category>
+</item>
+<item>
+<title>[Steam] (DLC) Realm of the Mad God: Starter Pack</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x48649/steam_dlc_realm_of_the_mad_god_starter_pack/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x48649/steam_dlc_realm_of_the_mad_god_starter_pack/</guid>
+<pubDate>Mon, 12 Oct 2026 17:29:55 +0000</pubDate>
+<description><![CDATA[[https://store.steampowered.com/news/app/200210/view/698778060405607606](https://store.steampowered.com/news/app/200210/view/698778060405607606)]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Free DLC Being Delisted</category>
+</item>
+<item>
+<title>[Steam] (Other) Vaultbreakers Alpha Starter Pack</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x47s9b/steam_other_vaultbreakers_alpha_starter_pack/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x47s9b/steam_other_vaultbreakers_alpha_starter_pack/</guid>
+<pubDate>Mon, 12 Oct 2026 17:15:16 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category></category>
+</item>
+<item>
+<title>[Steam](DLC) Drakin Armoury Pack for Rotwood</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x3ypm2/steamdlc_drakin_armoury_pack_for_rotwood/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x3ypm2/steamdlc_drakin_armoury_pack_for_rotwood/</guid>
+<pubDate>Mon, 12 Oct 2026 10:51:41 +0000</pubDate>
+<description><![CDATA[https://store.steampowered.com/app/5067220/Rotwood_Drakin_Armoury_Pack/]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Paid Base Game</category>
+</item>
+<item>
+<title>• [PC/PS5/Xbox] (Alpha/Beta) GTA VI Early Access Allocation</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x3gi7t/pcps5xbox_alphabeta_gta_vi_early_access_allocation/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x3gi7t/pcps5xbox_alphabeta_gta_vi_early_access_allocation/</guid>
+<pubDate>Sun, 11 Oct 2026 19:04:02 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category></category>
+</item>
+<item>
+<title>[Steam] (Game) SQUASER 2</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x3e3n9/steam_game_squaser_2/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x3e3n9/steam_game_squaser_2/</guid>
+<pubDate>Sun, 11 Oct 2026 17:30:01 +0000</pubDate>
+<description><![CDATA[https://givee.club/en/event/1376]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Tasks</category>
+</item>
+<item>
+<title>[Steam] (Game) SoundKilla</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x33ik0/steam_game_soundkilla/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x33ik0/steam_game_soundkilla/</guid>
+<pubDate>Sun, 11 Oct 2026 09:08:29 +0000</pubDate>
+<description><![CDATA[*I'm stopping development of this version of SoundKilla, and it will be retired from the Steam store on or after January 11, 2027.* ([here](https://store.steampowered.com/news/app/2888190/view/714540659097209844))]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>F2P to Paid</category>
+</item>
+<item>
+<title>[PC/Steam] (Game) Night-Shift Nowhere –   Demo of a Chaotic Survival Horror FPS Set in an Alien-Infested Facility</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x2y08b/pcsteam_game_nightshift_nowhere_demo_of_a_chaotic/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x2y08b/pcsteam_game_nightshift_nowhere_demo_of_a_chaotic/</guid>
+<pubDate>Sun, 11 Oct 2026 03:40:37 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category></category>
+</item>
+<item>
+<title>[PC/Steam] (Game) Night-Shift Nowhere – Demo of a Chaotic Survival Horror FPS Set in an Alien-Infested Facility</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x2xx6p/pcsteam_game_nightshift_nowhere_demo_of_a_chaotic/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x2xx6p/pcsteam_game_nightshift_nowhere_demo_of_a_chaotic/</guid>
+<pubDate>Sun, 11 Oct 2026 03:35:58 +0000</pubDate>
+<description><![CDATA[https://www.youtube.com/watch?v=kTcCY-2yrfg&time_continue=5&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fwww.reddit.com%2F&embeds_referring_origin=https%3A%2F%2Fwww.reddit.com]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category></category>
+</item>
+<item>
+<title>[Steam] (Game) Grid Tactics: Duel</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x2aoge/steam_game_grid_tactics_duel/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x2aoge/steam_game_grid_tactics_duel/</guid>
+<pubDate>Sat, 10 Oct 2026 09:09:03 +0000</pubDate>
+<description><![CDATA[*There is still a lot of development work to complete before the game officially switches to a buy-to-play model. (*[***here***](https://store.steampowered.com/news/app/3294170/view/698778060405607301)*)*]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>F2P to Paid</category>
+</item>
+<item>
+<title>[Steam] (Game) Grid Tactics: Duel on Steam</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x2am61/steam_game_grid_tactics_duel_on_steam/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x2am61/steam_game_grid_tactics_duel_on_steam/</guid>
+<pubDate>Sat, 10 Oct 2026 09:05:04 +0000</pubDate>
+<description><![CDATA[There is still a lot of development work to complete before the game officially switches to a buy-to-play model. ([**here**](https://store.steampowered.com/news/app/3294170/view/698778060405607301))]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>F2P to Paid</category>
+</item>
+<item>
+<title>[Steam] (Game) Soulknight Survivor</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x1z0q3/steam_game_soulknight_survivor/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x1z0q3/steam_game_soulknight_survivor/</guid>
+<pubDate>Fri, 09 Oct 2026 22:32:38 +0000</pubDate>
+<description><![CDATA[/r/survivorslikes/comments/1x1yy9i/soulknight_survivor_free_to_play/]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category></category>
+</item>
+<item>
+<title>[Steam] (Game) BDSM: Big Drunk Satanic Massacre / Lord of the Dark Castle / Felix Jumpman / A Game of Changes</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x1uekr/steam_game_bdsm_big_drunk_satanic_massacre_lord/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x1uekr/steam_game_bdsm_big_drunk_satanic_massacre_lord/</guid>
+<pubDate>Fri, 09 Oct 2026 19:21:50 +0000</pubDate>
+<description><![CDATA[https://givee.club/event/1463]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Random</category>
+</item>
+<item>
+<title>[Steam] (Game) Fishermurs</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x1kar2/steam_game_fishermurs/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x1kar2/steam_game_fishermurs/</guid>
+<pubDate>Fri, 09 Oct 2026 12:39:34 +0000</pubDate>
+<description><![CDATA[https://gleam.io/kOJHT/free-steam-keys-of-fishermurs]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Restocked</category>
+</item>
+<item>
+<title>[Steam] (Game) Fly Over! 100KM! Mountains! on Steam</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x1h6fg/steam_game_fly_over_100km_mountains_on_steam/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x1h6fg/steam_game_fly_over_100km_mountains_on_steam/</guid>
+<pubDate>Fri, 09 Oct 2026 09:50:00 +0000</pubDate>
+<description><![CDATA[If you haven't added it to your library yet, you can add it for free before November 16, 2026. ([link](https://store.steampowered.com/news/app/3943750/view/715666559007197129))]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>F2P to Paid</category>
+</item>
+<item>
+<title>[Epic Games Mobile] (Game) The Big Con</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x0td4t/epic_games_mobile_game_the_big_con/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x0td4t/epic_games_mobile_game_the_big_con/</guid>
+<pubDate>Thu, 08 Oct 2026 15:07:06 +0000</pubDate>
+<description><![CDATA[# 📝 [Transactions Page](https://www.epicgames.com/account/transactions?productName=egs) (To see if you claimed or not)
+
+# ⏩ Instant Checkout (Login to [Epic Games](https://store.epicgames.com/) first to use)
+
+|Item|Instant Checkout|
+|:-|:-|
+|🎮 **CLAIM ALL**|[Android & iOS](https://store.epicgames.com/purchase?offers=1-6fe6ca3e7dae48ac80f9b5cd7b8947e5-dec6eafbe23f4ae2896f3ec0d3310816&offers=1-6fe6ca3e7dae48ac80f9b5cd7b8947e5-1932908ab2624cb4b100cd44d0ee4584)|
+|🎮﻿ **The Big Con**|[Android](https://store.epicgames.com/purchase?offers=1-6fe6ca3e7dae48ac80f9b5cd7b8947e5-dec6eafbe23f4ae2896f3ec0d3310816)／[iOS](https://store.epicgames.com/purchase?offers=1-6fe6ca3e7dae48ac80f9b5cd7b8947e5-1932908ab2624cb4b100cd44d0ee4584)|
+
+# 🎮 The Big Con
+
+* **⌛ Rating／⛔ Blacklist**｜Russia]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Regional Issues</category>
+</item>
+<item>
+<title>[Epic Games] (Game) TerraScape</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x0t6dn/epic_games_game_terrascape/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x0t6dn/epic_games_game_terrascape/</guid>
+<pubDate>Thu, 08 Oct 2026 15:00:00 +0000</pubDate>
+<description><![CDATA[https://store.epicgames.com/p/terrascape-2b12b1]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category></category>
+</item>
+<item>
+<title>[Epic Games] (Game) Out of Sight</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x0t6dp/epic_games_game_out_of_sight/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x0t6dp/epic_games_game_out_of_sight/</guid>
+<pubDate>Thu, 08 Oct 2026 15:00:00 +0000</pubDate>
+<description><![CDATA[https://store.epicgames.com/p/out-of-sight-b96ca8]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category></category>
+</item>
+<item>
+<title>[Steam] (Game) Ultimechs VR</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x0rgh0/steam_game_ultimechs_vr/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x0rgh0/steam_game_ultimechs_vr/</guid>
+<pubDate>Thu, 08 Oct 2026 13:50:40 +0000</pubDate>
+<description><![CDATA[We want to let our players know that we’ll soon be retiring online multiplayer support for Ultimechs and will transition the game to a single-player-only experience.
+
+You’ll still be able to jump into the arena and enjoy Ultimechs in single-player mode after multiplayer services end on **October 20, 2026**. On that date, the game will also be delisted from the Steam Store alongside the Ultimechs Spectator, which will no longer be able to spectate any matches.
+
+In preparation for this, in-app purchases have been disabled in the game, but you will still be able to spend any UltiCoins you have purchased already, even after multiplayer services have ended.
+
+Thank you to everyone who has competed in the arena with us over the years. Keep those GauntJets flying!
+
+The Announcement:
+
+[https://steamcommunity.com/games/1657780/announcements/detail/711162959377728505](https://steamcommunity.com/games/1657780/announcements/detail/711162959377728505)]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Delisted Game</category>
+</item>
+<item>
+<title>[Steam](Game) Free steam game post I found</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x0pbdj/steamgame_free_steam_game_post_i_found/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x0pbdj/steamgame_free_steam_game_post_i_found/</guid>
+<pubDate>Thu, 08 Oct 2026 12:13:06 +0000</pubDate>
+<description><![CDATA[/r/ItzagudGiveaways/comments/1x0eyt0/giveaway_beat_cop_steam_key/]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category></category>
+</item>
+<item>
+<title>[STOVE] (Game) Primal Slideee Deluxe</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1x0kilu/stove_game_primal_slideee_deluxe/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1x0kilu/stove_game_primal_slideee_deluxe/</guid>
+<pubDate>Thu, 08 Oct 2026 07:20:39 +0000</pubDate>
+<description><![CDATA[https://store.onstove.com/en/games/3694]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Previously Given</category>
+</item>
+<item>
+<title>[Steam] (Game) Hex Reverse</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1wzs9us/steam_game_hex_reverse/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1wzs9us/steam_game_hex_reverse/</guid>
+<pubDate>Wed, 07 Oct 2026 09:40:56 +0000</pubDate>
+<description><![CDATA[https://store.steampowered.com/app/5257350/Hex_Reverse/]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>F2P To Paid</category>
+</item>
+<item>
+<title>[Playstation] (Game) Journey™ Collector’s Edition</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1wziqa4/playstation_game_journey_collectors_edition/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1wziqa4/playstation_game_journey_collectors_edition/</guid>
+<pubDate>Wed, 07 Oct 2026 00:25:12 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Read Comments</category>
+</item>
+<item>
+<title>[Steam] (DLC) Everwind - AW-51 - Pack</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1wz49zy/steam_dlc_everwind_aw51_pack/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1wz49zy/steam_dlc_everwind_aw51_pack/</guid>
+<pubDate>Tue, 06 Oct 2026 14:38:12 +0000</pubDate>
+<description><![CDATA[https://na.alienwarearena.com/ucf/show/2176307/boards/contest-and-giveaways-global/Giveaway/everwind-exclusive-aw-51-game-pack-key-giveaway]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Regional Issues｜Prior Work Required｜Paid Base Game｜10 ARP</category>
+</item>
+<item>
+<title>[Steam] (DLC) Everwind Exclusive AW-51 Game Pack</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1wz478c/steam_dlc_everwind_exclusive_aw51_game_pack/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1wz478c/steam_dlc_everwind_exclusive_aw51_game_pack/</guid>
+<pubDate>Tue, 06 Oct 2026 14:35:03 +0000</pubDate>
+<description><![CDATA[https://na.alienwarearena.com/ucf/show/2176307/boards/contest-and-giveaways-global/Giveaway/everwind-exclusive-aw-51-game-pack-key-giveaway]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category></category>
+</item>
+<item>
+<title>[PlayStation] (Game) Call of Duty®: WWII</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1wz2ww7/playstation_game_call_of_duty_wwii/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1wz2ww7/playstation_game_call_of_duty_wwii/</guid>
+<pubDate>Tue, 06 Oct 2026 13:41:27 +0000</pubDate>
+<description><![CDATA[https://store.playstation.com/pl-pl/product/EP0002-CUSA08634_00-CODWWIITHEGAME01]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category></category>
+</item>
+<item>
+<title>[PlayStation] (Game) Mafia III</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1wz2o51/playstation_game_mafia_iii/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1wz2o51/playstation_game_mafia_iii/</guid>
+<pubDate>Tue, 06 Oct 2026 13:30:50 +0000</pubDate>
+<description><![CDATA[https://store.playstation.com/en-gb/product/EP1001-CUSA03617_00-MAFIA30000000001]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category></category>
+</item>
+<item>
+<title>[DLsite] (Game) Kimoi Fantasy: Girth Makes Even the Ugliest a Harem King</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1wyre56/dlsite_game_kimoi_fantasy_girth_makes_even_the/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1wyre56/dlsite_game_kimoi_fantasy_girth_makes_even_the/</guid>
+<pubDate>Tue, 06 Oct 2026 02:35:20 +0000</pubDate>
+<description><![CDATA[https://www.dlsite.com/maniax/work/=/product_id/RJ112530.html]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Available until Oct 30 04:59 UTC</category>
+</item>
+<item>
+<title>[DLsite] (Game) Kimoi Fantasy: Girth Makes Even the Ugliest a Harem King</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1wyr7xx/dlsite_game_kimoi_fantasy_girth_makes_even_the/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1wyr7xx/dlsite_game_kimoi_fantasy_girth_makes_even_the/</guid>
+<pubDate>Tue, 06 Oct 2026 02:26:03 +0000</pubDate>
+<description><![CDATA[https://www.dlsite.com/maniax/work/=/product_id/RJ112530.html]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Available until Oct 31 04:59 UTC</category>
+</item>
+<item>
+<title>Exiled Giveaways and Itch.io Mega Threads</title>
+<link>https://www.reddit.com/r/FreeGameFindings/comments/1wydw69/exiled_giveaways_and_itchio_mega_threads/</link>
+<guid>https://www.reddit.com/r/FreeGameFindings/comments/1wydw69/exiled_giveaways_and_itchio_mega_threads/</guid>
+<pubDate>Mon, 05 Oct 2026 17:00:05 +0000</pubDate>
+<description><![CDATA[To increase visibility, the mega threads are posted on a weekly basis. This is being done following the overall discussion of Mega Threads via *FGF Update* - https://redd.it/jkxyzw
+
+---
+---
+
+Please use the below threads for your posts. :)
+
+[**Exiled Giveaways Mega Thread** (#2)](https://redd.it/p0ijjx)
+---
+[**Itchio Mega Thread** (#10)](https://redd.it/p0ik3q)
+---
+
+---
+
+---
+
+**Want to setup alerts to these threads? RSS Feed information can be found in our wiki!**
+
+**https://www.reddit.com/r/FreeGameFindings/wiki/rssfeed**
+
+Included is information about our discord bot and general RSS feed stuff. Definitely give it a look!]]></description>
+<category>reddit</category>
+<category>FreeGameFindings</category>
+<category>Mod Post</category>
+</item>
+</channel></rss>

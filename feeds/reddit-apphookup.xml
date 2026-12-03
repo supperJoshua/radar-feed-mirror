@@ -1,7 +1,313 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-<updated>2026-12-03T08:59:57Z</updated>
-<id>https://rss.reddit.com/</id>
-<link rel="self" href="https://rss.reddit.com/" type="application/atom+xml" />
-<title>Not Found</title>
-</feed>
+<rss version="2.0"><channel>
+<title>Reddit · AppHookup</title>
+<link>https://api.pullpush.io/reddit/search/submission/?subreddit=AppHookup&amp;size=30&amp;sort=desc&amp;sort_type=created_utc</link>
+<description>Reddit · AppHookup（GitHub Actions 镜像）</description>
+<lastBuildDate>Thu, 03 Dec 2026 09:34:12 +0000</lastBuildDate>
+<item>
+<title>[iOS][Tare][$2.99 -&gt; Free][Balance Logic Puzzle game about hanging mobiles]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x4z6ue/iostare299_freebalance_logic_puzzle_game_about/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x4z6ue/iostare299_freebalance_logic_puzzle_game_about/</guid>
+<pubDate>Tue, 13 Oct 2026 15:08:54 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>iOS Universal</category>
+</item>
+<item>
+<title>[iOS] [Tare : Balance Logic Puzzle] [$2.99 -&gt; Free Lifetime]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x4yiqc/ios_tare_balance_logic_puzzle_299_free_lifetime/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x4yiqc/ios_tare_balance_logic_puzzle_299_free_lifetime/</guid>
+<pubDate>Tue, 13 Oct 2026 14:42:53 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>iOS Universal</category>
+</item>
+<item>
+<title>[iOS] [AnyArt] [$34.99/year -&gt; $4.99 Lifetime] [Identify any painting or monument with your camera + daily art lessons]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x4y2ak/ios_anyart_3499year_499_lifetime_identify_any/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x4y2ak/ios_anyart_3499year_499_lifetime_identify_any/</guid>
+<pubDate>Tue, 13 Oct 2026 14:25:19 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>• Pending Mod Approval •</category>
+</item>
+<item>
+<title>I built Ferry, a News and RSS reader that puts the most widely covered story on top. 50 codes for 1 year of Ferry Plus, DM me</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x4xxz5/i_built_ferry_a_news_and_rss_reader_that_puts_the/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x4xxz5/i_built_ferry_a_news_and_rss_reader_that_puts_the/</guid>
+<pubDate>Tue, 13 Oct 2026 14:20:34 +0000</pubDate>
+<description><![CDATA[https://ferryrss.com/]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>• Pending Mod Approval •</category>
+</item>
+<item>
+<title>[Android] [Terraria] [$4.99 -&gt; $2.50] [The world is at your fingertips as you fight for survival, explore for fortune, and dig for glory.] First Sale Since 2019 (~7 Years Ago)</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x4p4fk/android_terraria_499_250_the_world_is_at_your/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x4p4fk/android_terraria_499_250_the_world_is_at_your/</guid>
+<pubDate>Tue, 13 Oct 2026 06:15:54 +0000</pubDate>
+<description><![CDATA[https://play.google.com/store/apps/details?id=com.and.games505.TerrariaPaid]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>Android</category>
+</item>
+<item>
+<title>[iOS] [Not My Tempo] [Pro Lifetime 9.99 USD to Free] [Hands free metronome you control by voice]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x4jxul/ios_not_my_tempo_pro_lifetime_999_usd_to_free/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x4jxul/ios_not_my_tempo_pro_lifetime_999_usd_to_free/</guid>
+<pubDate>Tue, 13 Oct 2026 01:37:16 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>• Pending Mod Approval •</category>
+</item>
+<item>
+<title>DuperMail brings Gmail&#x27;s keyboard shortcuts (and more) to Apple Mail</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x4ci24/dupermail_brings_gmails_keyboard_shortcuts_and/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x4ci24/dupermail_brings_gmails_keyboard_shortcuts_and/</guid>
+<pubDate>Mon, 12 Oct 2026 20:09:17 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>macOS</category>
+</item>
+<item>
+<title>[Android] [Secure QR Code Scanner] [$1.99 -&gt; $0.39] [Offline QR scanner with malicious URL &amp; homograph attack detection, zero ads, no internet permission requested]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x43evi/android_secure_qr_code_scanner_199_039_offline_qr/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x43evi/android_secure_qr_code_scanner_199_039_offline_qr/</guid>
+<pubDate>Mon, 12 Oct 2026 14:31:13 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>• Pending Mod Approval •</category>
+</item>
+<item>
+<title>[Android] [Delete: Automatic Screenshot Deleter][Free]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x3r2s7/android_delete_automatic_screenshot_deleterfree/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x3r2s7/android_delete_automatic_screenshot_deleterfree/</guid>
+<pubDate>Mon, 12 Oct 2026 03:12:12 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>Android</category>
+</item>
+<item>
+<title>[iOS/Android] Kerbie — UK parking sign scanner + timer (Free)</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x3lofi/iosandroid_kerbie_uk_parking_sign_scanner_timer/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x3lofi/iosandroid_kerbie_uk_parking_sign_scanner_timer/</guid>
+<pubDate>Sun, 11 Oct 2026 22:41:03 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>• Removed - Low Karma •</category>
+</item>
+<item>
+<title>[iOS] [Soltide: Daylight Coach] [$9.99 per year to Free for 1 year, Soltide Pro, 1500 codes] [Daylight coaching app for iPhone and Apple Watch that plans the best time to get outside, adjusted to the weather]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x3izqu/ios_soltide_daylight_coach_999_per_year_to_free/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x3izqu/ios_soltide_daylight_coach_999_per_year_to_free/</guid>
+<pubDate>Sun, 11 Oct 2026 20:44:25 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>iOS iPhone</category>
+</item>
+<item>
+<title>[iOS] [Nyx: Dark Sky Planner] [Free] [Find the darkest night to see the Milky Way in all 63 US national parks. No ads, no IAP]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x3hi8e/ios_nyx_dark_sky_planner_free_find_the_darkest/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x3hi8e/ios_nyx_dark_sky_planner_free_find_the_darkest/</guid>
+<pubDate>Sun, 11 Oct 2026 19:44:16 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>iOS Universal</category>
+</item>
+<item>
+<title>[macOS] DiskFox [£5 Lifetime Deal] [Mac storage cleaner – find large files, app leftovers and reclaim space]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x3atdh/macos_diskfox_5_lifetime_deal_mac_storage_cleaner/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x3atdh/macos_diskfox_5_lifetime_deal_mac_storage_cleaner/</guid>
+<pubDate>Sun, 11 Oct 2026 15:18:37 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>• Pending Mod Approval •</category>
+</item>
+<item>
+<title>[Android] [Secure QR Code Scanner] [$1.99 -&gt; $0.39] [Privacy-first offline QR scanner with local phishing detection, zero ads, no internet permission requested]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x3a2qz/android_secure_qr_code_scanner_199_039/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x3a2qz/android_secure_qr_code_scanner_199_039/</guid>
+<pubDate>Sun, 11 Oct 2026 14:48:24 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>Android</category>
+</item>
+<item>
+<title>[Android] [TimerTodd: Kids Visual Timer] [$0.99 -&gt; Free] [Distraction-free visual countdown timer for toddlers showing only whole minutes]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x39wll/android_timertodd_kids_visual_timer_099_free/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x39wll/android_timertodd_kids_visual_timer_099_free/</guid>
+<pubDate>Sun, 11 Oct 2026 14:41:09 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>Android</category>
+</item>
+<item>
+<title>[android] [SQL Star - Develop SQL Logic] [$9.99 -&gt; free] [Instead of memorizing syntax, develop SQL Logic]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x2z8lu/android_sql_star_develop_sql_logic_999_free/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x2z8lu/android_sql_star_develop_sql_logic_999_free/</guid>
+<pubDate>Sun, 11 Oct 2026 04:49:35 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>• Removed - Account Age •</category>
+</item>
+<item>
+<title>[Android] [IKIGAI: Minimal Launcher] [$1.00-&gt;$0.07] [Minimal launcher with productivity tools]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x2yzq8/android_ikigai_minimal_launcher_100007_minimal/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x2yzq8/android_ikigai_minimal_launcher_100007_minimal/</guid>
+<pubDate>Sun, 11 Oct 2026 04:35:09 +0000</pubDate>
+<description><![CDATA[https://play.google.com/store/apps/details?id=com.ikigai.ikigai_launcher]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>• Removed - Account Age •</category>
+</item>
+<item>
+<title>[Android] [$0.99 → Free] Pachira Wallet – One Tap Is Enough!</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x2wozd/android_099_free_pachira_wallet_one_tap_is_enough/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x2wozd/android_099_free_pachira_wallet_one_tap_is_enough/</guid>
+<pubDate>Sun, 11 Oct 2026 02:30:38 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>Android</category>
+</item>
+<item>
+<title>[iOS] [aBop – 4-Player Crossfire Blast] [Free to Try] [A Seriously Addicting 4-Player Strategy Game Inside iMessage! 🔥]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x2om5o/ios_abop_4player_crossfire_blast_free_to_try_a/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x2om5o/ios_abop_4player_crossfire_blast_free_to_try_a/</guid>
+<pubDate>Sat, 10 Oct 2026 20:02:45 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>iOS Universal</category>
+</item>
+<item>
+<title>[iOS Universal] [Memory Classic] [All Card Packs IAP $8.99 → Free with code, 500 redemptions] [Card-matching game with 5 modes. All packs and no ads permanently]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x2kn3i/ios_universal_memory_classic_all_card_packs_iap/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x2kn3i/ios_universal_memory_classic_all_card_packs_iap/</guid>
+<pubDate>Sat, 10 Oct 2026 17:15:52 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>iOS Universal</category>
+</item>
+<item>
+<title>[Android] [Lifetime Free] [MySemester: Attendance &amp; Notes - Apps on Google Play]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x2edvz/android_lifetime_free_mysemester_attendance_notes/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x2edvz/android_lifetime_free_mysemester_attendance_notes/</guid>
+<pubDate>Sat, 10 Oct 2026 12:42:52 +0000</pubDate>
+<description><![CDATA[https://play.google.com/store/apps/details?id=com.akash.mysemester]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>Android</category>
+</item>
+<item>
+<title>[iOS/macOS] [$49.99 -&gt; $14.99 Lifetime] Papry - Document Organizer - Organize documents, receipts, warranties and contracts with deadline reminders</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x2cxrm/iosmacos_4999_1499_lifetime_papry_document/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x2cxrm/iosmacos_4999_1499_lifetime_papry_document/</guid>
+<pubDate>Sat, 10 Oct 2026 11:25:28 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>• Pending Mod Approval •</category>
+</item>
+<item>
+<title>[iOS][GameDen 280+ OFFLINE GAMES][$15.99 → $7.99 ][280+ single &amp; multiplayer games all in one app no additional downloads etc]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x2cguy/iosgameden_280_offline_games1599_799_280_single/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x2cguy/iosgameden_280_offline_games1599_799_280_single/</guid>
+<pubDate>Sat, 10 Oct 2026 10:59:49 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>iOS Universal</category>
+</item>
+<item>
+<title>[iOS] [Pop Pop Aliens] [Premium IAP $4.99 -&gt; Lifetime Free] [Whack-a-mole style arcade game with planets, aliens and power-ups]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x1vi7i/ios_pop_pop_aliens_premium_iap_499_lifetime_free/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x1vi7i/ios_pop_pop_aliens_premium_iap_499_lifetime_free/</guid>
+<pubDate>Fri, 09 Oct 2026 20:04:50 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>• Pending Mod Approval •</category>
+</item>
+<item>
+<title>[Windows] [Fireside Feelings] [$7.99 → FREE] [Share feelings and answer questions through an animal persona with other players asynchronously]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x1sx2k/windows_fireside_feelings_799_free_share_feelings/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x1sx2k/windows_fireside_feelings_799_free_share_feelings/</guid>
+<pubDate>Fri, 09 Oct 2026 18:24:38 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>Steam</category>
+</item>
+<item>
+<title>[Android, Chrome, Web] [Preener AI Keyboard and Writing Assistant] [Pro $6.99 to $4.19 monthly, $49.99 to $29.99 yearly] [AI keyboard and Chrome extension that fixes grammar, humanizes text and runs your own actions in any app]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x1ix65/android_chrome_web_preener_ai_keyboard_and/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x1ix65/android_chrome_web_preener_ai_keyboard_and/</guid>
+<pubDate>Fri, 09 Oct 2026 11:30:09 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>• Pending Mod Approval •</category>
+</item>
+<item>
+<title>[macOS] DiskFox [$9.99 → $6.99] See what&#x27;s been eating your Mac&#x27;s storage, and why (launch price, 14-day free trial)</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x11954/macos_diskfox_999_699_see_whats_been_eating_your/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x11954/macos_diskfox_999_699_see_whats_been_eating_your/</guid>
+<pubDate>Thu, 08 Oct 2026 20:05:43 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>macOS</category>
+</item>
+<item>
+<title>[iOS / Android] [The Big Con] [CA$2.69 → Free] [Hustle and grift your way across America in the ‘90s as a teenage con artist on a crime-filled road trip adventure!]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x0tgnr/ios_android_the_big_con_ca269_free_hustle_and/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x0tgnr/ios_android_the_big_con_ca269_free_hustle_and/</guid>
+<pubDate>Thu, 08 Oct 2026 15:10:48 +0000</pubDate>
+<description><![CDATA[https://store.epicgames.com/p/thebigconmobile-android-c6c8f1
+
+https://store.epicgames.com/p/thebigconmobile-ios-dbd177
+
+The Big Con
+Hustle and grift your way across America in the ‘90s as a teenage con artist on a crime-filled road trip adventure!
+Play as Ali, a curious and sarcastic high schooler who ditches band camp to go on a cross-country road trip. But this isn’t a joyride! Ali is on an all-important mission to save her family video store from the nasty loan sharks trying to shut their shop down.]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>Multi-Platform</category>
+</item>
+<item>
+<title>[Windows] [TerraScape] [CA$19.49 → Free] [Build gorgeous kingdoms on floating islands by strategically placing buildings in this cozy, medieval City-Puzzler]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x0tepr/windows_terrascape_ca1949_free_build_gorgeous/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x0tepr/windows_terrascape_ca1949_free_build_gorgeous/</guid>
+<pubDate>Thu, 08 Oct 2026 15:08:49 +0000</pubDate>
+<description><![CDATA[https://store.epicgames.com/p/terrascape-2b12b1]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>Windows</category>
+</item>
+<item>
+<title>[Windows] [Out of Sight] [CA$19.99 → Free] [You’re Sophie, a young blind girl who sees through her teddy bear’s eyes. Escape your captors!]</title>
+<link>https://www.reddit.com/r/AppHookup/comments/1x0teo8/windows_out_of_sight_ca1999_free_youre_sophie_a/</link>
+<guid>https://www.reddit.com/r/AppHookup/comments/1x0teo8/windows_out_of_sight_ca1999_free_youre_sophie_a/</guid>
+<pubDate>Thu, 08 Oct 2026 15:08:46 +0000</pubDate>
+<description><![CDATA[https://store.epicgames.com/p/out-of-sight-b96ca8]]></description>
+<category>reddit</category>
+<category>AppHookup</category>
+<category>Windows</category>
+</item>
+</channel></rss>

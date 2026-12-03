@@ -1,7 +1,379 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-<updated>2026-12-03T08:59:58Z</updated>
-<id>https://rss.reddit.com/</id>
-<link rel="self" href="https://rss.reddit.com/" type="application/atom+xml" />
-<title>Not Found</title>
-</feed>
+<rss version="2.0"><channel>
+<title>Reddit · FreeGamesOnSteam</title>
+<link>https://api.pullpush.io/reddit/search/submission/?subreddit=FreeGamesOnSteam&amp;size=30&amp;sort=desc&amp;sort_type=created_utc</link>
+<description>Reddit · FreeGamesOnSteam（GitHub Actions 镜像）</description>
+<lastBuildDate>Thu, 03 Dec 2026 09:34:17 +0000</lastBuildDate>
+<item>
+<title>Realm of the Mad God: Starter Pack</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x486pa/realm_of_the_mad_god_starter_pack/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x486pa/realm_of_the_mad_god_starter_pack/</guid>
+<pubDate>Mon, 12 Oct 2026 17:30:31 +0000</pubDate>
+<description><![CDATA[[https://store.steampowered.com/news/app/200210/view/698778060405607606](https://store.steampowered.com/news/app/200210/view/698778060405607606)]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>SQUASER 2</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x3e30l/squaser_2/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x3e30l/squaser_2/</guid>
+<pubDate>Sun, 11 Oct 2026 17:29:18 +0000</pubDate>
+<description><![CDATA[https://givee.club/en/event/1376]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>[Steam] [Game] Pony Island</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x38zst/steam_game_pony_island/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x38zst/steam_game_pony_island/</guid>
+<pubDate>Sun, 11 Oct 2026 14:02:34 +0000</pubDate>
+<description><![CDATA[https://store.steampowered.com/app/305810/Pony_Island/]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>[Free Pass] Exclusive Digital Rewards &amp; Redeem Access 2026</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x2y2vu/free_pass_exclusive_digital_rewards_redeem_access/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x2y2vu/free_pass_exclusive_digital_rewards_redeem_access/</guid>
+<pubDate>Sun, 11 Oct 2026 03:44:42 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x2u1w8/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x2u1w8/back_to_solaris/</guid>
+<pubDate>Sun, 11 Oct 2026 00:12:50 +0000</pubDate>
+<description><![CDATA[https://wuwa-share.kurogames-global.com/sr/de9cdaccb5352e41e3b827b49326b5ed]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Fireside Feelings</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x1qq8s/fireside_feelings/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x1qq8s/fireside_feelings/</guid>
+<pubDate>Fri, 09 Oct 2026 17:00:12 +0000</pubDate>
+<description><![CDATA[https://store.steampowered.com/app/2990600/]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Weekly Discussion Thread | Oct 09, 2026</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x1idkr/weekly_discussion_thread_oct_09_2026/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1x1idkr/weekly_discussion_thread_oct_09_2026/</guid>
+<pubDate>Fri, 09 Oct 2026 11:00:22 +0000</pubDate>
+<description><![CDATA[**Welcome to the weekly discussion thread!**
+
+
+
+Feel free to talk about whatever you feel like, whether it's the games you got this week, any questions you have, how your week was, etc.
+
+
+
+*****
+
+
+
+Want to keep the discussion going? Check out our:
+
+
+
+* [Discord server!](https://discord.gg/fHtVEf7)]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category>Discussion</category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wxnypn/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wxnypn/back_to_solaris/</guid>
+<pubDate>Sun, 04 Oct 2026 19:16:05 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Scratch Inc.: Candy Inc. Event</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwwtfi/scratch_inc_candy_inc_event/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwwtfi/scratch_inc_candy_inc_event/</guid>
+<pubDate>Sat, 03 Oct 2026 20:14:15 +0000</pubDate>
+<description><![CDATA[Hi again everyone!
+
+
+
+I’ve been thinking about your feedback on Scratch Inc. over the last year or two and wanted to make a version of the game that took more of it into account. So I’ve been working on Candy Inc., a Halloween event with some different mechanics, faster progression, and less loss of automation and QoL as you prestige.
+
+
+
+You’ll collect and sell candy, hire monsters, and take over districts, with new prestige levels, event leaderboards and rewards.
+
+
+
+Would love to hear what you think whether you’ve never played before, played before and loved it, or played before and hated it. Also definitely let me know if there are any features from this event you’d like brought over to the main game, and whether you’d be interested in more events!
+
+
+
+The event is live now through October 31. Update your game and open the event at the top of the card after your first Loyalty reset.
+
+
+
+Thanks guys, hope you enjoy!]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Scratch Inc.’s Halloween event is live and free</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwws97/scratch_incs_halloween_event_is_live_and_free/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwws97/scratch_incs_halloween_event_is_live_and_free/</guid>
+<pubDate>Sat, 03 Oct 2026 20:12:53 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Scratch Inc.’s Halloween event is live (iOS, Android, Steam)</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwwr5j/scratch_incs_halloween_event_is_live_ios_android/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwwr5j/scratch_incs_halloween_event_is_live_ios_android/</guid>
+<pubDate>Sat, 03 Oct 2026 20:11:32 +0000</pubDate>
+<description><![CDATA[Hi again everyone!
+
+
+
+I’ve been thinking about your feedback on Scratch Inc. over the last year or two and wanted to make a version of the game that took more of it into account. So I’ve been working on Candy Inc., a Halloween event with some different mechanics, faster progression, and less loss of automation and QoL as you prestige.
+
+
+
+You’ll collect and sell candy, hire monsters, and take over districts, with new prestige levels, event leaderboards and rewards.
+
+
+
+Would love to hear what you think whether you’ve never played before, played before and loved it, or played before and hated it. Also definitely let me know if there are any features from this event you’d like brought over to the main game, and whether you’d be interested in more events!
+
+
+
+The event is live now through October 31. Update your game and open the event at the top of the card after your first Loyalty reset.
+
+
+
+Thanks guys, hope you enjoy!]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwsqqs/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwsqqs/back_to_solaris/</guid>
+<pubDate>Sat, 03 Oct 2026 17:24:47 +0000</pubDate>
+<description><![CDATA[https://wuwa-share.kurogames-global.com/sr/yqc713669b3e2743ac9e9d7a508562e9]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwr4n1/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwr4n1/back_to_solaris/</guid>
+<pubDate>Sat, 03 Oct 2026 16:15:40 +0000</pubDate>
+<description><![CDATA[https://wuwa-share.kurogames-global.com/sr/mz1589b508918a47039ff69f06726460]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Legend of Cina</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwj8qe/legend_of_cina/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wwj8qe/legend_of_cina/</guid>
+<pubDate>Sat, 03 Oct 2026 09:44:37 +0000</pubDate>
+<description><![CDATA[[https://store.steampowered.com/news/app/1041390/view/716791824502490908](https://store.steampowered.com/news/app/1041390/view/716791824502490908)]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Weekly Discussion Thread | Oct 02, 2026</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wvquhl/weekly_discussion_thread_oct_02_2026/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wvquhl/weekly_discussion_thread_oct_02_2026/</guid>
+<pubDate>Fri, 02 Oct 2026 11:00:27 +0000</pubDate>
+<description><![CDATA[**Welcome to the weekly discussion thread!**
+
+
+
+Feel free to talk about whatever you feel like, whether it's the games you got this week, any questions you have, how your week was, etc.
+
+
+
+*****
+
+
+
+Want to keep the discussion going? Check out our:
+
+
+
+* [Discord server!](https://discord.gg/fHtVEf7)]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category>Discussion</category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wusoea/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wusoea/back_to_solaris/</guid>
+<pubDate>Thu, 01 Oct 2026 07:02:07 +0000</pubDate>
+<description><![CDATA[https://wuwa-share.kurogames-global.com/sr/piaf9511164c98403c8f4d06db1d8ac8]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wuqn3g/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wuqn3g/back_to_solaris/</guid>
+<pubDate>Thu, 01 Oct 2026 04:59:17 +0000</pubDate>
+<description><![CDATA[https://wuwa-share.kurogames-global.com/sr/1g4977f88c2f2b47f6b6a90c0985aed0]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wud2fv/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wud2fv/back_to_solaris/</guid>
+<pubDate>Wed, 30 Sep 2026 18:40:44 +0000</pubDate>
+<description><![CDATA[https://wuwa-share.kurogames-global.com/sr/zp9fe4f9a71bb944898604af388c958a]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wu5z3t/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wu5z3t/back_to_solaris/</guid>
+<pubDate>Wed, 30 Sep 2026 14:10:40 +0000</pubDate>
+<description><![CDATA[https://wuwa-share.kurogames-global.com/sr/bme2cc924762fc4cdc96c244df2b16b7]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wu549n/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wu549n/back_to_solaris/</guid>
+<pubDate>Wed, 30 Sep 2026 13:35:04 +0000</pubDate>
+<description><![CDATA[https://wuwa-share.kurogames-global.com/sr/um70fe774d4ad8421cbb9edaa073b57a]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Endor Awakens: Roguelite DRPG</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wu3odf/endor_awakens_roguelite_drpg/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wu3odf/endor_awakens_roguelite_drpg/</guid>
+<pubDate>Wed, 30 Sep 2026 12:30:50 +0000</pubDate>
+<description><![CDATA[https://store.steampowered.com/news/app/3594170/view/675133527946166327]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wu19bw/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wu19bw/back_to_solaris/</guid>
+<pubDate>Wed, 30 Sep 2026 10:21:04 +0000</pubDate>
+<description><![CDATA[[removed]]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wtzq7k/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wtzq7k/back_to_solaris/</guid>
+<pubDate>Wed, 30 Sep 2026 08:43:22 +0000</pubDate>
+<description><![CDATA[[deleted]]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Back to Solaris</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wtuzbo/back_to_solaris/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wtuzbo/back_to_solaris/</guid>
+<pubDate>Wed, 30 Sep 2026 03:54:23 +0000</pubDate>
+<description><![CDATA[https://wuwa-share.kurogames-global.com/sr/nj0006847fe1ad4407aa9de09d0f4c5f]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>JAYWALK: An Endless Arcade Hopper Game</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wtl7cu/jaywalk_an_endless_arcade_hopper_game/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wtl7cu/jaywalk_an_endless_arcade_hopper_game/</guid>
+<pubDate>Tue, 29 Sep 2026 20:29:00 +0000</pubDate>
+<description><![CDATA[https://store.steampowered.com/news/app/4319430/view/687517794773764763]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Explosive Odds - Supporter Pack</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1ws42dp/explosive_odds_supporter_pack/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1ws42dp/explosive_odds_supporter_pack/</guid>
+<pubDate>Mon, 28 Sep 2026 03:41:09 +0000</pubDate>
+<description><![CDATA[https://store.steampowered.com/app/4059370/Explosive_Odds__Supporter_Pack/]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Beat Taurus</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wo0iaa/beat_taurus/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wo0iaa/beat_taurus/</guid>
+<pubDate>Wed, 23 Sep 2026 08:49:44 +0000</pubDate>
+<description><![CDATA[I’m developing a fast-paced shmup game called Beat Taurus. You can play the demo right away. I’d really appreciate any harsh feedback you have on the boss battles and Overdrive mechanics.]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>[Steam] [Demo] Beat Taurus, cyberpunk themed bullet hell game</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wo08sf/steam_demo_beat_taurus_cyberpunk_themed_bullet/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wo08sf/steam_demo_beat_taurus_cyberpunk_themed_bullet/</guid>
+<pubDate>Wed, 23 Sep 2026 08:33:08 +0000</pubDate>
+<description><![CDATA[https://store.steampowered.com/app/4801190/Beat_Taurus/]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>i want to play dead cell on steam but i really dont have the money for it :&lt; so i was asking i someone can give me a free game or a code to reddeme for the game</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wnwnh4/i_want_to_play_dead_cell_on_steam_but_i_really/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wnwnh4/i_want_to_play_dead_cell_on_steam_but_i_really/</guid>
+<pubDate>Wed, 23 Sep 2026 05:05:04 +0000</pubDate>
+<description><![CDATA[https://www.reddit.com/r/FreeGamesOnSteam/comments/1wnwnh4/i_want_to_play_dead_cell_on_steam_but_i_really/]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+<item>
+<title>Please try my Indie FPS</title>
+<link>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wnirir/please_try_my_indie_fps/</link>
+<guid>https://www.reddit.com/r/FreeGamesOnSteam/comments/1wnirir/please_try_my_indie_fps/</guid>
+<pubDate>Tue, 22 Sep 2026 19:08:30 +0000</pubDate>
+<description><![CDATA[its a game called Lonely Planet and you walk around interacting with beautiful creatures and finding stylized guns, clearing outposts and enjoying the nature.]]></description>
+<category>reddit</category>
+<category>FreeGamesOnSteam</category>
+<category></category>
+</item>
+</channel></rss>

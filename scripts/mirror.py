@@ -23,12 +23,12 @@ F = [
     ("giveawayoftheday", "rss", "Giveaway of the Day", "https://www.giveawayoftheday.com/feed/"),
     ("heyitsfree", "rss", "Hey It's Free", "https://heyitsfree.net/feed/"),
     ("itch-free", "rss", "itch.io 限时免费", "https://itch.io/games/on-sale.xml"),
-    ("reddit-freegamefindings", "rss", "Reddit · FreeGameFindings", "https://www.reddit.com/r/FreeGameFindings/hot.rss"),
-    ("reddit-freebies", "rss", "Reddit · freebies", "https://www.reddit.com/r/freebies/hot.rss"),
-    ("reddit-efreebies", "rss", "Reddit · efreebies", "https://www.reddit.com/r/efreebies/hot.rss"),
-    ("reddit-apphookup", "rss", "Reddit · AppHookup", "https://www.reddit.com/r/AppHookup/hot.rss"),
-    ("reddit-freeebooks", "rss", "Reddit · FreeEBOOKS", "https://www.reddit.com/r/FreeEBOOKS/hot.rss"),
-    ("reddit-freegamesonsteam", "rss", "Reddit · FreeGamesOnSteam", "https://www.reddit.com/r/FreeGamesOnSteam/hot.rss"),
+    ("reddit-freegamefindings", "pp", "Reddit · FreeGameFindings", "https://api.pullpush.io/reddit/search/submission/?subreddit=FreeGameFindings&size=30&sort=desc&sort_type=created_utc"),
+    ("reddit-freebies", "pp", "Reddit · freebies", "https://api.pullpush.io/reddit/search/submission/?subreddit=freebies&size=30&sort=desc&sort_type=created_utc"),
+    ("reddit-efreebies", "pp", "Reddit · efreebies", "https://api.pullpush.io/reddit/search/submission/?subreddit=efreebies&size=30&sort=desc&sort_type=created_utc"),
+    ("reddit-apphookup", "pp", "Reddit · AppHookup", "https://api.pullpush.io/reddit/search/submission/?subreddit=AppHookup&size=30&sort=desc&sort_type=created_utc"),
+    ("reddit-freeebooks", "pp", "Reddit · FreeEBOOKS", "https://api.pullpush.io/reddit/search/submission/?subreddit=FreeEBOOKS&size=30&sort=desc&sort_type=created_utc"),
+    ("reddit-freegamesonsteam", "pp", "Reddit · FreeGamesOnSteam", "https://api.pullpush.io/reddit/search/submission/?subreddit=FreeGamesOnSteam&size=30&sort=desc&sort_type=created_utc"),
     ("v2ex-free", "v2ex", "V2EX · 免费赠送", "https://www.v2ex.com/api/topics/show.json?node_name=free"),
     ("v2ex-deals", "v2ex", "V2EX · 优惠信息", "https://www.v2ex.com/api/topics/show.json?node_name=deals"),
     ("cheapshark-free", "cheapshark", "CheapShark 免费/1 美元内",
@@ -110,6 +110,19 @@ def rss(title, link, items):
 
 
 def conv(kind, raw, url):
+    if kind == "pp":
+        items = []
+        for d in json.loads(raw).get("data", []):
+            permalink = d.get("permalink") or ""
+            items.append({
+                "title": d.get("title", ""),
+                "link": "https://www.reddit.com" + permalink if permalink else d.get("url", ""),
+                "date": d.get("created_utc"),
+                "desc": (d.get("selftext") or d.get("url") or "")[:1200],
+                "tags": ["reddit", d.get("subreddit", ""), d.get("link_flair_text") or ""],
+            })
+        sub = url.split("subreddit=")[1].split("&")[0]
+        return "Reddit · " + sub, items
     if kind == "v2ex":
         items = [{"title": t.get("title", ""), "link": t.get("url") or f"https://www.v2ex.com/t/{t.get('id')}",
                   "date": t.get("created"), "desc": t.get("content", "")[:1200],

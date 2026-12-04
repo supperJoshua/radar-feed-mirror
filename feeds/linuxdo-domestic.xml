@@ -7,7 +7,329 @@
     <language>zh-CN</language>
     <atom:link href="https://linux.do/c/domestic/98.rss" rel="self" type="application/rss+xml" />
     <atom:link href="https://linux.do/c/domestic/98.md" rel="alternate" type="text/markdown" />
-      <lastBuildDate>Thu, 03 Dec 2026 08:14:35 +0000</lastBuildDate>
+      <lastBuildDate>Fri, 04 Dec 2026 05:14:35 +0000</lastBuildDate>
+        <item>
+          <title>我发现doubao-cli还是挺好用的</title>
+          <dc:creator><![CDATA[xsonglive]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p>在终端下使用选择免费模型，执行一些简单任务和写一下脚本修理一下环境还是很方便的。</p>
+            <p><small>3 posts - 3 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3299769">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3299769</link>
+          <pubDate>Fri, 04 Dec 2026 05:14:35 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3299769</guid>
+          <source url="https://linux.do/t/topic/3299769.rss">我发现doubao-cli还是挺好用的</source>
+        </item>
+        <item>
+          <title>实测workbuddy一直在缓慢涨价，以及wb积分价格的实际推算方法</title>
+          <dc:creator><![CDATA[dx7]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p>先说结论(以下均基于国内版workbuddy我的调用记录，不必然能代表所有账号的情况)</p>
+<p>官方API（元）× M(t)​=Credits× 7/200<br>
+特别的，对于glm的模型有一个0.7倍折扣，对于kimi模型有一个0.85倍折扣,ds minimax为原价，其它模型不清楚是否有折扣</p>
+<p>举个例子，假如我使用了200积分调用deepseek，在M(t)为1时，意味着从官方api消耗相同的token需要我付7元</p>
+<p>这个M(t)就有意思了，它是一个全局的积分消耗倍数（我本人的账号的所有模型均服从这个倍数）<br>
+<strong>而它不是一个常量</strong><br>
+接下来给出我的调用记录反推出的M(t)变化<br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/6/6/9/6696d5d92a43044aabb82a2079f9078845489b3d.png" data-download-href="/uploads/short-url/eDxRDUBqXfuJu9K5dejlTeeQbX7.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/6/6/9/6696d5d92a43044aabb82a2079f9078845489b3d_2_510x500.png" alt="image" data-base62-sha1="eDxRDUBqXfuJu9K5dejlTeeQbX7" width="510" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/6/6/9/6696d5d92a43044aabb82a2079f9078845489b3d_2_510x500.png, https://cdn3.ldstatic.com/optimized/4X/6/6/9/6696d5d92a43044aabb82a2079f9078845489b3d_2_765x750.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/6/6/9/6696d5d92a43044aabb82a2079f9078845489b3d_2_1020x1000.png 2x" data-dominant-color="F3F3F3"></a></div><p></p>
+<p>这意味着从11-05开始至今，workbuddy<strong>已经涨价了21%，并且还有上涨趋势</strong></p>
+<p>作为一个一直以来不喜欢tx的人，尽管我从不介意以最坏的恶意揣测tx，不过当实际算出东西时，也不得不叹为观止。</p>
+<p>这里再说一下，既然这个公式没有包含wb公示的积分倍率，那么积分倍率是什么呢？</p>
+<p>回答是，积分倍率大致正比于95%缓存命中+1%未命中+4%输出的消耗的积分数量，对于实际价格计算来说，由于各个模型的特性不同，几乎没有任何实际意义。</p>
+            <p><small>9 posts - 9 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3299616">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3299616</link>
+          <pubDate>Fri, 04 Dec 2026 04:50:31 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3299616</guid>
+          <source url="https://linux.do/t/topic/3299616.rss">实测workbuddy一直在缓慢涨价，以及wb积分价格的实际推算方法</source>
+        </item>
+        <item>
+          <title>Minimax M4 模型 来了，最低档会员已经不够用了</title>
+          <dc:creator><![CDATA[Cuaker]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/0/d/b/0db75de44dbf90ab43179281428185e50ed9f9d4.png" data-download-href="/uploads/short-url/1Xl4fGLrpxY7byVnpT3cUfLwPZO.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/0/d/b/0db75de44dbf90ab43179281428185e50ed9f9d4_2_690x131.png" alt="image" data-base62-sha1="1Xl4fGLrpxY7byVnpT3cUfLwPZO" width="690" height="131" srcset="https://cdn3.ldstatic.com/optimized/4X/0/d/b/0db75de44dbf90ab43179281428185e50ed9f9d4_2_690x131.png, https://cdn3.ldstatic.com/optimized/4X/0/d/b/0db75de44dbf90ab43179281428185e50ed9f9d4_2_1035x196.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/0/d/b/0db75de44dbf90ab43179281428185e50ed9f9d4_2_1380x262.png 2x" data-dominant-color="F8F8F8"></a></div><br>
+Minimax M4 模型 TokenPlanPlus-月度会员 5 小时额度 一个问题没搞完，消耗有点快啊<p></p>
+            <p><small>7 posts - 6 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3299154">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3299154</link>
+          <pubDate>Fri, 04 Dec 2026 03:36:53 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3299154</guid>
+          <source url="https://linux.do/t/topic/3299154.rss">Minimax M4 模型 来了，最低档会员已经不够用了</source>
+        </item>
+        <item>
+          <title>Deepseek怎么了，还不发新模型</title>
+          <dc:creator><![CDATA[nimic]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p>Deepseek怎么了，还不发新模型，不求V5了，至少把V4.1 pro端上来呀</p>
+            <p><small>13 posts - 13 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3298763">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3298763</link>
+          <pubDate>Fri, 04 Dec 2026 02:53:46 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3298763</guid>
+          <source url="https://linux.do/t/topic/3298763.rss">Deepseek怎么了，还不发新模型</source>
+        </item>
+        <item>
+          <title>MiniMax M4模型使用华为昇腾950DT芯片</title>
+          <dc:creator><![CDATA[xu1213]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p>MiniMax的M4大模型使用华为昇腾950DT</p>
+<p>根据公布的实测数据显示，M4模型跑在华为Huawei昇腾950DT上，单用户100 tps 时单卡解码吞吐干到了1,589 tps。<br>
+950DT上直接追平了跑在GB300上的 DeepSeek-V4-Pro，把跑在GB300上的 Kimi K3.1和GLM-5.3</p>
+<aside class="onebox pdf" data-onebox-src="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf">
+  <header class="source">
+
+      <a href="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf" target="_blank" rel="noopener nofollow ugc">github.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf" target="_blank" rel="noopener nofollow ugc"><span class="pdf-onebox-logo"></span></a>
+
+<h3><a href="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf" target="_blank" rel="noopener nofollow ugc">MiniMax_M4_Technical_Report.pdf</a></h3>
+
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/6/e/2/6e24940ffb880cfb8a7f4778ca9ec36f57bd4ffb.jpeg" data-download-href="/uploads/short-url/fImTdfoFq9tjwajz4iVhmhIsCf1.jpeg?dl=1" title="图片" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/6/e/2/6e24940ffb880cfb8a7f4778ca9ec36f57bd4ffb_2_690x333.jpeg" alt="图片" data-base62-sha1="fImTdfoFq9tjwajz4iVhmhIsCf1" width="690" height="333" srcset="https://cdn3.ldstatic.com/optimized/4X/6/e/2/6e24940ffb880cfb8a7f4778ca9ec36f57bd4ffb_2_690x333.jpeg, https://cdn3.ldstatic.com/optimized/4X/6/e/2/6e24940ffb880cfb8a7f4778ca9ec36f57bd4ffb_2_1035x499.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/6/e/2/6e24940ffb880cfb8a7f4778ca9ec36f57bd4ffb_2_1380x666.jpeg 2x" data-dominant-color="F1EEF0"></a></div><p></p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://linux.do/t/topic/3298167">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3298167</link>
+          <pubDate>Fri, 04 Dec 2026 01:53:20 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3298167</guid>
+          <source url="https://linux.do/t/topic/3298167.rss">MiniMax M4模型使用华为昇腾950DT芯片</source>
+        </item>
+        <item>
+          <title>minimax的119元月套餐5小时实际用量不到4M</title>
+          <dc:creator><![CDATA[sheric]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/a/b/6/ab60646db88c67dff93c851875b6344d586ea9d4.png" data-download-href="/uploads/short-url/os4alVFThV9hBIEFAaC1JuoLXVi.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/a/b/6/ab60646db88c67dff93c851875b6344d586ea9d4_2_414x500.png" alt="image" data-base62-sha1="os4alVFThV9hBIEFAaC1JuoLXVi" width="414" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/a/b/6/ab60646db88c67dff93c851875b6344d586ea9d4_2_414x500.png, https://cdn3.ldstatic.com/optimized/4X/a/b/6/ab60646db88c67dff93c851875b6344d586ea9d4_2_621x750.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/a/b/6/ab60646db88c67dff93c851875b6344d586ea9d4_2_828x1000.png 2x" data-dominant-color="FAFAFB"></a></div><br>
+我都气笑了，harness初始化一下，不到1M的token量，20美刀月费的套餐，5H限用掉1/4，全球用量最低的token plan出现了。<p></p>
+            <p><small>19 posts - 15 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3298048">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3298048</link>
+          <pubDate>Fri, 04 Dec 2026 01:42:29 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3298048</guid>
+          <source url="https://linux.do/t/topic/3298048.rss">minimax的119元月套餐5小时实际用量不到4M</source>
+        </item>
+        <item>
+          <title>Mini Max盘中暴涨40%，M4目前国模第一</title>
+          <dc:creator><![CDATA[Stardust1]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p>看来资本对于MiniMax M4是十分看好啊。</p>
+<p>之前大家都觉得MiniMax要不行了，结果要么不出手，一出手就拿下第一。感觉M4有可能是国模的转折点了</p>
+            <p><small>17 posts - 17 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3298020">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3298020</link>
+          <pubDate>Fri, 04 Dec 2026 01:39:01 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3298020</guid>
+          <source url="https://linux.do/t/topic/3298020.rss">Mini Max盘中暴涨40%，M4目前国模第一</source>
+        </item>
+        <item>
+          <title>我开始怀疑我119无周限minimax套餐续费还有没有意义了</title>
+          <dc:creator><![CDATA[LingEasy]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p>之前无周限额 感觉很难用完。<br>
+后来m3.1就已经几乎几十分钟用完5小时了。然后等<br>
+现在M4。。。。<br>
+呵呵<br>
+就好在没周限额了<br>
+别的全部拉稀拉完了<br>
+20分钟就能跑完5小时等4小时40分钟</p>
+            <p><small>16 posts - 11 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3297626">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3297626</link>
+          <pubDate>Fri, 04 Dec 2026 00:29:48 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3297626</guid>
+          <source url="https://linux.do/t/topic/3297626.rss">我开始怀疑我119无周限minimax套餐续费还有没有意义了</source>
+        </item>
+        <item>
+          <title>minimax m4 一句话生成 3A 大作</title>
+          <dc:creator><![CDATA[ChinaRan404]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p>提示词：</p>
+<p>You know, you should also build me a FPS. Insanely detailed quality pls, something that looks visually like it can keep up with AAA. Make it small in scope (like a tiny level) but otherwise impressive photorealistic graphics</p>
+<p>成果：</p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/b/4/1/b4102950ee9c159d37e8b26511d7afe25ea72fd7.webp" data-download-href="/uploads/short-url/pGUzmeS00noXPG3pctHIYXfutfx.webp?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/b/4/1/b4102950ee9c159d37e8b26511d7afe25ea72fd7_2_690x423.webp" alt="image" data-base62-sha1="pGUzmeS00noXPG3pctHIYXfutfx" width="690" height="423" srcset="https://cdn3.ldstatic.com/optimized/4X/b/4/1/b4102950ee9c159d37e8b26511d7afe25ea72fd7_2_690x423.webp, https://cdn3.ldstatic.com/optimized/4X/b/4/1/b4102950ee9c159d37e8b26511d7afe25ea72fd7_2_1035x634.webp 1.5x, https://cdn3.ldstatic.com/optimized/4X/b/4/1/b4102950ee9c159d37e8b26511d7afe25ea72fd7_2_1380x846.webp 2x" data-dominant-color="F5F5F5"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/2/9/f/29f98b77d683222f1f5e9f0ce6e472f81f1121a6.webp" data-download-href="/uploads/short-url/5ZkdRkrCF4rIjENjSVcX8yhtfZY.webp?dl=1" title="e418adf78b250ef537b24d0c5510d6b4" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/2/9/f/29f98b77d683222f1f5e9f0ce6e472f81f1121a6_2_690x378.webp" alt="e418adf78b250ef537b24d0c5510d6b4" data-base62-sha1="5ZkdRkrCF4rIjENjSVcX8yhtfZY" width="690" height="378" srcset="https://cdn3.ldstatic.com/optimized/4X/2/9/f/29f98b77d683222f1f5e9f0ce6e472f81f1121a6_2_690x378.webp, https://cdn3.ldstatic.com/optimized/4X/2/9/f/29f98b77d683222f1f5e9f0ce6e472f81f1121a6_2_1035x567.webp 1.5x, https://cdn3.ldstatic.com/optimized/4X/2/9/f/29f98b77d683222f1f5e9f0ce6e472f81f1121a6_2_1380x756.webp 2x" data-dominant-color="5B4D37"></a></div><p></p>
+<p>注意，这个是云端环境跑的，我本地环境跑了几次，可能是受我 Skill 的影响，多多少少会有点 Bug</p>
+<p>这是个我本地跑的</p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/1/9/e/19e677e178a8efa99866e006a16a241766453c36.webp" data-download-href="/uploads/short-url/3H7IbW5YRnQGNdACHwf4TqfljO6.webp?dl=1" title="0801027a82fd8aec100eef5228c3e533" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/1/9/e/19e677e178a8efa99866e006a16a241766453c36_2_690x377.webp" alt="0801027a82fd8aec100eef5228c3e533" data-base62-sha1="3H7IbW5YRnQGNdACHwf4TqfljO6" width="690" height="377" srcset="https://cdn3.ldstatic.com/optimized/4X/1/9/e/19e677e178a8efa99866e006a16a241766453c36_2_690x377.webp, https://cdn3.ldstatic.com/optimized/4X/1/9/e/19e677e178a8efa99866e006a16a241766453c36_2_1035x565.webp 1.5x, https://cdn3.ldstatic.com/optimized/4X/1/9/e/19e677e178a8efa99866e006a16a241766453c36_2_1380x754.webp 2x" data-dominant-color="787773"></a></div><p></p>
+<p>开镜有 Bug</p>
+<p>总体来说雷霆 3t 模型比较雷霆，minimax 改成 bigmax！</p>
+            <p><small>9 posts - 8 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3297555">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3297555</link>
+          <pubDate>Fri, 04 Dec 2026 00:02:34 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3297555</guid>
+          <source url="https://linux.do/t/topic/3297555.rss">minimax m4 一句话生成 3A 大作</source>
+        </item>
+        <item>
+          <title>国产开源模型套餐没啥性价比估计是根子上的问题</title>
+          <dc:creator><![CDATA[bluekylin]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p>大客户们都自己买机器部署模型了，没有那么多凯子花钱用你的api，所以能补贴给套餐用户的额度几乎没有了。</p>
+            <p><small>7 posts - 7 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3297530">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3297530</link>
+          <pubDate>Thu, 03 Dec 2026 23:45:41 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3297530</guid>
+          <source url="https://linux.do/t/topic/3297530.rss">国产开源模型套餐没啥性价比估计是根子上的问题</source>
+        </item>
+        <item>
+          <title>MiniMax M4 max 鹈鹕测试</title>
+          <dc:creator><![CDATA[无邪气]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p><img src="https://cdn3.ldstatic.com/original/4X/b/c/d/bcdd011d222753d67443c28f1a55a6d2008fd3e7.webp" alt="20261203_234717-压缩" data-base62-sha1="qWLgn8bOOZgMDkeTdJUw2pPZeoT" width="690" height="446" class="animated"><br>
+用时8分钟，670k token，go套餐使用周限7%</p>
+            <p><small>8 posts - 7 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3296810">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3296810</link>
+          <pubDate>Thu, 03 Dec 2026 15:56:27 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3296810</guid>
+          <source url="https://linux.do/t/topic/3296810.rss">MiniMax M4 max 鹈鹕测试</source>
+        </item>
+        <item>
+          <title>Minimax M4上手体验</title>
+          <dc:creator><![CDATA[木风]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p>先说结论：用起来挺舒服的，对我来说属于够用类型。</p>
+<p>主力Harness是codex，在codex中进行测试。<br>
+速度比我之前常用的6.1 sol要快上不少。100tps的速度还是很可以的。<br>
+以及，M4没有1017那种雷霆大思考和雷霆大工具调用，因此虽然不及1017的300tps，但整体任务速度居然比1017快上一些。<br>
+人话能力远强于gpt。我之所以用6.1 sol而不喜欢6.2 sol就是因为6.2的防御性实在没救。在要求M4说人话的情况下她能挺说人话的，交互体验比龙语好多了。<br>
+个人是文科的，场景主要是文档处理和PPT制作等等，目前体验尚可，虽没有gemini的shocking但我觉得挺ok了。<br>
+美中不足是额度似乎不是很耐用。如图，我是119r的explore（相当于3x）<br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/1/8/f/18f8c0646196a11fd026f1ad9d8fc29cfa1ea4f8.png" data-download-href="/uploads/short-url/3yUpesZHpd6Re5pq8JVYBogfjbW.png?dl=1" title="image_2026-12-03_15-20-02.png" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/1/8/f/18f8c0646196a11fd026f1ad9d8fc29cfa1ea4f8_2_690x174.png" alt="image_2026-12-03_15-20-02.png" data-base62-sha1="3yUpesZHpd6Re5pq8JVYBogfjbW" width="690" height="174" srcset="https://cdn3.ldstatic.com/optimized/4X/1/8/f/18f8c0646196a11fd026f1ad9d8fc29cfa1ea4f8_2_690x174.png, https://cdn3.ldstatic.com/optimized/4X/1/8/f/18f8c0646196a11fd026f1ad9d8fc29cfa1ea4f8_2_1035x261.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/1/8/f/18f8c0646196a11fd026f1ad9d8fc29cfa1ea4f8_2_1380x348.png 2x" data-dominant-color="F9F9F9"></a></div><p></p>
+            <p><small>27 posts - 17 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3296638">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3296638</link>
+          <pubDate>Thu, 03 Dec 2026 15:24:17 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3296638</guid>
+          <source url="https://linux.do/t/topic/3296638.rss">Minimax M4上手体验</source>
+        </item>
+        <item>
+          <title>MiniMax-M4，这对吗？</title>
+          <dc:creator><![CDATA[gooder]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p>准备尝尝MiniMax-M4咸淡，无周限的老lite套餐,还不知啥味儿，额度没了，1.46M！！！<br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/c/a/4/ca4df3b6dffddcd72be10b137d8d96898aa763d4.png" data-download-href="/uploads/short-url/sRFsxVMHcHAHrMKpRctfn0yiHuk.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/c/a/4/ca4df3b6dffddcd72be10b137d8d96898aa763d4_2_690x477.png" alt="image" data-base62-sha1="sRFsxVMHcHAHrMKpRctfn0yiHuk" width="690" height="477" srcset="https://cdn3.ldstatic.com/optimized/4X/c/a/4/ca4df3b6dffddcd72be10b137d8d96898aa763d4_2_690x477.png, https://cdn3.ldstatic.com/original/4X/c/a/4/ca4df3b6dffddcd72be10b137d8d96898aa763d4.png 1.5x, https://cdn3.ldstatic.com/original/4X/c/a/4/ca4df3b6dffddcd72be10b137d8d96898aa763d4.png 2x" data-dominant-color="171B27"></a></div><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/e/5/a/e5ad004eed942f66b223b7fd12c651f4be20e29c.png" data-download-href="/uploads/short-url/wLNZDkKrhU8CbLU65nv0bam9ROk.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/e/5/a/e5ad004eed942f66b223b7fd12c651f4be20e29c.png" alt="image" data-base62-sha1="wLNZDkKrhU8CbLU65nv0bam9ROk" width="690" height="272" data-dominant-color="F9F9F9"></a></div><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/d/1/c/d1c976ac9be5926e0410018dda4c067e5f334d40.png" data-download-href="/uploads/short-url/tVRqlPFuXdT4iqtM7kv9E6iKhiM.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/d/1/c/d1c976ac9be5926e0410018dda4c067e5f334d40_2_690x174.png" alt="image" data-base62-sha1="tVRqlPFuXdT4iqtM7kv9E6iKhiM" width="690" height="174" srcset="https://cdn3.ldstatic.com/optimized/4X/d/1/c/d1c976ac9be5926e0410018dda4c067e5f334d40_2_690x174.png, https://cdn3.ldstatic.com/optimized/4X/d/1/c/d1c976ac9be5926e0410018dda4c067e5f334d40_2_1035x261.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/d/1/c/d1c976ac9be5926e0410018dda4c067e5f334d40_2_1380x348.png 2x" data-dominant-color="F9F9F9"></a></div><p></p>
+            <p><small>8 posts - 5 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3296591">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3296591</link>
+          <pubDate>Thu, 03 Dec 2026 15:14:02 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3296591</guid>
+          <source url="https://linux.do/t/topic/3296591.rss">MiniMax-M4，这对吗？</source>
+        </item>
+        <item>
+          <title>Minimax M4 跑了53分钟，周额度直接干掉了53%，1,190 /年的套餐</title>
+          <dc:creator><![CDATA[Joshle]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/d/2/8/d284073bde4d752d7b7239f4ce631bb0beebeba8.png" data-download-href="/uploads/short-url/u2j8yADgdCO9IixlebZ2KsRWwnm.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/d/2/8/d284073bde4d752d7b7239f4ce631bb0beebeba8_2_690x228.png" alt="image" data-base62-sha1="u2j8yADgdCO9IixlebZ2KsRWwnm" width="690" height="228" srcset="https://cdn3.ldstatic.com/optimized/4X/d/2/8/d284073bde4d752d7b7239f4ce631bb0beebeba8_2_690x228.png, https://cdn3.ldstatic.com/original/4X/d/2/8/d284073bde4d752d7b7239f4ce631bb0beebeba8.png 1.5x, https://cdn3.ldstatic.com/original/4X/d/2/8/d284073bde4d752d7b7239f4ce631bb0beebeba8.png 2x" data-dominant-color="2B2829"></a></div><br>
+怪不得新出一个12,990/年的套餐，好家伙这下Minimax都用不起了。<p></p>
+            <p><small>7 posts - 7 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3296409">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3296409</link>
+          <pubDate>Thu, 03 Dec 2026 14:44:49 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3296409</guid>
+          <source url="https://linux.do/t/topic/3296409.rss">Minimax M4 跑了53分钟，周额度直接干掉了53%，1,190 /年的套餐</source>
+        </item>
+        <item>
+          <title>Mnimax 发M4直接开启一年一万二订阅套餐，看来是很自信！</title>
+          <dc:creator><![CDATA[Joshle]]></dc:creator>
+          <category>国产替代</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/a/2/9/a29c3075481d861dd5395fa1051ae706d47dd243.png" data-download-href="/uploads/short-url/ncvZ1lK86rXIhc57gn7YDcZuITx.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/a/2/9/a29c3075481d861dd5395fa1051ae706d47dd243_2_690x417.png" alt="image" data-base62-sha1="ncvZ1lK86rXIhc57gn7YDcZuITx" width="690" height="417" srcset="https://cdn3.ldstatic.com/optimized/4X/a/2/9/a29c3075481d861dd5395fa1051ae706d47dd243_2_690x417.png, https://cdn3.ldstatic.com/optimized/4X/a/2/9/a29c3075481d861dd5395fa1051ae706d47dd243_2_1035x625.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/a/2/9/a29c3075481d861dd5395fa1051ae706d47dd243_2_1380x834.png 2x" data-dominant-color="F1F1F1"></a></div><br>
+咕咕嘎嘎20x陨落了，本来考虑如果M4够强的话升级4690的套餐，心血来潮点击升级进去一看发现自信的新套餐。<p></p>
+            <p><small>36 posts - 33 participants</small></p>
+            <p><a href="https://linux.do/t/topic/3295999">Read full topic</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3295999</link>
+          <pubDate>Thu, 03 Dec 2026 13:36:17 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3295999</guid>
+          <source url="https://linux.do/t/topic/3295999.rss">Mnimax 发M4直接开启一年一万二订阅套餐，看来是很自信！</source>
+        </item>
         <item>
           <title>minimax m4 内测期间作品一览（持续收集）（X上已经爆了）</title>
           <dc:creator><![CDATA[hisen]]></dc:creator>
@@ -28,7 +350,7 @@ cs：<a href="https://8uwxf5lpdsnk3.space.mcode.cn/" rel="noopener nofollow ugc"
 体素樱花庄园建造视频<a href="https://video.twimg.com/amplify_video/2128326803789930496/pl/uiiyYxgpNeSAfZ5O.m3u8?tag=29&amp;v=cfc&amp;variant_version=1" rel="noopener nofollow ugc">观看链接</a></p>
 <hr>
 <p><a href="https://18mk0v09gq0cf.space.mcode.cn" rel="noopener nofollow ugc">中式建筑</a></p>
-            <p><small>19 posts - 14 participants</small></p>
+            <p><small>22 posts - 17 participants</small></p>
             <p><a href="https://linux.do/t/topic/3293910">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3293910</link>
@@ -49,7 +371,7 @@ cs：<a href="https://8uwxf5lpdsnk3.space.mcode.cn/" rel="noopener nofollow ugc"
 </p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/a/e/8aeb07489471c3412dbfb9f291a1e6ca98f4e61f.png" data-download-href="/uploads/short-url/jOVr62MeLqQGqC61HoENTpxVExp.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/8/a/e/8aeb07489471c3412dbfb9f291a1e6ca98f4e61f_2_690x257.png" alt="image" data-base62-sha1="jOVr62MeLqQGqC61HoENTpxVExp" width="690" height="257" srcset="https://cdn3.ldstatic.com/optimized/4X/8/a/e/8aeb07489471c3412dbfb9f291a1e6ca98f4e61f_2_690x257.png, https://cdn3.ldstatic.com/original/4X/8/a/e/8aeb07489471c3412dbfb9f291a1e6ca98f4e61f.png 1.5x, https://cdn3.ldstatic.com/original/4X/8/a/e/8aeb07489471c3412dbfb9f291a1e6ca98f4e61f.png 2x" data-dominant-color="1E211F"></a></div><p></p>
 <p>在 magpie 中请求模型则提示如下：<br>
 <img src="https://cdn3.ldstatic.com/original/4X/6/8/8/688dd5ac0ed049ece7f84cb9ee4d049f90165b71.png" alt="bed86d56dd76792e6487bce318e7bcea" data-base62-sha1="eUVxfrQpItrEGhblOp3XF3H8qC5" width="664" height="84"></p>
-            <p><small>7 posts - 4 participants</small></p>
+            <p><small>8 posts - 5 participants</small></p>
             <p><a href="https://linux.do/t/topic/3293593">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3293593</link>
@@ -67,7 +389,7 @@ cs：<a href="https://8uwxf5lpdsnk3.space.mcode.cn/" rel="noopener nofollow ugc"
           <description><![CDATA[
             <p>rt，看见群友截图了，小大发了新模型<br>
 </p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/5/f/d/5fd5dd64e7e8055871eadf55dc4ad7ffcce823cd.jpeg" data-download-href="/uploads/short-url/dFNyU0JywQHTW2yYZkOCPeaKyW9.jpeg?dl=1" title="f2cc6acfe4341f8f961ee8b421c7a55f" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/5/f/d/5fd5dd64e7e8055871eadf55dc4ad7ffcce823cd.jpeg" alt="f2cc6acfe4341f8f961ee8b421c7a55f" data-base62-sha1="dFNyU0JywQHTW2yYZkOCPeaKyW9" width="511" height="315"></a></div><p></p>
-            <p><small>13 posts - 11 participants</small></p>
+            <p><small>20 posts - 15 participants</small></p>
             <p><a href="https://linux.do/t/topic/3293044">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3293044</link>
@@ -127,7 +449,7 @@ cs：<a href="https://8uwxf5lpdsnk3.space.mcode.cn/" rel="noopener nofollow ugc"
 <li>唯一让我觉得有一丝丝用途的，是挖出来昨天邮政的一条派送短信，他问我需不需要让它跟进物流信息。（我已经收到东西了，要它跟进什么？）</li>
 <li>与MUSE相比，优点是兼容国内生态，可以随时监听/监控手机上一些信息，除此以外……（不说了）。</li>
 </ol>
-            <p><small>23 posts - 15 participants</small></p>
+            <p><small>31 posts - 23 participants</small></p>
             <p><a href="https://linux.do/t/topic/3292299">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3292299</link>
@@ -169,7 +491,7 @@ cs：<a href="https://8uwxf5lpdsnk3.space.mcode.cn/" rel="noopener nofollow ugc"
 <li>发贴的目的主要是给想买kimi订阅的人一个参考。因为我在买之前也听说kimi额度很少，但不知道到底有多少，不好下判断。</li>
 </ol>
 <p>吐槽：GLM的MAX周额度是14亿。相当于kimi的一个月等于glm一周 <img src="https://cdn.ldstatic.com/images/emoji/twemoji/rofl.png?v=16" title=":rofl:" class="emoji" alt=":rofl:" loading="lazy" width="20" height="20">。而且glm还送重置卡，kimi啥也没有。</p>
-            <p><small>6 posts - 5 participants</small></p>
+            <p><small>10 posts - 8 participants</small></p>
             <p><a href="https://linux.do/t/topic/3290613">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3290613</link>
@@ -187,7 +509,7 @@ cs：<a href="https://8uwxf5lpdsnk3.space.mcode.cn/" rel="noopener nofollow ugc"
           <description><![CDATA[
             <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/d/4/4/d44e86637ab44ccf178c87f655e565aa493efeac.jpeg" data-download-href="/uploads/short-url/ui9sGwIz3nssKLa5WDiJj1VNocY.jpeg?dl=1" title="esp32" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/d/4/4/d44e86637ab44ccf178c87f655e565aa493efeac_2_666x500.jpeg" alt="esp32" data-base62-sha1="ui9sGwIz3nssKLa5WDiJj1VNocY" width="666" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/d/4/4/d44e86637ab44ccf178c87f655e565aa493efeac_2_666x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/d/4/4/d44e86637ab44ccf178c87f655e565aa493efeac_2_999x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/d/4/4/d44e86637ab44ccf178c87f655e565aa493efeac_2_1332x1000.jpeg 2x" data-dominant-color="7F7779"></a></div><p></p>
 <p>想把这个开发板零件装到 3D打印件中，有没有哪家AI建模软件可以设计出尺寸匹配的3D模型？最好螺丝口和卡扣位置都能设计精准匹配的，建模后用3D打印机打出来就能装上的。有没有搞过的佬给点思路</p>
-            <p><small>21 posts - 10 participants</small></p>
+            <p><small>23 posts - 10 participants</small></p>
             <p><a href="https://linux.do/t/topic/3289576">Read full topic</a></p>
           ]]></description>
           <link>https://linux.do/t/topic/3289576</link>
@@ -268,369 +590,6 @@ cs：<a href="https://8uwxf5lpdsnk3.space.mcode.cn/" rel="noopener nofollow ugc"
           <discourse:topicArchived>No</discourse:topicArchived>
           <guid isPermaLink="false">linux.do-topic-3289359</guid>
           <source url="https://linux.do/t/topic/3289359.rss">GLM5.4 榜单评测汇总</source>
-        </item>
-        <item>
-          <title>为啥不让我用免费的deepseek啊</title>
-          <dc:creator><![CDATA[SeN3]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/d/b/5/db592d253f9af457c5f0a20a01fc711b6f297d63.png" data-download-href="/uploads/short-url/virCMkv472ypXpaT3HVTPktGoAb.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/d/b/5/db592d253f9af457c5f0a20a01fc711b6f297d63_2_690x392.png" alt="image" data-base62-sha1="virCMkv472ypXpaT3HVTPktGoAb" width="690" height="392" srcset="https://cdn3.ldstatic.com/optimized/4X/d/b/5/db592d253f9af457c5f0a20a01fc711b6f297d63_2_690x392.png, https://cdn3.ldstatic.com/optimized/4X/d/b/5/db592d253f9af457c5f0a20a01fc711b6f297d63_2_1035x588.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/d/b/5/db592d253f9af457c5f0a20a01fc711b6f297d63_2_1380x784.png 2x" data-dominant-color="F7F7F8"></a></div><p></p>
-            <p><small>4 posts - 3 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3288950">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3288950</link>
-          <pubDate>Wed, 02 Dec 2026 13:01:32 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3288950</guid>
-          <source url="https://linux.do/t/topic/3288950.rss">为啥不让我用免费的deepseek啊</source>
-        </item>
-        <item>
-          <title>Workbuddy暗涨，温水煮青蛙</title>
-          <dc:creator><![CDATA[sola97]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/7/c/f/7cfe0d40a56555ecb153249a73e0d7a59b0daba0.png" data-download-href="/uploads/short-url/hPJvBqKiEXbH1V7xCR7M0nqzPpu.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/7/c/f/7cfe0d40a56555ecb153249a73e0d7a59b0daba0_2_451x500.png" alt="image" data-base62-sha1="hPJvBqKiEXbH1V7xCR7M0nqzPpu" width="451" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/7/c/f/7cfe0d40a56555ecb153249a73e0d7a59b0daba0_2_451x500.png, https://cdn3.ldstatic.com/optimized/4X/7/c/f/7cfe0d40a56555ecb153249a73e0d7a59b0daba0_2_676x750.png 1.5x, https://cdn3.ldstatic.com/original/4X/7/c/f/7cfe0d40a56555ecb153249a73e0d7a59b0daba0.png 2x" data-dominant-color="F4F4F6"></a></div><br>
-公司报销的700元套餐，逐渐涨价<p></p>
-<div class="md-table">
-<table>
-<thead>
-<tr>
-<th>项</th>
-<th style="text-align:right">Token 数</th>
-<th>占比 / 说明</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>缓存命中 (<code>cache_read</code>)</td>
-<td style="text-align:right"><strong>96.08 亿</strong> (<code>9,607.58M</code>)</td>
-<td>输入缓存命中率 <strong>94.22%</strong></td>
-</tr>
-<tr>
-<td>未命中输入 (<code>in</code>)</td>
-<td style="text-align:right"><strong>5.90 亿</strong> (<code>589.68M</code>)</td>
-<td>—</td>
-</tr>
-<tr>
-<td>输出 (<code>out</code>，含思考)</td>
-<td style="text-align:right"><strong>1.65 亿</strong> (<code>165.33M</code>)</td>
-<td>其中思考 <code>reasoning</code> <strong>9,257 万</strong>（56%）</td>
-</tr>
-<tr>
-<td><strong>合计</strong></td>
-<td style="text-align:right"><strong>103.63 亿</strong> (<code>10,362.60M</code>)</td>
-<td>实耗 <strong>54,023 积分</strong>（等效计费输入 <code>14.43 亿</code>）</td>
-</tr>
-</tbody>
-</table>
-</div>
-            <p><small>19 posts - 17 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3287341">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3287341</link>
-          <pubDate>Wed, 02 Dec 2026 08:01:44 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3287341</guid>
-          <source url="https://linux.do/t/topic/3287341.rss">Workbuddy暗涨，温水煮青蛙</source>
-        </item>
-        <item>
-          <title>如何看待deepseek刚刚发布的昇腾950DT推理测算？</title>
-          <dc:creator><![CDATA[Mr.Zhu]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>刚看到deepseek公众号发布的收入测算，感觉华为昇腾 950dt很强啊，对比B200也不弱太多，剩下的国模估计很快都会跟进了。。</p>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/6/1/b/61bed04f12a7ee84c3128455ea02fa6e7c5c0a9e.jpeg" data-download-href="/uploads/short-url/dWH880eD6FBGUpoDhDyVMcbs4jA.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/6/1/b/61bed04f12a7ee84c3128455ea02fa6e7c5c0a9e_2_500x499.jpeg" alt="image" data-base62-sha1="dWH880eD6FBGUpoDhDyVMcbs4jA" width="500" height="499" srcset="https://cdn3.ldstatic.com/optimized/4X/6/1/b/61bed04f12a7ee84c3128455ea02fa6e7c5c0a9e_2_500x499.jpeg, https://cdn3.ldstatic.com/optimized/4X/6/1/b/61bed04f12a7ee84c3128455ea02fa6e7c5c0a9e_2_750x748.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/6/1/b/61bed04f12a7ee84c3128455ea02fa6e7c5c0a9e_2_1000x998.jpeg 2x" data-dominant-color="F4F5F6"></a></div><p></p>
-            <p><small>41 posts - 37 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3287171">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3287171</link>
-          <pubDate>Wed, 02 Dec 2026 07:44:56 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3287171</guid>
-          <source url="https://linux.do/t/topic/3287171.rss">如何看待deepseek刚刚发布的昇腾950DT推理测算？</source>
-        </item>
-        <item>
-          <title>Step-5 模型，聊聊它的好与坏</title>
-          <dc:creator><![CDATA[Pontus]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/3/2/b/32be10847c25801a141dd47df785735ad26ec9b0.png" data-download-href="/uploads/short-url/7eT5ghIP8upstrByLhEll7EyGfm.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/3/2/b/32be10847c25801a141dd47df785735ad26ec9b0_2_690x330.png" alt="image" data-base62-sha1="7eT5ghIP8upstrByLhEll7EyGfm" width="690" height="330" srcset="https://cdn3.ldstatic.com/optimized/4X/3/2/b/32be10847c25801a141dd47df785735ad26ec9b0_2_690x330.png, https://cdn3.ldstatic.com/optimized/4X/3/2/b/32be10847c25801a141dd47df785735ad26ec9b0_2_1035x495.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/3/2/b/32be10847c25801a141dd47df785735ad26ec9b0_2_1380x660.png 2x" data-dominant-color="F3F3F3"></a></div><br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/c/8/6/c865b0a70b2d4a7f2bb6d8134e1d3f40c54852c8.png" data-download-href="/uploads/short-url/sANmzgU5SI40u7hDNuOVh85HaNa.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/c/8/6/c865b0a70b2d4a7f2bb6d8134e1d3f40c54852c8_2_690x177.png" alt="image" data-base62-sha1="sANmzgU5SI40u7hDNuOVh85HaNa" width="690" height="177" srcset="https://cdn3.ldstatic.com/optimized/4X/c/8/6/c865b0a70b2d4a7f2bb6d8134e1d3f40c54852c8_2_690x177.png, https://cdn3.ldstatic.com/optimized/4X/c/8/6/c865b0a70b2d4a7f2bb6d8134e1d3f40c54852c8_2_1035x265.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/c/8/6/c865b0a70b2d4a7f2bb6d8134e1d3f40c54852c8_2_1380x354.png 2x" data-dominant-color="FCFBFC"></a></div><p></p>
-<p>先说一下优点吧</p>
-<ol>
-<li>整理需求和实现需求速度快很多，而且返工比较少(与ds和glm比对)</li>
-<li>emmmmm，好像就没啥优点了</li>
-</ol>
-<p>再说说缺点，那可就多了去了</p>
-<ol>
-<li>偶尔有雷霆大思考，会陷入类似于死循环的样子，想尽办法完成任务，就会导致内存和处理器都会飙升</li>
-<li>优点不是特别聪明，比如我的代码在win下，GitHub cli也在win下，但是我的编译等等都在wsl2 ubuntu docker中，最终它只会去ubuntu中找GitHub连接信息，没有后直接退出了</li>
-<li>额度刺客，pro套餐，就用了两天，还没有写多少东西，居然就用了差不多接近10%，还没有算下载官方客户端送的鸡蛋额度 <img src="https://cdn.ldstatic.com/images/emoji/twemoji/rofl.png?v=16" title=":rofl:" class="emoji" alt=":rofl:" loading="lazy" width="20" height="20"></li>
-<li>速度刺客，你去下载官方客户端，显示有150tok/s左右的平均速度，但是我通过workbuddy，然后计算出来的速度居然平平无奇，30~60？我的脚本计算ds这些速度都是正常的，不存在计算问题，我还特意问了ai，emmmmmm <img src="https://cdn.ldstatic.com/images/emoji/twemoji/smiling_face_with_tear.png?v=16" title=":smiling_face_with_tear:" class="emoji" alt=":smiling_face_with_tear:" loading="lazy" width="20" height="20"></li>
-</ol>
-<p>这速度比对，这额度消耗速度，我真的是被震惊到了 <img src="https://cdn.ldstatic.com/images/emoji/twemoji/grimacing.png?v=16" title=":grimacing:" class="emoji" alt=":grimacing:" loading="lazy" width="20" height="20"></p>
-            <p><small>8 posts - 3 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3287099">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3287099</link>
-          <pubDate>Wed, 02 Dec 2026 07:37:38 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3287099</guid>
-          <source url="https://linux.do/t/topic/3287099.rss">Step-5 模型，聊聊它的好与坏</source>
-        </item>
-        <item>
-          <title>各位有什么高性价比的token的订阅plan推荐吗？</title>
-          <dc:creator><![CDATA[Dreamer062176]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>各位有什么高性价比的token的订阅plan推荐吗？ 主要是coding 需求量有点大 用过qianwen的感觉有点贵 之前是GPT之类的</p>
-            <p><small>13 posts - 8 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3287037">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3287037</link>
-          <pubDate>Wed, 02 Dec 2026 07:30:44 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3287037</guid>
-          <source url="https://linux.do/t/topic/3287037.rss">各位有什么高性价比的token的订阅plan推荐吗？</source>
-        </item>
-        <item>
-          <title>三星的tizen系统能不能破解？刷成安卓？有大佬指点吗？</title>
-          <dc:creator><![CDATA[sysnow]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>我的电视是2015年买的， 三星 UA55JU5900JXXZ。tizen系统太垃圾了，什么app都不能下载，能不能刷新成 安卓的或者让codex写一套app？大佬求指点</p>
-            <p><small>3 posts - 3 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3285973">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3285973</link>
-          <pubDate>Wed, 02 Dec 2026 05:12:35 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3285973</guid>
-          <source url="https://linux.do/t/topic/3285973.rss">三星的tizen系统能不能破解？刷成安卓？有大佬指点吗？</source>
-        </item>
-        <item>
-          <title>出一个GLM v2max 官方订阅</title>
-          <dc:creator><![CDATA[一只猫]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>出一个GLM v2max 官方订阅，27年9.13到期，有佬友需要的吗？支持换绑</p>
-            <p><small>6 posts - 5 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3285893">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3285893</link>
-          <pubDate>Wed, 02 Dec 2026 04:56:15 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3285893</guid>
-          <source url="https://linux.do/t/topic/3285893.rss">出一个GLM v2max 官方订阅</source>
-        </item>
-        <item>
-          <title>google&quot;反重力&quot;使用体验</title>
-          <dc:creator><![CDATA[克 马]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>我最近一直在使用反重力，感觉编码能力很强， 不亚于Claude。 但是我感觉与idea相比较还不一样。idea就是智能型没有“反重力”强。但是google 大模型实在太厉害。</p>
-            <p><small>3 posts - 3 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3284472">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3284472</link>
-          <pubDate>Wed, 02 Dec 2026 01:28:32 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3284472</guid>
-          <source url="https://linux.do/t/topic/3284472.rss">google&quot;反重力&quot;使用体验</source>
-        </item>
-        <item>
-          <title>有没有好的网页设计风格skill可以参考？办公、oa、流程向的</title>
-          <dc:creator><![CDATA[Stanley]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>有没有好的网页设计风格skill可以参考？办公、oa、流程向的。设计一些流程web向参考下</p>
-            <p><small>13 posts - 10 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3284438">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3284438</link>
-          <pubDate>Wed, 02 Dec 2026 01:23:33 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3284438</guid>
-          <source url="https://linux.do/t/topic/3284438.rss">有没有好的网页设计风格skill可以参考？办公、oa、流程向的</source>
-        </item>
-        <item>
-          <title>佬们平时用的什么输入法？</title>
-          <dc:creator><![CDATA[格非]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>一直用的微软自带的输入法<br>
-今天试了下微信输入法和豆包输入法<br>
-感觉还挺智能的 微软打的句子长点就得不停的翻页找词</p>
-<p>有什么更好的输入法推荐吗？</p>
-            <p><small>154 posts - 146 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3283622">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3283622</link>
-          <pubDate>Tue, 01 Dec 2026 17:10:31 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3283622</guid>
-          <source url="https://linux.do/t/topic/3283622.rss">佬们平时用的什么输入法？</source>
-        </item>
-        <item>
-          <title>国产大模型年底应该有波大的</title>
-          <dc:creator><![CDATA[xu1213]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>Deepseek GLM都有，特别是deepseek很喜欢在节假日推出</p>
-            <p><small>34 posts - 33 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3283514">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3283514</link>
-          <pubDate>Tue, 01 Dec 2026 16:32:19 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3283514</guid>
-          <source url="https://linux.do/t/topic/3283514.rss">国产大模型年底应该有波大的</source>
-        </item>
-        <item>
-          <title>Step-5 不同榜单评测</title>
-          <dc:creator><![CDATA[PPTkgky]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>首先就是我们非常常见的AA榜单<br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/d/6/e/d6e5c811c7ca2884ef9f7cfbf30711d90ed422af.png" data-download-href="/uploads/short-url/uF4tXRv37Z5DuUbczljdKSuhgbJ.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/d/6/e/d6e5c811c7ca2884ef9f7cfbf30711d90ed422af_2_517x220.png" alt="image" data-base62-sha1="uF4tXRv37Z5DuUbczljdKSuhgbJ" width="517" height="220" srcset="https://cdn3.ldstatic.com/optimized/4X/d/6/e/d6e5c811c7ca2884ef9f7cfbf30711d90ed422af_2_517x220.png, https://cdn3.ldstatic.com/optimized/4X/d/6/e/d6e5c811c7ca2884ef9f7cfbf30711d90ed422af_2_775x330.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/d/6/e/d6e5c811c7ca2884ef9f7cfbf30711d90ed422af_2_1034x440.png 2x" data-dominant-color="E6E9E9"></a></div><br>
-然后是我们的<strong>致知</strong>模型榜单<br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/1/c/b/1cb925b32b59525fcb259d8dd24f941be9145df7.png" data-download-href="/uploads/short-url/4662OmfHYTyGxjlIoyyjOoPouJF.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/1/c/b/1cb925b32b59525fcb259d8dd24f941be9145df7_2_690x397.png" alt="image" data-base62-sha1="4662OmfHYTyGxjlIoyyjOoPouJF" width="690" height="397" srcset="https://cdn3.ldstatic.com/optimized/4X/1/c/b/1cb925b32b59525fcb259d8dd24f941be9145df7_2_690x397.png, https://cdn3.ldstatic.com/optimized/4X/1/c/b/1cb925b32b59525fcb259d8dd24f941be9145df7_2_1035x595.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/1/c/b/1cb925b32b59525fcb259d8dd24f941be9145df7_2_1380x794.png 2x" data-dominant-color="F4F5F5"></a></div><br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/a/7/5/a75dad2a6ee69b992aede604fb7a457a81fe9e71.png" data-download-href="/uploads/short-url/nSArba7eFk1yf9dv6CG5fVzOIZX.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/a/7/5/a75dad2a6ee69b992aede604fb7a457a81fe9e71_2_690x339.png" alt="image" data-base62-sha1="nSArba7eFk1yf9dv6CG5fVzOIZX" width="690" height="339" srcset="https://cdn3.ldstatic.com/optimized/4X/a/7/5/a75dad2a6ee69b992aede604fb7a457a81fe9e71_2_690x339.png, https://cdn3.ldstatic.com/optimized/4X/a/7/5/a75dad2a6ee69b992aede604fb7a457a81fe9e71_2_1035x508.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/a/7/5/a75dad2a6ee69b992aede604fb7a457a81fe9e71_2_1380x678.png 2x" data-dominant-color="F3F0EB"></a></div><p></p><aside class="onebox allowlistedgeneric" data-onebox-src="https://llm2014.github.io/llm_benchmark/#category=logic&amp;dataset=logic%7C2026-12%7C0">
-  <header class="source">
-      <img src="https://cdn3.ldstatic.com/original/4X/4/c/7/4c7597519b0ee13b08fcd00ffb9ee9e731cae566.png" class="site-icon" alt="" data-dominant-color="8ABE7F" width="64" height="64">
-
-      <a href="https://llm2014.github.io/llm_benchmark/#category=logic&amp;dataset=logic%7C2026-12%7C0" target="_blank" rel="noopener nofollow ugc">致知</a>
-  </header>
-
-  <article class="onebox-body">
-    
-
-<h3><a href="https://llm2014.github.io/llm_benchmark/#category=logic&amp;dataset=logic%7C2026-12%7C0" target="_blank" rel="noopener nofollow ugc">致知｜大模型智力长期追踪榜单</a></h3>
-
-  <p>持续追踪主流大语言模型在逻辑、编程与视觉等私有基准上的表现，对比月度排名、成本与长期趋势。</p>
-
-
-  </article>
-
-  <div class="onebox-metadata">
-    
-    
-  </div>
-
-  <div style="clear: both"></div>
-</aside>
-<p>
-最后是我们的modeldial榜单<br>
-编程榜：<br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/6/3/6/6362e5c454f242d7636608e6c30d1fb0ec07a641.png" data-download-href="/uploads/short-url/ebd9HLZpShQZzAitFwKEgpQ5jNv.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/6/3/6/6362e5c454f242d7636608e6c30d1fb0ec07a641_2_690x366.png" alt="image" data-base62-sha1="ebd9HLZpShQZzAitFwKEgpQ5jNv" width="690" height="366" srcset="https://cdn3.ldstatic.com/optimized/4X/6/3/6/6362e5c454f242d7636608e6c30d1fb0ec07a641_2_690x366.png, https://cdn3.ldstatic.com/optimized/4X/6/3/6/6362e5c454f242d7636608e6c30d1fb0ec07a641_2_1035x549.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/6/3/6/6362e5c454f242d7636608e6c30d1fb0ec07a641_2_1380x732.png 2x" data-dominant-color="F9F8F8"></a></div><p></p><aside class="onebox allowlistedgeneric" data-onebox-src="https://modeldial.com/leaderboard/coding">
-  <header class="source">
-      <img src="https://cdn3.ldstatic.com/original/4X/2/2/7/2277c69e8c39cc0f0f1c03a96e870c7becd033f1.svg" class="site-icon" alt="" data-dominant-color="" width="32" height="32">
-
-      <a href="https://modeldial.com/leaderboard/coding" target="_blank" rel="noopener nofollow ugc">ModelDial</a>
-  </header>
-
-  <article class="onebox-body">
-    <div class="aspect-image" style="--aspect-ratio:690/361;"><img src="https://cdn3.ldstatic.com/optimized/4X/6/c/4/6c4341a6d81201799037a189da579679af49764b_2_690x362.png" class="thumbnail" alt="" data-dominant-color="ECEEF4" width="690" height="362"></div>
-
-<h3><a href="https://modeldial.com/leaderboard/coding" target="_blank" rel="noopener nofollow ugc">编程能力榜｜ModelDial</a></h3>
-
-  <p>在私有数据集上比较模型各维度的实测表现，查看子轴成绩、评测耗时与费用。</p>
-
-
-  </article>
-
-  <div class="onebox-metadata">
-    
-    
-  </div>
-
-  <div style="clear: both"></div>
-</aside>
-
-            <p><small>19 posts - 17 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3283016">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3283016</link>
-          <pubDate>Tue, 01 Dec 2026 14:51:27 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3283016</guid>
-          <source url="https://linux.do/t/topic/3283016.rss">Step-5 不同榜单评测</source>
-        </item>
-        <item>
-          <title>现在国产的bot有些什么可选？</title>
-          <dc:creator><![CDATA[kinyoo]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>感觉好像也没听说过有什么bot可以玩的。</p>
-            <p><small>10 posts - 9 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3282911">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3282911</link>
-          <pubDate>Tue, 01 Dec 2026 14:31:24 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3282911</guid>
-          <source url="https://linux.do/t/topic/3282911.rss">现在国产的bot有些什么可选？</source>
-        </item>
-        <item>
-          <title>glm v2 pro 现在性价比如何</title>
-          <dc:creator><![CDATA[klein00]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>我测试了一下 glm v2 pro 使用 glm5.4 5小时限额约为3000w左右， 感觉太不耐用了。<br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/d/4/9/d499a124870e3b106275d42ff6566d276338278d.png" data-download-href="/uploads/short-url/ukKn985ftG975pMsDyD9uwX4nzD.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/d/4/9/d499a124870e3b106275d42ff6566d276338278d.png" alt="image" data-base62-sha1="ukKn985ftG975pMsDyD9uwX4nzD" width="690" height="247" data-dominant-color="242525"></a></div><p></p>
-            <p><small>10 posts - 9 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3281132">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3281132</link>
-          <pubDate>Tue, 01 Dec 2026 09:19:17 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3281132</guid>
-          <source url="https://linux.do/t/topic/3281132.rss">glm v2 pro 现在性价比如何</source>
-        </item>
-        <item>
-          <title>commandcode goat VS opencode go 性价比如何</title>
-          <dc:creator><![CDATA[klein00]]></dc:creator>
-          <category>国产替代</category>
-          <description><![CDATA[
-            <p>commandcode goat 与 opencode go中 deepseek v4.1 flash 使用额度差不多，各有优劣。 最近opencode go 对glm 5.3的折扣力度还是可以的， commandcode goat 目前还有没有对应的活动。</p>
-            <p><small>41 posts - 16 participants</small></p>
-            <p><a href="https://linux.do/t/topic/3281097">Read full topic</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3281097</link>
-          <pubDate>Tue, 01 Dec 2026 09:15:21 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3281097</guid>
-          <source url="https://linux.do/t/topic/3281097.rss">commandcode goat VS opencode go 性价比如何</source>
         </item>
   </channel>
 </rss>

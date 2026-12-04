@@ -2,151 +2,151 @@
   "linuxdo-welfare": {
     "ok": false,
     "name": "LINUX DO · 福利羊毛",
-    "error": "HTTPError: HTTP Error 403: Forbidden；jina 兜底也失败：HTTPError: HTTP Error 401: Unauthorized",
-    "at": "2026-12-04T15:54:19+00:00"
+    "error": "不是 RSS（100B）",
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "linuxdo-develop": {
     "ok": false,
     "name": "LINUX DO · 开发调优",
-    "error": "HTTPError: HTTP Error 403: Forbidden；jina 兜底也失败：HTTPError: HTTP Error 401: Unauthorized",
-    "at": "2026-12-04T15:54:19+00:00"
+    "error": "不是 RSS（150B）",
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "linuxdo-news": {
     "ok": false,
     "name": "LINUX DO · 前沿快讯",
-    "error": "HTTPError: HTTP Error 403: Forbidden；jina 兜底也失败：HTTPError: HTTP Error 401: Unauthorized",
-    "at": "2026-12-04T15:54:19+00:00"
+    "error": "不是 RSS（97B）",
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "linuxdo-domestic": {
     "ok": false,
     "name": "LINUX DO · 国产替代",
-    "error": "HTTPError: HTTP Error 403: Forbidden；jina 兜底也失败：HTTPError: HTTP Error 401: Unauthorized",
-    "at": "2026-12-04T15:54:19+00:00"
+    "error": "不是 RSS（101B）",
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "nodeseek-welfare": {
     "ok": true,
     "name": "NodeSeek · 福利情报",
     "items": 20,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "vpser": {
     "ok": true,
     "name": "VPS 优惠 · vpser",
     "items": 10,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "giveawayoftheday": {
     "ok": true,
     "name": "Giveaway of the Day",
     "items": 10,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "heyitsfree": {
     "ok": true,
     "name": "Hey It's Free",
     "items": 20,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "itch-free": {
     "ok": true,
     "name": "itch.io 限时免费",
     "items": 36,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "reddit-freegamefindings": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · FreeGameFindings",
-    "error": "HTTPError: HTTP Error 403: Forbidden；jina 兜底也失败：HTTPError: HTTP Error 401: Unauthorized",
-    "at": "2026-12-04T15:54:19+00:00"
+    "items": 30,
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "reddit-freebies": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · freebies",
-    "error": "HTTPError: HTTP Error 403: Forbidden；jina 兜底也失败：HTTPError: HTTP Error 401: Unauthorized",
-    "at": "2026-12-04T15:54:19+00:00"
+    "items": 30,
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "reddit-efreebies": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · efreebies",
-    "error": "HTTPError: HTTP Error 403: Forbidden；jina 兜底也失败：HTTPError: HTTP Error 401: Unauthorized",
-    "at": "2026-12-04T15:54:19+00:00"
+    "items": 30,
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "reddit-apphookup": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · AppHookup",
-    "error": "HTTPError: HTTP Error 403: Forbidden；jina 兜底也失败：HTTPError: HTTP Error 401: Unauthorized",
-    "at": "2026-12-04T15:54:19+00:00"
+    "items": 30,
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "reddit-freeebooks": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · FreeEBOOKS",
-    "error": "HTTPError: HTTP Error 403: Forbidden；jina 兜底也失败：HTTPError: HTTP Error 401: Unauthorized",
-    "at": "2026-12-04T15:54:19+00:00"
+    "items": 30,
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "reddit-freegamesonsteam": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · FreeGamesOnSteam",
-    "error": "HTTPError: HTTP Error 403: Forbidden；jina 兜底也失败：HTTPError: HTTP Error 401: Unauthorized",
-    "at": "2026-12-04T15:54:19+00:00"
+    "items": 30,
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "v2ex-free": {
     "ok": true,
     "name": "V2EX · 免费赠送",
     "items": 10,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "v2ex-deals": {
     "ok": true,
     "name": "V2EX · 优惠信息",
     "items": 10,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "cheapshark-free": {
     "ok": true,
     "name": "CheapShark 免费/1 美元内",
     "items": 40,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "steam-free": {
     "ok": true,
     "name": "Steam 限时免费",
     "items": 2,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "tg-freegamesnews": {
     "ok": true,
     "name": "TG · freegamesnews",
     "items": 20,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "tg-steamfreebies": {
     "ok": true,
     "name": "TG · steamfreebies",
     "items": 20,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "tg-yunpanxunlei": {
     "ok": true,
     "name": "TG · yunpanxunlei",
     "items": 20,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "tg-sharealiyun": {
     "ok": true,
     "name": "TG · sharealiyun",
     "items": 20,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "tg-yunpans": {
     "ok": true,
     "name": "TG · yunpans",
     "items": 2,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   },
   "tg-yiove": {
     "ok": true,
     "name": "TG · YioveComplex",
     "items": 20,
-    "at": "2026-12-04T15:54:19+00:00"
+    "at": "2026-12-04T23:14:15+00:00"
   }
 }

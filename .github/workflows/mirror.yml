@@ -13,6 +13,8 @@ permissions:
   contents: write
 
 concurrency:
+  # 改脚本 push 时立刻接管：旧的 5 小时长循环直接作废，用新代码重跑。
+  # 机器人每轮的 feeds/status 提交不会触发 workflow，所以不会互相残杀。
   group: mirror
   cancel-in-progress: true
 
@@ -30,7 +32,6 @@ jobs:
           git config user.email "radar-mirror-bot@users.noreply.github.com"
           for i in $(seq 1 10); do
             echo "::group::round $i $(date -u +%H:%MZ)"
-            git pull --rebase --autostash origin main || true
             python3 scripts/run.py || echo "round $i failed"
             echo "::endgroup::"
             git add -A feeds status.json

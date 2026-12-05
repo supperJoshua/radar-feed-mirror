@@ -1,6 +1,10 @@
 name: mirror-feeds
 
 on:
+  push:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/**"
   schedule:
     - cron: "7,27,47 * * * *"
   workflow_dispatch:
@@ -15,23 +19,30 @@ concurrency:
 jobs:
   mirror:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    # GitHub 对公开仓库的 schedule 会大幅降频（实测 8 小时才跑一次），
+    # 所以单次 job 内部循环抓取，把 20 分钟级刷新保持住。
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch feeds
-        run: python3 scripts/run.py
-      - name: Commit
+      - name: Fetch loop
         run: |
           git config user.name "radar-mirror-bot"
           git config user.email "radar-mirror-bot@users.noreply.github.com"
-          git add -A feeds status.json
-          if git diff --cached --quiet; then
-            echo "no change"
-          else
-            git commit -m "chore: refresh feeds ($(date -u +%Y-%m-%dT%H:%MZ))"
-            git push
-          fi
+          for i in $(seq 1 10); do
+            echo "::group::round $i $(date -u +%H:%MZ)"
+            python3 scripts/run.py || echo "round $i failed"
+            echo "::endgroup::"
+            git add -A feeds status.json
+            if git diff --cached --quiet; then
+              echo "no change"
+            else
+              git commit -m "chore: refresh feeds ($(date -u +%Y-%m-%dT%H:%MZ))"
+              git push || echo "push failed, will retry next round"
+            fi
+            if [ "$i" -lt 10 ]; then sleep $((22*60)); fi
+          done
       - name: Compact history
+        if: always()
         run: |
           count=$(git rev-list --count HEAD)
           echo "commits=$count"
@@ -40,6 +51,6 @@ jobs:
             git add -A
             git commit -m "chore: compact feed history $(date -u +%Y-%m-%d)"
             git branch -M compact-tmp main
-            git push -f origin main
+            git push -f origin main || true
             echo "compacted"
           fi

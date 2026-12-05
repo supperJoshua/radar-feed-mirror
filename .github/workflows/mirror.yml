@@ -14,7 +14,7 @@ permissions:
 
 concurrency:
   group: mirror
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   mirror:
@@ -30,6 +30,7 @@ jobs:
           git config user.email "radar-mirror-bot@users.noreply.github.com"
           for i in $(seq 1 10); do
             echo "::group::round $i $(date -u +%H:%MZ)"
+            git pull --rebase --autostash origin main || true
             python3 scripts/run.py || echo "round $i failed"
             echo "::endgroup::"
             git add -A feeds status.json

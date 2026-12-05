@@ -3,6 +3,7 @@
 
 Cloudflare 对数据中心 IP 的拦截是按出口 IP 的，单一代理会单点失效，
 所以这里串起 allorigins / codetabs / corsproxy / jina 四条路。
+返回 (status, body)，与 mirror.py 的调用约定一致。
 """
 import time
 import urllib.request
@@ -17,6 +18,8 @@ PROXIES = [
     ("jina", "https://r.jina.ai/"),
 ]
 
+LAST_VIA = "unknown"
+
 
 def _get(url, headers, timeout):
     req = urllib.request.Request(url, headers=headers)
@@ -25,29 +28,32 @@ def _get(url, headers, timeout):
 
 
 def fetch(url, tries=2):
-    """返回 (status, body, via)。via 记录最终走了哪条通道，方便排查。"""
+    """返回 (status, body)。走的哪条通道记在模块变量 LAST_VIA 里。"""
+    global LAST_VIA
+    errors = []
     headers = [
         {"User-Agent": UA, "Accept": "*/*"},
         {"User-Agent": "radar-feed-mirror/1.0 (+https://github.com/supperJoshua/radar-feed-mirror)", "Accept": "*/*"},
     ]
-    last = "unknown"
     for i in range(tries):
         try:
             st, body = _get(url, headers[i % len(headers)], 25)
             if len(body) > 400:
-                return st, body, "direct"
-            last = f"直连内容过短（{len(body)}B）"
+                LAST_VIA = "direct"
+                return st, body
+            errors.append(f"direct 短响应 {len(body)}B")
         except Exception as e:  # noqa: BLE001
-            last = f"直连 {type(e).__name__}: {e}"
+            errors.append(f"direct {type(e).__name__}: {e}")
         time.sleep(2)
     for name, tpl in PROXIES:
         try:
             st, body = _get(tpl + quote(url, safe=""), {"User-Agent": UA, "Accept": "*/*"}, 30)
             head = body[:3000].decode("utf-8", "ignore")
             if len(body) > 400 and "Just a moment" not in head and "Attention Required" not in head:
-                return st, body, name
-            last = f"{name} 内容异常（{len(body)}B）"
+                LAST_VIA = name
+                return st, body
+            errors.append(f"{name} 异常 {len(body)}B: {head[:60]}")
         except Exception as e:  # noqa: BLE001
-            last = f"{name} {type(e).__name__}: {e}"
+            errors.append(f"{name} {type(e).__name__}: {e}")
         time.sleep(1)
-    raise RuntimeError(last)
+    raise RuntimeError("；".join(errors[-4:]))

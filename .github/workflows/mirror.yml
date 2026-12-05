@@ -3,8 +3,6 @@ name: mirror-feeds
 on:
   schedule:
     - cron: "7,27,47 * * * *"
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -17,11 +15,11 @@ concurrency:
 jobs:
   mirror:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - name: Fetch feeds
-        run: python3 scripts/mirror.py
+        run: python3 scripts/run.py
       - name: Commit
         run: |
           git config user.name "radar-mirror-bot"
@@ -32,4 +30,16 @@ jobs:
           else
             git commit -m "chore: refresh feeds ($(date -u +%Y-%m-%dT%H:%MZ))"
             git push
+          fi
+      - name: Compact history
+        run: |
+          count=$(git rev-list --count HEAD)
+          echo "commits=$count"
+          if [ "$count" -gt 400 ]; then
+            git checkout --orphan compact-tmp
+            git add -A
+            git commit -m "chore: compact feed history $(date -u +%Y-%m-%d)"
+            git branch -M compact-tmp main
+            git push -f origin main
+            echo "compacted"
           fi

@@ -2,151 +2,151 @@
   "linuxdo-welfare": {
     "ok": false,
     "name": "LINUX DO · 福利羊毛",
-    "error": "jina 内容异常（352B）",
-    "at": "2026-12-05T06:26:47+00:00"
+    "error": "allorigins 异常 7024B: <html dir=\"ltr\">\n<head>\n    <title>Just a moment...</title>\n；codetabs HTTPError: HTTP Error 522: <none>；corsproxy HTTPError: HTTP Error 401: Unauthorized；jina 异常 352B: Title: Just a moment...\n\nURL Source: https://linux.do/c/welf",
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "linuxdo-develop": {
     "ok": false,
     "name": "LINUX DO · 开发调优",
-    "error": "jina 内容异常（316B）",
-    "at": "2026-12-05T06:26:47+00:00"
+    "error": "allorigins HTTPError: HTTP Error 500: Internal Server Error；codetabs HTTPError: HTTP Error 522: <none>；corsproxy HTTPError: HTTP Error 401: Unauthorized；jina 异常 316B: Title: Just a moment...\n\nURL Source: https://linux.do/c/deve",
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "linuxdo-news": {
     "ok": false,
     "name": "LINUX DO · 前沿快讯",
-    "error": "jina 内容异常（314B）",
-    "at": "2026-12-05T06:26:47+00:00"
+    "error": "allorigins 异常 7012B: <html dir=\"ltr\">\n<head>\n    <title>Just a moment...</title>\n；codetabs HTTPError: HTTP Error 522: <none>；corsproxy HTTPError: HTTP Error 401: Unauthorized；jina 异常 314B: Title: Just a moment...\n\nURL Source: https://linux.do/c/news",
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "linuxdo-domestic": {
     "ok": false,
     "name": "LINUX DO · 国产替代",
-    "error": "jina 内容异常（318B）",
-    "at": "2026-12-05T06:26:47+00:00"
+    "error": "allorigins HTTPError: HTTP Error 522: <none>；codetabs HTTPError: HTTP Error 522: <none>；corsproxy HTTPError: HTTP Error 401: Unauthorized；jina 异常 318B: Title: Just a moment...\n\nURL Source: https://linux.do/c/dome",
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "nodeseek-welfare": {
-    "ok": false,
+    "ok": true,
     "name": "NodeSeek · 福利情报",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 20,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "vpser": {
-    "ok": false,
+    "ok": true,
     "name": "VPS 优惠 · vpser",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 10,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "giveawayoftheday": {
-    "ok": false,
+    "ok": true,
     "name": "Giveaway of the Day",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 10,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "heyitsfree": {
-    "ok": false,
+    "ok": true,
     "name": "Hey It's Free",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 20,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "itch-free": {
-    "ok": false,
+    "ok": true,
     "name": "itch.io 限时免费",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 36,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "reddit-freegamefindings": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · FreeGameFindings",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 30,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "reddit-freebies": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · freebies",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 30,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "reddit-efreebies": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · efreebies",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 30,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "reddit-apphookup": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · AppHookup",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 30,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "reddit-freeebooks": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · FreeEBOOKS",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 30,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "reddit-freegamesonsteam": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · FreeGamesOnSteam",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 30,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "v2ex-free": {
-    "ok": false,
+    "ok": true,
     "name": "V2EX · 免费赠送",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 10,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "v2ex-deals": {
-    "ok": false,
+    "ok": true,
     "name": "V2EX · 优惠信息",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 10,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "cheapshark-free": {
-    "ok": false,
+    "ok": true,
     "name": "CheapShark 免费/1 美元内",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 40,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "steam-free": {
-    "ok": false,
+    "ok": true,
     "name": "Steam 限时免费",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 2,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "tg-freegamesnews": {
-    "ok": false,
+    "ok": true,
     "name": "TG · freegamesnews",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 20,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "tg-steamfreebies": {
-    "ok": false,
+    "ok": true,
     "name": "TG · steamfreebies",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 20,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "tg-yunpanxunlei": {
-    "ok": false,
+    "ok": true,
     "name": "TG · yunpanxunlei",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 20,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "tg-sharealiyun": {
-    "ok": false,
+    "ok": true,
     "name": "TG · sharealiyun",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 20,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "tg-yunpans": {
-    "ok": false,
+    "ok": true,
     "name": "TG · yunpans",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 2,
+    "at": "2026-12-05T06:40:41+00:00"
   },
   "tg-yiove": {
-    "ok": false,
+    "ok": true,
     "name": "TG · YioveComplex",
-    "error": "too many values to unpack (expected 2, got 3)",
-    "at": "2026-12-05T06:26:47+00:00"
+    "items": 20,
+    "at": "2026-12-05T06:40:41+00:00"
   }
 }

@@ -2,151 +2,151 @@
   "linuxdo-welfare": {
     "ok": false,
     "name": "LINUX DO · 福利羊毛",
-    "error": "不是 RSS（100B）",
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "jina 内容异常（352B）",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "linuxdo-develop": {
     "ok": false,
     "name": "LINUX DO · 开发调优",
-    "error": "不是 RSS（99B）",
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "jina 内容异常（316B）",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "linuxdo-news": {
     "ok": false,
     "name": "LINUX DO · 前沿快讯",
-    "error": "不是 RSS（97B）",
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "jina 内容异常（314B）",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "linuxdo-domestic": {
     "ok": false,
     "name": "LINUX DO · 国产替代",
-    "error": "不是 RSS（101B）",
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "jina 内容异常（318B）",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "nodeseek-welfare": {
-    "ok": true,
+    "ok": false,
     "name": "NodeSeek · 福利情报",
-    "items": 20,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "vpser": {
-    "ok": true,
+    "ok": false,
     "name": "VPS 优惠 · vpser",
-    "items": 10,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "giveawayoftheday": {
-    "ok": true,
+    "ok": false,
     "name": "Giveaway of the Day",
-    "items": 10,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "heyitsfree": {
-    "ok": true,
+    "ok": false,
     "name": "Hey It's Free",
-    "items": 20,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "itch-free": {
-    "ok": true,
+    "ok": false,
     "name": "itch.io 限时免费",
-    "items": 36,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "reddit-freegamefindings": {
-    "ok": true,
+    "ok": false,
     "name": "Reddit · FreeGameFindings",
-    "items": 30,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "reddit-freebies": {
-    "ok": true,
+    "ok": false,
     "name": "Reddit · freebies",
-    "items": 30,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "reddit-efreebies": {
-    "ok": true,
+    "ok": false,
     "name": "Reddit · efreebies",
-    "items": 30,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "reddit-apphookup": {
-    "ok": true,
+    "ok": false,
     "name": "Reddit · AppHookup",
-    "items": 30,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "reddit-freeebooks": {
-    "ok": true,
+    "ok": false,
     "name": "Reddit · FreeEBOOKS",
-    "items": 30,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "reddit-freegamesonsteam": {
-    "ok": true,
+    "ok": false,
     "name": "Reddit · FreeGamesOnSteam",
-    "items": 30,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "v2ex-free": {
-    "ok": true,
+    "ok": false,
     "name": "V2EX · 免费赠送",
-    "items": 10,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "v2ex-deals": {
-    "ok": true,
+    "ok": false,
     "name": "V2EX · 优惠信息",
-    "items": 10,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "cheapshark-free": {
-    "ok": true,
+    "ok": false,
     "name": "CheapShark 免费/1 美元内",
-    "items": 40,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "steam-free": {
-    "ok": true,
+    "ok": false,
     "name": "Steam 限时免费",
-    "items": 2,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "tg-freegamesnews": {
-    "ok": true,
+    "ok": false,
     "name": "TG · freegamesnews",
-    "items": 20,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "tg-steamfreebies": {
-    "ok": true,
+    "ok": false,
     "name": "TG · steamfreebies",
-    "items": 20,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "tg-yunpanxunlei": {
-    "ok": true,
+    "ok": false,
     "name": "TG · yunpanxunlei",
-    "items": 20,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "tg-sharealiyun": {
-    "ok": true,
+    "ok": false,
     "name": "TG · sharealiyun",
-    "items": 20,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "tg-yunpans": {
-    "ok": true,
+    "ok": false,
     "name": "TG · yunpans",
-    "items": 2,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   },
   "tg-yiove": {
-    "ok": true,
+    "ok": false,
     "name": "TG · YioveComplex",
-    "items": 20,
-    "at": "2026-12-05T04:39:29+00:00"
+    "error": "too many values to unpack (expected 2, got 3)",
+    "at": "2026-12-05T06:26:47+00:00"
   }
 }

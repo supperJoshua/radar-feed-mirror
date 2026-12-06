@@ -33,8 +33,9 @@ jobs:
           for i in $(seq 1 10); do
             echo "::group::round $i $(date -u +%H:%MZ)"
             python3 scripts/run.py || echo "round $i failed"
+            python3 scripts/make_readme.py || echo "readme failed"
             echo "::endgroup::"
-            git add -A feeds status.json
+            git add -A feeds status.json README.md
             if git diff --cached --quiet; then
               echo "no change"
             else

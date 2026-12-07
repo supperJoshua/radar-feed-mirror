@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-07 04:11Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-07 04:36Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,56 +8,56 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-07 04:11 | [《战舰世界》—入门包：石锤号](https://store.steampowered.com/app/844890/战舰世界入门包石锤号/) | Steam 限免 |
-| 12-07 04:11 | [Edge of Memories - Legacy Costume Pack](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/) | Steam 限免 |
-| 12-07 04:11 | [Strange Antiquities（$0.00）](https://store.steampowered.com/app/2885870) | CheapShark |
-| 12-07 04:11 | [MAFIA HOTEL（$0.00）](https://www.cheapshark.com/redirect?dealID=vn%2BMKU4AqNJy1C9Cs4nzi4lsmKiJqx4h4WTJ8yGGSbc%3D) | CheapShark |
-| 12-07 04:11 | [Fly'N（$1.00）](https://store.steampowered.com/app/223730) | CheapShark |
-| 12-07 04:11 | [2064: Read Only Memories（$1.00）](https://store.steampowered.com/app/330820) | CheapShark |
-| 12-07 04:11 | [World Splitter（$0.80）](https://www.cheapshark.com/redirect?dealID=1Y49iOBwSluKnP4VZcobpJPlqlL5DNpMts4xlgKD814%3D) | CheapShark |
-| 12-07 04:11 | [The Forest Quartet（$1.00）](https://store.steampowered.com/app/1620720) | CheapShark |
-| 12-07 04:11 | [Tomb Raider: Anniversary（$0.99）](https://store.steampowered.com/app/8000) | CheapShark |
-| 12-07 04:11 | [Freaking Meatbags（$1.00）](https://store.steampowered.com/app/297060) | CheapShark |
-| 12-07 04:11 | [Always Sometimes Monsters（$0.99）](https://store.steampowered.com/app/274310) | CheapShark |
-| 12-07 04:11 | [Wraith: The Oblivion - Afterlife（$0.99）](https://store.steampowered.com/app/1386870) | CheapShark |
-| 12-07 04:11 | [Hunting Simulator 2（$0.99）](https://store.steampowered.com/app/1135910) | CheapShark |
-| 12-07 04:11 | [Tomb Raider: Underworld（$0.99）](https://store.steampowered.com/app/8140) | CheapShark |
-| 12-07 04:11 | [Tomb Raider: Legend（$0.99）](https://store.steampowered.com/app/7000) | CheapShark |
-| 12-07 04:11 | [Dr. Fetus Mean Meat Machine（$0.99）](https://store.steampowered.com/app/2228030) | CheapShark |
-| 12-07 04:11 | [Reventure（$0.85）](https://store.steampowered.com/app/900270) | CheapShark |
-| 12-07 04:11 | [Ethan: Meteor Hunter（$1.00）](https://store.steampowered.com/app/266330) | CheapShark |
-| 12-07 04:11 | [2064: Read Only Memories（$0.99）](https://store.steampowered.com/app/330820) | CheapShark |
-| 12-07 04:11 | [Tengami（$0.70）](https://store.steampowered.com/app/299680) | CheapShark |
-| 12-07 04:11 | [Bunny Hopper（$0.84）](https://store.steampowered.com/app/4015730) | CheapShark |
-| 12-07 04:11 | [ALICE VR（$0.49）](https://store.steampowered.com/app/513320) | CheapShark |
-| 12-07 04:11 | [Sherlock Holmes - Nemesis（$0.99）](https://store.steampowered.com/app/11040) | CheapShark |
-| 12-07 04:11 | [Felix The Reaper（$0.99）](https://store.steampowered.com/app/919410) | CheapShark |
-| 12-07 04:11 | [Dex（$0.89）](https://store.steampowered.com/app/269650) | CheapShark |
-| 12-07 04:11 | [Dracula Origin（$0.99）](https://store.steampowered.com/app/11050) | CheapShark |
-| 12-07 04:11 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-07 04:11 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
-| 12-07 04:11 | [Orwells Animal Farm（$0.99）](https://store.steampowered.com/app/1398100) | CheapShark |
-| 12-07 04:11 | [Sherlock Holmes: The Silver Earring（$0.99）](https://store.steampowered.com/app/11150) | CheapShark |
-| 12-07 04:11 | [140（$0.99）](https://store.steampowered.com/app/242820) | CheapShark |
-| 12-07 04:11 | [POSTAL 2（$0.99）](https://store.steampowered.com/app/223470) | CheapShark |
-| 12-07 04:11 | [Death Noodle Delivery（$1.00）](https://store.steampowered.com/app/2014420) | CheapShark |
-| 12-07 04:11 | [SteamWorld Dig（$0.99）](https://store.steampowered.com/app/252410) | CheapShark |
-| 12-07 04:11 | [Grotesque Tactics: Evil Heroes（$0.99）](https://store.steampowered.com/app/46450) | CheapShark |
-| 12-07 04:11 | [Dungeons - The Dark Lord（$1.00）](https://store.steampowered.com/app/200550) | CheapShark |
-| 12-07 04:11 | [The Walking Dead: 400 Days（$0.99）](https://www.cheapshark.com/redirect?dealID=xRX52%2BRs6D2z8k4DkXHsyJ3QNy2ewsZjvMLbL5TJy6c%3D) | CheapShark |
-| 12-07 04:11 | [Unity of Command（$1.00）](https://www.cheapshark.com/redirect?dealID=%2Ba%2BwwradTrSqfgBnCjGlqpqSC3tLFctUCvleqN6Iy8Y%3D) | CheapShark |
-| 12-07 04:11 | [Making History: The Calm and the Storm（$0.79）](https://store.steampowered.com/app/6250) | CheapShark |
-| 12-07 04:11 | [Fahrenheit: Indigo Prophecy Remastered（$0.99）](https://store.steampowered.com/app/312840) | CheapShark |
-| 12-07 04:11 | [Anomaly: Warzone Earth（$0.74）](https://store.steampowered.com/app/91200) | CheapShark |
-| 12-07 04:11 | [Men of War: Red Tide（$0.75）](https://store.steampowered.com/app/3130) | CheapShark |
-| 12-07 04:10 | [名称：疾风劲草 (2026) [WEB-4K] [国语中字] [更至6集]](https://t.me/yunpanxunlei/41190) | tg-yunpanxunlei |
-| 12-07 04:09 | [【总价50出】牛马云Cloudnium LA 0.54/月](https://www.nodeseek.com/post-1112220-1) | NodeSeek |
-| 12-07 04:08 | [抢是有原因的 买了不少野鸡 拿到手没法看 最后还是dmit](https://www.nodeseek.com/post-1112219-1) | NodeSeek |
-| 12-07 04:07 | [vmiss 禁止国外访问了吗？](https://www.nodeseek.com/post-1112217-1) | NodeSeek |
-| 12-07 04:07 | [yahoo邮箱收不到nodeseek的验证码吗?](https://www.nodeseek.com/post-1112216-1) | NodeSeek |
-| 12-07 04:07 | [这就是NS的意义吧](https://www.nodeseek.com/post-1112215-1) | NodeSeek |
-| 12-07 04:07 | [6H-32G-512Gssd配置服务器一年，换甲骨文，有换的佬来](https://www.nodeseek.com/post-1112214-1) | NodeSeek |
-| 12-07 04:06 | [HostSailor出账单可以续费了](https://www.nodeseek.com/post-1112212-1) | NodeSeek |
+| 12-07 04:36 | [《战舰世界》—入门包：石锤号](https://store.steampowered.com/app/844890/战舰世界入门包石锤号/) | Steam 限免 |
+| 12-07 04:36 | [Edge of Memories - Legacy Costume Pack](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/) | Steam 限免 |
+| 12-07 04:36 | [Strange Antiquities（$0.00）](https://store.steampowered.com/app/2885870) | CheapShark |
+| 12-07 04:36 | [MAFIA HOTEL（$0.00）](https://www.cheapshark.com/redirect?dealID=vn%2BMKU4AqNJy1C9Cs4nzi4lsmKiJqx4h4WTJ8yGGSbc%3D) | CheapShark |
+| 12-07 04:36 | [Fly'N（$1.00）](https://store.steampowered.com/app/223730) | CheapShark |
+| 12-07 04:36 | [2064: Read Only Memories（$1.00）](https://store.steampowered.com/app/330820) | CheapShark |
+| 12-07 04:36 | [World Splitter（$0.80）](https://www.cheapshark.com/redirect?dealID=1Y49iOBwSluKnP4VZcobpJPlqlL5DNpMts4xlgKD814%3D) | CheapShark |
+| 12-07 04:36 | [The Forest Quartet（$1.00）](https://store.steampowered.com/app/1620720) | CheapShark |
+| 12-07 04:36 | [Tomb Raider: Anniversary（$0.99）](https://store.steampowered.com/app/8000) | CheapShark |
+| 12-07 04:36 | [Freaking Meatbags（$1.00）](https://store.steampowered.com/app/297060) | CheapShark |
+| 12-07 04:36 | [Always Sometimes Monsters（$0.99）](https://store.steampowered.com/app/274310) | CheapShark |
+| 12-07 04:36 | [Wraith: The Oblivion - Afterlife（$0.99）](https://store.steampowered.com/app/1386870) | CheapShark |
+| 12-07 04:36 | [Hunting Simulator 2（$0.99）](https://store.steampowered.com/app/1135910) | CheapShark |
+| 12-07 04:36 | [Tomb Raider: Underworld（$0.99）](https://store.steampowered.com/app/8140) | CheapShark |
+| 12-07 04:36 | [Tomb Raider: Legend（$0.99）](https://store.steampowered.com/app/7000) | CheapShark |
+| 12-07 04:36 | [Dr. Fetus Mean Meat Machine（$0.99）](https://store.steampowered.com/app/2228030) | CheapShark |
+| 12-07 04:36 | [Reventure（$0.85）](https://store.steampowered.com/app/900270) | CheapShark |
+| 12-07 04:36 | [Ethan: Meteor Hunter（$1.00）](https://store.steampowered.com/app/266330) | CheapShark |
+| 12-07 04:36 | [2064: Read Only Memories（$0.99）](https://store.steampowered.com/app/330820) | CheapShark |
+| 12-07 04:36 | [Tengami（$0.70）](https://store.steampowered.com/app/299680) | CheapShark |
+| 12-07 04:36 | [Bunny Hopper（$0.84）](https://store.steampowered.com/app/4015730) | CheapShark |
+| 12-07 04:36 | [ALICE VR（$0.49）](https://store.steampowered.com/app/513320) | CheapShark |
+| 12-07 04:36 | [Sherlock Holmes - Nemesis（$0.99）](https://store.steampowered.com/app/11040) | CheapShark |
+| 12-07 04:36 | [Felix The Reaper（$0.99）](https://store.steampowered.com/app/919410) | CheapShark |
+| 12-07 04:36 | [Dex（$0.89）](https://store.steampowered.com/app/269650) | CheapShark |
+| 12-07 04:36 | [Dracula Origin（$0.99）](https://store.steampowered.com/app/11050) | CheapShark |
+| 12-07 04:36 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
+| 12-07 04:36 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
+| 12-07 04:36 | [Orwells Animal Farm（$0.99）](https://store.steampowered.com/app/1398100) | CheapShark |
+| 12-07 04:36 | [Sherlock Holmes: The Silver Earring（$0.99）](https://store.steampowered.com/app/11150) | CheapShark |
+| 12-07 04:36 | [140（$0.99）](https://store.steampowered.com/app/242820) | CheapShark |
+| 12-07 04:36 | [POSTAL 2（$0.99）](https://store.steampowered.com/app/223470) | CheapShark |
+| 12-07 04:36 | [Death Noodle Delivery（$1.00）](https://store.steampowered.com/app/2014420) | CheapShark |
+| 12-07 04:36 | [SteamWorld Dig（$0.99）](https://store.steampowered.com/app/252410) | CheapShark |
+| 12-07 04:36 | [Grotesque Tactics: Evil Heroes（$0.99）](https://store.steampowered.com/app/46450) | CheapShark |
+| 12-07 04:36 | [Dungeons - The Dark Lord（$1.00）](https://store.steampowered.com/app/200550) | CheapShark |
+| 12-07 04:36 | [The Walking Dead: 400 Days（$0.99）](https://www.cheapshark.com/redirect?dealID=xRX52%2BRs6D2z8k4DkXHsyJ3QNy2ewsZjvMLbL5TJy6c%3D) | CheapShark |
+| 12-07 04:36 | [Unity of Command（$1.00）](https://www.cheapshark.com/redirect?dealID=%2Ba%2BwwradTrSqfgBnCjGlqpqSC3tLFctUCvleqN6Iy8Y%3D) | CheapShark |
+| 12-07 04:36 | [Making History: The Calm and the Storm（$0.79）](https://store.steampowered.com/app/6250) | CheapShark |
+| 12-07 04:36 | [Fahrenheit: Indigo Prophecy Remastered（$0.99）](https://store.steampowered.com/app/312840) | CheapShark |
+| 12-07 04:36 | [Anomaly: Warzone Earth（$0.74）](https://store.steampowered.com/app/91200) | CheapShark |
+| 12-07 04:36 | [Men of War: Red Tide（$0.75）](https://store.steampowered.com/app/3130) | CheapShark |
+| 12-07 04:33 | [【收机】PPFlight 第一赛季的 S1、MINIMO1、M1、L1、XL1](https://www.nodeseek.com/post-1112261-1) | NodeSeek |
+| 12-07 04:33 | [名称：一斩苍穹(2026) 4K 更新至21集](https://t.me/yunpanxunlei/41192) | tg-yunpanxunlei |
+| 12-07 04:33 | [VMISS 最新优惠码！](https://www.nodeseek.com/post-1112260-1) | NodeSeek |
+| 12-07 04:31 | [求教什么卡能绑google pay，过claude不弹kyc](https://www.nodeseek.com/post-1112259-1) | NodeSeek |
+| 12-07 04:30 | [【NQ留档】Aethercloud US Manassas v6家宽 2.2刀/月](https://www.nodeseek.com/post-1112258-1) | NodeSeek |
+| 12-07 04:29 | [vmiss4.5cad老用户月付转年付要72cad](https://www.nodeseek.com/post-1112257-1) | NodeSeek |
+| 12-07 04:28 | [39 接谷歌Gemini学生认证 仅限5个](https://www.nodeseek.com/post-1112256-1) | NodeSeek |
+| 12-07 04:28 | [[快讯]甲亢哥又来了](https://www.nodeseek.com/post-1112255-1) | NodeSeek |
 
 ## 源状态
 

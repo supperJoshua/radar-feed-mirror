@@ -5,11 +5,50 @@
 <link>http://www.giveawayoftheday.com/</link>
 <description><![CDATA[free licensed software daily]]></description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 08:00:00 +0000</lastBuildDate>
 <atom:link href="http://www.giveawayoftheday.com/feed/" rel="self" type="application/rss+xml"></atom:link>
 <sy:updatePeriod>hourly</sy:updatePeriod>
 <sy:updateFrequency>1</sy:updateFrequency>
 <generator>FeedWriter</generator>
+<item>
+<title><![CDATA[ExplorerFocus 2.2.9]]></title>
+<link>https://www.giveawayoftheday.com/explorerfocus-2/</link>
+<description><![CDATA[<img src="https://giveawayoftheday.com/wp-content/uploads/2026/11/3b5cd02e6e1bf4e3eb1dab6eeba2b502.png" /> ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own tabs and views. You can preview almost anything without opening it — documents, PDFs, images, videos, music, e-books and code — and the buttons above the list bring tools for audio, video, images and PDFs. 
+
+This giveaway unlocks the PREMIUM tools: adjusting audio and video, converting and shrinking videos, GIFs, copying the text from an image, covering what's private in a screenshot, the complete PDF tools, screen and camera recording with voice-over and music, the full e-book reader and e-book conversion, and unlimited scanning. It does not include creating encrypted vaults, full remote access, or "Listen and write" and all translations, which run on AI models. It is a single digitally signed file with no ads, and it also opens encrypted vaults, so private files stay private.]]></description>
+<comments>https://www.giveawayoftheday.com/explorerfocus-2/#comments</comments>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://www.giveawayoftheday.com/explorerfocus-2/</guid>
+<dc:creator><![CDATA[GOTD_Editor]]></dc:creator>
+<category><![CDATA[windows]]></category>
+<category><![CDATA[video]]></category>
+<category><![CDATA[music]]></category>
+<category><![CDATA[audio]]></category>
+<category><![CDATA[images]]></category>
+<category><![CDATA[photos]]></category>
+<category><![CDATA[videos]]></category>
+<category><![CDATA[Preview]]></category>
+<category><![CDATA[documents]]></category>
+<category><![CDATA[files]]></category>
+<category><![CDATA[folders]]></category>
+<category><![CDATA[Projects]]></category>
+<category><![CDATA[code]]></category>
+<category><![CDATA[work]]></category>
+<category><![CDATA[tools]]></category>
+<category><![CDATA[PDFs]]></category>
+<category><![CDATA[tabs]]></category>
+<category><![CDATA[bring]]></category>
+<category><![CDATA[views]]></category>
+<category><![CDATA[ExplorerFocus]]></category>
+<category><![CDATA[file organiser]]></category>
+<category><![CDATA[tidy]]></category>
+<category><![CDATA[create profiles]]></category>
+<category><![CDATA[opening]]></category>
+<category><![CDATA[e-books]]></category>
+<category><![CDATA[Intrepid Parallel]]></category>
+<category><![CDATA[Lda]]></category>
+<slash:comments>0</slash:comments>
+</item>
 <item>
 <title><![CDATA[Coolmuster PDF to Word Converter 2.3.3]]></title>
 <link>https://www.giveawayoftheday.com/coolmuster-pdf-to-word-converter-2-3-3-3/</link>
@@ -281,40 +320,6 @@ All generated models, textures, and animations can be downloaded and exported in
 <category><![CDATA[MP4 export]]></category>
 <category><![CDATA[poppop.ai]]></category>
 <slash:comments>1</slash:comments>
-</item>
-<item>
-<title><![CDATA[iReaShare Android Manager 2.4.58]]></title>
-<link>https://www.giveawayoftheday.com/ireashare-android-manager-2-4-58/</link>
-<description><![CDATA[<img src="https://giveawayoftheday.com/wp-content/uploads/2024/10/31ea0e4406feb81a36d3b06ee344b95e.png" /> Android Manager, featured-packed data transfer and management software for Android phones and tablets, helps users efficiently transfer, back up, restore, and manage their contacts, SMS, photos, videos, music, apps, etc.
-
- *   Preview, select and transfer specific Android data on a computer.
-  *  Back up Android data to a computer in 1 click, and restore backups to Android easily.
-*    Modify, remove, and add contacts.
- *   Directly receive and reply to text messages on computer.
- *   Manage media data by importing, exporting, copying, deleting, etc.
- *   Compatible with most Android OSes, including Android 15.
-  *  Supported OS: Windows 11/10//8/7
-]]></description>
-<comments>https://www.giveawayoftheday.com/ireashare-android-manager-2-4-58/#comments</comments>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-<guid isPermaLink="false">https://www.giveawayoftheday.com/ireashare-android-manager-2-4-58/</guid>
-<dc:creator><![CDATA[GOTD_Editor]]></dc:creator>
-<category><![CDATA[music]]></category>
-<category><![CDATA[contacts]]></category>
-<category><![CDATA[restore]]></category>
-<category><![CDATA[photos]]></category>
-<category><![CDATA[videos]]></category>
-<category><![CDATA[transfer]]></category>
-<category><![CDATA[Apps]]></category>
-<category><![CDATA[Android]]></category>
-<category><![CDATA[back up]]></category>
-<category><![CDATA[manage]]></category>
-<category><![CDATA[tablet]]></category>
-<category><![CDATA[SMS]]></category>
-<category><![CDATA[phone]]></category>
-<category><![CDATA[iReaShare]]></category>
-<category><![CDATA[iReaShare Android Manager]]></category>
-<slash:comments>11</slash:comments>
 </item>
 </channel>
 </rss>

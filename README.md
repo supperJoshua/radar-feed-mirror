@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-10 18:31Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-10 18:56Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,56 +8,56 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-10 18:30 | [Call of Juarez: Gunslinger](https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/) | Steam 限免 |
-| 12-10 18:30 | [《战舰世界》—入门包：石锤号](https://store.steampowered.com/app/844890/战舰世界入门包石锤号/) | Steam 限免 |
-| 12-10 18:30 | [Edge of Memories - Legacy Costume Pack](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/) | Steam 限免 |
-| 12-10 18:30 | [Call of Juarez: Gunslinger（$0.00）](https://store.steampowered.com/app/204450) | CheapShark |
-| 12-10 18:30 | [Skull and Bones Deluxe Edition（$0.00）](https://www.cheapshark.com/redirect?dealID=PYEybQ2nDpxFvrhkc6FuZLiN6426majqzpsYBBA39CE%3D) | CheapShark |
-| 12-10 18:30 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
-| 12-10 18:30 | [Wondering Heart（$0.00）](https://www.cheapshark.com/redirect?dealID=FgI2tN0xeo9le0BSrNFtUxFArDMdd73lvsK%2BOBjmbTM%3D) | CheapShark |
-| 12-10 18:30 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
-| 12-10 18:30 | [Bury me, my Love（$0.49）](https://store.steampowered.com/app/808090) | CheapShark |
-| 12-10 18:30 | [Distrust（$0.78）](https://www.cheapshark.com/redirect?dealID=BWPGMQhkLxKrCh4zNsz%2FmIwk9dpGEtmL6gYBc%2BXjHUg%3D) | CheapShark |
-| 12-10 18:30 | [Beholder（$0.84）](https://store.steampowered.com/app/475550) | CheapShark |
-| 12-10 18:30 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-10 18:30 | [Invincible Presents: Atom Eve（$0.99）](https://store.steampowered.com/app/2060870) | CheapShark |
-| 12-10 18:30 | [Peggle Deluxe（$0.99）](https://store.steampowered.com/app/3480) | CheapShark |
-| 12-10 18:30 | [Fly'N（$1.00）](https://store.steampowered.com/app/223730) | CheapShark |
-| 12-10 18:30 | [2064: Read Only Memories（$1.00）](https://store.steampowered.com/app/330820) | CheapShark |
-| 12-10 18:30 | [Xpand Rally（$0.79）](https://store.steampowered.com/app/3010) | CheapShark |
-| 12-10 18:30 | [Felix The Reaper（$0.99）](https://store.steampowered.com/app/919410) | CheapShark |
-| 12-10 18:30 | [Before Your Eyes（$0.99）](https://store.steampowered.com/app/1082430) | CheapShark |
-| 12-10 18:30 | [Aurion: Legacy of the Kori-Odan（$0.99）](https://store.steampowered.com/app/368080) | CheapShark |
-| 12-10 18:30 | [Men of War（$0.74）](https://store.steampowered.com/app/7830) | CheapShark |
-| 12-10 18:30 | [They Always Run（$0.99）](https://store.steampowered.com/app/1585440) | CheapShark |
-| 12-10 18:30 | [World Splitter（$0.80）](https://www.cheapshark.com/redirect?dealID=1Y49iOBwSluKnP4VZcobpJPlqlL5DNpMts4xlgKD814%3D) | CheapShark |
-| 12-10 18:30 | [Men of War: Red Tide（$0.74）](https://store.steampowered.com/app/3130) | CheapShark |
-| 12-10 18:30 | [Men of War: Vietnam（$0.79）](https://store.steampowered.com/app/63940) | CheapShark |
-| 12-10 18:30 | [Stealth Bastard Deluxe（$0.79）](https://store.steampowered.com/app/209190) | CheapShark |
-| 12-10 18:30 | [The Forest Quartet（$1.00）](https://store.steampowered.com/app/1620720) | CheapShark |
-| 12-10 18:30 | [Death to Spies（$0.74）](https://store.steampowered.com/app/9800) | CheapShark |
-| 12-10 18:30 | [Tomb Raider: Anniversary（$0.99）](https://store.steampowered.com/app/8000) | CheapShark |
-| 12-10 18:30 | [Perimeter（$0.79）](https://store.steampowered.com/app/289440) | CheapShark |
-| 12-10 18:30 | [Perimeter（$0.79）](https://store.steampowered.com/app/289440) | CheapShark |
-| 12-10 18:30 | [Bury me, my Love（$0.44）](https://store.steampowered.com/app/808090) | CheapShark |
-| 12-10 18:30 | [Fly'N（$0.89）](https://store.steampowered.com/app/223730) | CheapShark |
-| 12-10 18:30 | [Elven Legacy（$0.74）](https://store.steampowered.com/app/25850) | CheapShark |
-| 12-10 18:30 | [Peggle Nights（$0.99）](https://store.steampowered.com/app/3540) | CheapShark |
-| 12-10 18:30 | [Freaking Meatbags（$1.00）](https://store.steampowered.com/app/297060) | CheapShark |
-| 12-10 18:30 | [Haimrik（$0.99）](https://store.steampowered.com/app/492180) | CheapShark |
-| 12-10 18:30 | [Death to Spies（$0.74）](https://store.steampowered.com/app/9800) | CheapShark |
-| 12-10 18:30 | [Men of War: Condemned Heroes（$0.79）](https://store.steampowered.com/app/204860) | CheapShark |
-| 12-10 18:30 | [Helheim Hassle（$0.89）](https://store.steampowered.com/app/1095120) | CheapShark |
-| 12-10 18:30 | [Dr. Fetus Mean Meat Machine（$0.79）](https://store.steampowered.com/app/2228030) | CheapShark |
-| 12-10 18:30 | [Trolley Problem, Inc.（$0.87）](https://store.steampowered.com/app/1582680) | CheapShark |
-| 12-10 18:30 | [Evil Genius（$0.74）](https://store.steampowered.com/app/3720) | CheapShark |
-| 12-10 18:30 | [《漂流瓶》](https://t.me/YioveComplex/75243) | tg-yiove |
-| 12-10 18:30 | [《漂流瓶》](https://t.me/YioveComplex/75242) | tg-yiove |
-| 12-10 18:30 | [《漂流瓶》](https://t.me/YioveComplex/75241) | tg-yiove |
-| 12-10 18:23 | [出2C2G德国DEBGP-E5-Starter](https://www.nodeseek.com/post-1120789-1) | NodeSeek |
-| 12-10 18:23 | [【NQ】甲骨文圣何塞地区存档](https://www.nodeseek.com/post-1120788-1) | NodeSeek |
-| 12-10 18:22 | [开不了Google日区学生会员的，可以试试开apple 美区的4.99刀试用3个月](https://www.nodeseek.com/post-1120787-1) | NodeSeek |
-| 12-10 18:20 | [溢价100收个绿云软银东京6666款](https://www.nodeseek.com/post-1120786-1) | NodeSeek |
+| 12-10 18:56 | [Call of Juarez: Gunslinger](https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/) | Steam 限免 |
+| 12-10 18:56 | [《战舰世界》—入门包：石锤号](https://store.steampowered.com/app/844890/战舰世界入门包石锤号/) | Steam 限免 |
+| 12-10 18:56 | [Edge of Memories - Legacy Costume Pack](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/) | Steam 限免 |
+| 12-10 18:56 | [Call of Juarez: Gunslinger（$0.00）](https://store.steampowered.com/app/204450) | CheapShark |
+| 12-10 18:56 | [Skull and Bones Deluxe Edition（$0.00）](https://www.cheapshark.com/redirect?dealID=PYEybQ2nDpxFvrhkc6FuZLiN6426majqzpsYBBA39CE%3D) | CheapShark |
+| 12-10 18:56 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
+| 12-10 18:56 | [Wondering Heart（$0.00）](https://www.cheapshark.com/redirect?dealID=FgI2tN0xeo9le0BSrNFtUxFArDMdd73lvsK%2BOBjmbTM%3D) | CheapShark |
+| 12-10 18:56 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
+| 12-10 18:56 | [Bury me, my Love（$0.49）](https://store.steampowered.com/app/808090) | CheapShark |
+| 12-10 18:56 | [Distrust（$0.78）](https://www.cheapshark.com/redirect?dealID=BWPGMQhkLxKrCh4zNsz%2FmIwk9dpGEtmL6gYBc%2BXjHUg%3D) | CheapShark |
+| 12-10 18:56 | [Beholder（$0.84）](https://store.steampowered.com/app/475550) | CheapShark |
+| 12-10 18:56 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
+| 12-10 18:56 | [Invincible Presents: Atom Eve（$0.99）](https://store.steampowered.com/app/2060870) | CheapShark |
+| 12-10 18:56 | [Peggle Deluxe（$0.99）](https://store.steampowered.com/app/3480) | CheapShark |
+| 12-10 18:56 | [Fly'N（$1.00）](https://store.steampowered.com/app/223730) | CheapShark |
+| 12-10 18:56 | [2064: Read Only Memories（$1.00）](https://store.steampowered.com/app/330820) | CheapShark |
+| 12-10 18:56 | [Xpand Rally（$0.79）](https://store.steampowered.com/app/3010) | CheapShark |
+| 12-10 18:56 | [Felix The Reaper（$0.99）](https://store.steampowered.com/app/919410) | CheapShark |
+| 12-10 18:56 | [Before Your Eyes（$0.99）](https://store.steampowered.com/app/1082430) | CheapShark |
+| 12-10 18:56 | [Aurion: Legacy of the Kori-Odan（$0.99）](https://store.steampowered.com/app/368080) | CheapShark |
+| 12-10 18:56 | [Men of War（$0.74）](https://store.steampowered.com/app/7830) | CheapShark |
+| 12-10 18:56 | [They Always Run（$0.99）](https://store.steampowered.com/app/1585440) | CheapShark |
+| 12-10 18:56 | [World Splitter（$0.80）](https://www.cheapshark.com/redirect?dealID=1Y49iOBwSluKnP4VZcobpJPlqlL5DNpMts4xlgKD814%3D) | CheapShark |
+| 12-10 18:56 | [Men of War: Red Tide（$0.74）](https://store.steampowered.com/app/3130) | CheapShark |
+| 12-10 18:56 | [Men of War: Vietnam（$0.79）](https://store.steampowered.com/app/63940) | CheapShark |
+| 12-10 18:56 | [Stealth Bastard Deluxe（$0.79）](https://store.steampowered.com/app/209190) | CheapShark |
+| 12-10 18:56 | [The Forest Quartet（$1.00）](https://store.steampowered.com/app/1620720) | CheapShark |
+| 12-10 18:56 | [Death to Spies（$0.74）](https://store.steampowered.com/app/9800) | CheapShark |
+| 12-10 18:56 | [Tomb Raider: Anniversary（$0.99）](https://store.steampowered.com/app/8000) | CheapShark |
+| 12-10 18:56 | [Perimeter（$0.79）](https://store.steampowered.com/app/289440) | CheapShark |
+| 12-10 18:56 | [Perimeter（$0.79）](https://store.steampowered.com/app/289440) | CheapShark |
+| 12-10 18:56 | [Bury me, my Love（$0.44）](https://store.steampowered.com/app/808090) | CheapShark |
+| 12-10 18:56 | [Fly'N（$0.89）](https://store.steampowered.com/app/223730) | CheapShark |
+| 12-10 18:56 | [Elven Legacy（$0.74）](https://store.steampowered.com/app/25850) | CheapShark |
+| 12-10 18:56 | [Peggle Nights（$0.99）](https://store.steampowered.com/app/3540) | CheapShark |
+| 12-10 18:56 | [Freaking Meatbags（$1.00）](https://store.steampowered.com/app/297060) | CheapShark |
+| 12-10 18:56 | [Haimrik（$0.99）](https://store.steampowered.com/app/492180) | CheapShark |
+| 12-10 18:56 | [Death to Spies（$0.74）](https://store.steampowered.com/app/9800) | CheapShark |
+| 12-10 18:56 | [Men of War: Condemned Heroes（$0.79）](https://store.steampowered.com/app/204860) | CheapShark |
+| 12-10 18:56 | [Helheim Hassle（$0.89）](https://store.steampowered.com/app/1095120) | CheapShark |
+| 12-10 18:56 | [Dr. Fetus Mean Meat Machine（$0.79）](https://store.steampowered.com/app/2228030) | CheapShark |
+| 12-10 18:56 | [Trolley Problem, Inc.（$0.87）](https://store.steampowered.com/app/1582680) | CheapShark |
+| 12-10 18:56 | [Evil Genius（$0.74）](https://store.steampowered.com/app/3720) | CheapShark |
+| 12-10 18:50 | [【NQ】ccs纽约纽约水牛城](https://www.nodeseek.com/post-1120805-1) | NodeSeek |
+| 12-10 18:49 | [【车找人】大妈美西Pro用不完啊](https://www.nodeseek.com/post-1120804-1) | NodeSeek |
+| 12-10 18:49 | [名称：天命在我手 4K [2026][HDR][60fps][更新至14集]](https://t.me/yunpanxunlei/41555) | tg-yunpanxunlei |
+| 12-10 18:49 | [正价究竟选哪个Ai好？](https://www.nodeseek.com/post-1120803-1) | NodeSeek |
+| 12-10 18:48 | [名称：辣手保姆(2017)【4K.高码率】【内封简繁英】【喜剧/恐怖】](https://t.me/yunpanxunlei/41554) | tg-yunpanxunlei |
+| 12-10 18:48 | [你们是怎么耐得住高价，等到溢价1000多才出dmit的？](https://www.nodeseek.com/post-1120802-1) | NodeSeek |
+| 12-10 18:47 | [名称：穹顶之上 [2026][1080p][更新至16集]](https://t.me/yunpanxunlei/41553) | tg-yunpanxunlei |
 
 ## 源状态
 

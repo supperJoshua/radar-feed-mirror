@@ -3,150 +3,150 @@
     "ok": false,
     "name": "LINUX DO · 福利羊毛",
     "error": "linux.do 在 runner 出口 IP 上被 Cloudflare 拦截，跳过（沿用上一版 feed）",
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "linuxdo-develop": {
     "ok": false,
     "name": "LINUX DO · 开发调优",
     "error": "linux.do 在 runner 出口 IP 上被 Cloudflare 拦截，跳过（沿用上一版 feed）",
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "linuxdo-news": {
     "ok": false,
     "name": "LINUX DO · 前沿快讯",
     "error": "linux.do 在 runner 出口 IP 上被 Cloudflare 拦截，跳过（沿用上一版 feed）",
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "linuxdo-domestic": {
     "ok": false,
     "name": "LINUX DO · 国产替代",
     "error": "linux.do 在 runner 出口 IP 上被 Cloudflare 拦截，跳过（沿用上一版 feed）",
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "nodeseek-welfare": {
     "ok": true,
     "name": "NodeSeek · 福利情报",
     "items": 20,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "vpser": {
     "ok": true,
     "name": "VPS 优惠 · vpser",
     "items": 10,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "giveawayoftheday": {
     "ok": true,
     "name": "Giveaway of the Day",
     "items": 10,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "heyitsfree": {
     "ok": true,
     "name": "Hey It's Free",
     "items": 20,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "itch-free": {
     "ok": true,
     "name": "itch.io 限时免费",
     "items": 36,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "reddit-freegamefindings": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · FreeGameFindings",
-    "error": "Expecting value: line 1 column 1 (char 0)",
-    "at": "2026-12-12T17:55:36+00:00"
+    "items": 30,
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "reddit-freebies": {
     "ok": true,
     "name": "Reddit · freebies",
     "items": 30,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "reddit-efreebies": {
-    "ok": false,
+    "ok": true,
     "name": "Reddit · efreebies",
-    "error": "Expecting value: line 1 column 1 (char 0)",
-    "at": "2026-12-12T17:55:36+00:00"
+    "items": 30,
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "reddit-apphookup": {
     "ok": true,
     "name": "Reddit · AppHookup",
     "items": 30,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "reddit-freeebooks": {
-    "ok": true,
+    "ok": false,
     "name": "Reddit · FreeEBOOKS",
-    "items": 30,
-    "at": "2026-12-12T17:55:36+00:00"
+    "error": "jina TimeoutError: The read operation timed out",
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "reddit-freegamesonsteam": {
     "ok": true,
     "name": "Reddit · FreeGamesOnSteam",
     "items": 30,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "v2ex-free": {
     "ok": true,
     "name": "V2EX · 免费赠送",
     "items": 10,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "v2ex-deals": {
     "ok": true,
     "name": "V2EX · 优惠信息",
     "items": 10,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "cheapshark-free": {
     "ok": true,
     "name": "CheapShark 免费/1 美元内",
     "items": 40,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "steam-free": {
     "ok": true,
     "name": "Steam 限时免费",
     "items": 4,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "tg-freegamesnews": {
     "ok": true,
     "name": "TG · freegamesnews",
     "items": 20,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "tg-steamfreebies": {
     "ok": true,
     "name": "TG · steamfreebies",
     "items": 20,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "tg-yunpanxunlei": {
     "ok": true,
     "name": "TG · yunpanxunlei",
     "items": 20,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "tg-sharealiyun": {
     "ok": true,
     "name": "TG · sharealiyun",
     "items": 20,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "tg-yunpans": {
     "ok": true,
     "name": "TG · yunpans",
     "items": 2,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   },
   "tg-yiove": {
     "ok": true,
     "name": "TG · YioveComplex",
     "items": 20,
-    "at": "2026-12-12T17:55:36+00:00"
+    "at": "2026-12-12T18:21:52+00:00"
   }
 }

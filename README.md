@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-13 10:39Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-13 22:48Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,56 +8,56 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-13 10:39 | [《战舰世界》—入门包：石锤号](https://store.steampowered.com/app/844890/战舰世界入门包石锤号/) | Steam 限免 |
-| 12-13 10:39 | [《消逝的光芒：困兽》“动作巨星”必备包](https://store.steampowered.com/app/4355450/消逝的光芒困兽动作巨星必备包/) | Steam 限免 |
-| 12-13 10:39 | [Dying Light - Hellraid](https://store.steampowered.com/app/1300710/Dying_Light_Hellraid/) | Steam 限免 |
-| 12-13 10:39 | [Edge of Memories - Legacy Costume Pack](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/) | Steam 限免 |
-| 12-13 10:39 | [Skull and Bones Deluxe Edition（$0.00）](https://www.cheapshark.com/redirect?dealID=PYEybQ2nDpxFvrhkc6FuZLiN6426majqzpsYBBA39CE%3D) | CheapShark |
-| 12-13 10:39 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
-| 12-13 10:39 | [Wondering Heart（$0.00）](https://www.cheapshark.com/redirect?dealID=FgI2tN0xeo9le0BSrNFtUxFArDMdd73lvsK%2BOBjmbTM%3D) | CheapShark |
-| 12-13 10:39 | [Anomaly: Warzone Earth（$0.73）](https://store.steampowered.com/app/91200) | CheapShark |
-| 12-13 10:39 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
-| 12-13 10:39 | [Onde（$0.99）](https://store.steampowered.com/app/1676910) | CheapShark |
-| 12-13 10:39 | [Trolley Problem, Inc.（$0.80）](https://store.steampowered.com/app/1582680) | CheapShark |
-| 12-13 10:39 | [Helheim Hassle（$0.88）](https://store.steampowered.com/app/1095120) | CheapShark |
-| 12-13 10:39 | [RiMS Racing（$0.73）](https://store.steampowered.com/app/1346010) | CheapShark |
-| 12-13 10:39 | [Evil Genius（$0.73）](https://store.steampowered.com/app/3720) | CheapShark |
-| 12-13 10:39 | [White Shadows（$0.99）](https://store.steampowered.com/app/1158890) | CheapShark |
-| 12-13 10:39 | [Bury me, my Love（$0.49）](https://store.steampowered.com/app/808090) | CheapShark |
-| 12-13 10:39 | [Distrust（$0.78）](https://www.cheapshark.com/redirect?dealID=BWPGMQhkLxKrCh4zNsz%2FmIwk9dpGEtmL6gYBc%2BXjHUg%3D) | CheapShark |
-| 12-13 10:39 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-13 10:39 | [Tower 57（$0.88）](https://store.steampowered.com/app/530950) | CheapShark |
-| 12-13 10:39 | [Dr. Fetus Mean Meat Machine（$0.99）](https://store.steampowered.com/app/2228030) | CheapShark |
-| 12-13 10:39 | [SteamWorld Dig（$0.99）](https://store.steampowered.com/app/252410) | CheapShark |
-| 12-13 10:39 | [SteamWorld Dig（$1.00）](https://store.steampowered.com/app/252410) | CheapShark |
-| 12-13 10:39 | [Beholder（$0.84）](https://store.steampowered.com/app/475550) | CheapShark |
-| 12-13 10:39 | [Maskmaker（$1.00）](https://store.steampowered.com/app/1337530) | CheapShark |
-| 12-13 10:39 | [Anomaly Defenders（$0.73）](https://store.steampowered.com/app/294750) | CheapShark |
-| 12-13 10:39 | [Bad Mojo Redux（$0.59）](https://store.steampowered.com/app/255960) | CheapShark |
-| 12-13 10:39 | [Yesterday Origins（$0.99）](https://store.steampowered.com/app/465280) | CheapShark |
-| 12-13 10:39 | [Deponia（$1.00）](https://store.steampowered.com/app/214340) | CheapShark |
-| 12-13 10:39 | [Blackguards 2（$1.00）](https://store.steampowered.com/app/314830) | CheapShark |
-| 12-13 10:39 | [SPACECOM（$0.73）](https://store.steampowered.com/app/263860) | CheapShark |
-| 12-13 10:39 | [Men of War（$0.75）](https://store.steampowered.com/app/7830) | CheapShark |
-| 12-13 10:39 | [Bridge Constructor The Walking Dead（$0.99）](https://store.steampowered.com/app/1336120) | CheapShark |
-| 12-13 10:39 | [A New Beginning - Final Cut（$1.00）](https://store.steampowered.com/app/105000) | CheapShark |
-| 12-13 10:39 | [Dungeons - The Dark Lord（$1.00）](https://store.steampowered.com/app/200550) | CheapShark |
-| 12-13 10:39 | [Felix The Reaper（$0.99）](https://store.steampowered.com/app/919410) | CheapShark |
-| 12-13 10:39 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-13 10:39 | [Crazy Machines 3（$1.00）](https://store.steampowered.com/app/351920) | CheapShark |
-| 12-13 10:39 | [Felix The Reaper（$1.00）](https://store.steampowered.com/app/919410) | CheapShark |
-| 12-13 10:39 | [Anachronox（$0.99）](https://store.steampowered.com/app/242940) | CheapShark |
-| 12-13 10:39 | [Invincible Presents: Atom Eve（$0.99）](https://store.steampowered.com/app/2060870) | CheapShark |
-| 12-13 10:39 | [Crowntakers（$1.00）](https://store.steampowered.com/app/294370) | CheapShark |
-| 12-13 10:39 | [Dead Synchronicity: Tomorrow Comes Today（$1.00）](https://store.steampowered.com/app/339190) | CheapShark |
-| 12-13 10:39 | [Rezrog（$1.00）](https://store.steampowered.com/app/548370) | CheapShark |
-| 12-13 10:39 | [Moonbase Commander（$0.88）](https://store.steampowered.com/app/254880) | CheapShark |
-| 12-13 10:37 | [Bero圣诞今晚还会补货](https://www.nodeseek.com/post-1126695-1) | NodeSeek |
-| 12-13 10:36 | [Claude抽奖开奖 - 13日晚22点 这两天没看到的哥们，可以冲刺一波](https://www.nodeseek.com/post-1126694-1) | NodeSeek |
-| 12-13 10:35 | [如果vps在香港，访问会不会绕到美国或者欧洲才连到中国？](https://www.nodeseek.com/post-1126693-1) | NodeSeek |
-| 12-13 10:35 | [请教AKKO PUSH问题](https://www.nodeseek.com/post-1126692-1) | NodeSeek |
-| 12-13 10:35 | [gpt 5x 现在最便宜的地区是哪里呀？](https://www.nodeseek.com/post-1126691-1) | NodeSeek |
-| 12-13 10:35 | [[NQ]舒嫩小众isp](https://www.nodeseek.com/post-1126690-1) | NodeSeek |
+| 12-13 22:48 | [《战舰世界》—入门包：石锤号](https://store.steampowered.com/app/844890/战舰世界入门包石锤号/) | Steam 限免 |
+| 12-13 22:48 | [Edge of Memories - Legacy Costume Pack](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/) | Steam 限免 |
+| 12-13 22:48 | [Skull and Bones Deluxe Edition（$0.00）](https://www.cheapshark.com/redirect?dealID=PYEybQ2nDpxFvrhkc6FuZLiN6426majqzpsYBBA39CE%3D) | CheapShark |
+| 12-13 22:48 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
+| 12-13 22:48 | [Wondering Heart（$0.00）](https://www.cheapshark.com/redirect?dealID=FgI2tN0xeo9le0BSrNFtUxFArDMdd73lvsK%2BOBjmbTM%3D) | CheapShark |
+| 12-13 22:48 | [Anomaly: Warzone Earth（$0.73）](https://store.steampowered.com/app/91200) | CheapShark |
+| 12-13 22:48 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
+| 12-13 22:48 | [Onde（$0.99）](https://store.steampowered.com/app/1676910) | CheapShark |
+| 12-13 22:48 | [Trolley Problem, Inc.（$0.80）](https://store.steampowered.com/app/1582680) | CheapShark |
+| 12-13 22:48 | [Helheim Hassle（$0.88）](https://store.steampowered.com/app/1095120) | CheapShark |
+| 12-13 22:48 | [RiMS Racing（$0.73）](https://store.steampowered.com/app/1346010) | CheapShark |
+| 12-13 22:48 | [Evil Genius（$0.73）](https://store.steampowered.com/app/3720) | CheapShark |
+| 12-13 22:48 | [White Shadows（$0.99）](https://store.steampowered.com/app/1158890) | CheapShark |
+| 12-13 22:48 | [Bury me, my Love（$0.49）](https://store.steampowered.com/app/808090) | CheapShark |
+| 12-13 22:48 | [Distrust（$0.78）](https://www.cheapshark.com/redirect?dealID=BWPGMQhkLxKrCh4zNsz%2FmIwk9dpGEtmL6gYBc%2BXjHUg%3D) | CheapShark |
+| 12-13 22:48 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
+| 12-13 22:48 | [Tower 57（$0.88）](https://store.steampowered.com/app/530950) | CheapShark |
+| 12-13 22:48 | [Dr. Fetus Mean Meat Machine（$0.99）](https://store.steampowered.com/app/2228030) | CheapShark |
+| 12-13 22:48 | [SteamWorld Dig（$0.99）](https://store.steampowered.com/app/252410) | CheapShark |
+| 12-13 22:48 | [SteamWorld Dig（$1.00）](https://store.steampowered.com/app/252410) | CheapShark |
+| 12-13 22:48 | [Beholder（$0.84）](https://store.steampowered.com/app/475550) | CheapShark |
+| 12-13 22:48 | [Maskmaker（$1.00）](https://store.steampowered.com/app/1337530) | CheapShark |
+| 12-13 22:48 | [Anomaly Defenders（$0.73）](https://store.steampowered.com/app/294750) | CheapShark |
+| 12-13 22:48 | [Bad Mojo Redux（$0.59）](https://store.steampowered.com/app/255960) | CheapShark |
+| 12-13 22:48 | [Yesterday Origins（$0.99）](https://store.steampowered.com/app/465280) | CheapShark |
+| 12-13 22:48 | [Deponia（$1.00）](https://store.steampowered.com/app/214340) | CheapShark |
+| 12-13 22:48 | [Blackguards 2（$1.00）](https://store.steampowered.com/app/314830) | CheapShark |
+| 12-13 22:48 | [SPACECOM（$0.73）](https://store.steampowered.com/app/263860) | CheapShark |
+| 12-13 22:48 | [Men of War（$0.75）](https://store.steampowered.com/app/7830) | CheapShark |
+| 12-13 22:48 | [Bridge Constructor The Walking Dead（$0.99）](https://store.steampowered.com/app/1336120) | CheapShark |
+| 12-13 22:48 | [A New Beginning - Final Cut（$1.00）](https://store.steampowered.com/app/105000) | CheapShark |
+| 12-13 22:48 | [Dungeons - The Dark Lord（$1.00）](https://store.steampowered.com/app/200550) | CheapShark |
+| 12-13 22:48 | [Felix The Reaper（$0.99）](https://store.steampowered.com/app/919410) | CheapShark |
+| 12-13 22:48 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
+| 12-13 22:48 | [Crazy Machines 3（$1.00）](https://store.steampowered.com/app/351920) | CheapShark |
+| 12-13 22:48 | [Felix The Reaper（$1.00）](https://store.steampowered.com/app/919410) | CheapShark |
+| 12-13 22:48 | [Anachronox（$0.99）](https://store.steampowered.com/app/242940) | CheapShark |
+| 12-13 22:48 | [Invincible Presents: Atom Eve（$0.99）](https://store.steampowered.com/app/2060870) | CheapShark |
+| 12-13 22:48 | [Crowntakers（$1.00）](https://store.steampowered.com/app/294370) | CheapShark |
+| 12-13 22:48 | [Dead Synchronicity: Tomorrow Comes Today（$1.00）](https://store.steampowered.com/app/339190) | CheapShark |
+| 12-13 22:48 | [Rezrog（$1.00）](https://store.steampowered.com/app/548370) | CheapShark |
+| 12-13 22:48 | [Moonbase Commander（$0.88）](https://store.steampowered.com/app/254880) | CheapShark |
+| 12-13 22:42 | [名称：《历史裂缝里的女性》(azw3+epub+mobi+pdf)](https://t.me/shareAliyun/102656) | tg-sharealiyun |
+| 12-13 22:42 | [溢价350收rfc jp golden](https://www.nodeseek.com/post-1127766-1) | NodeSeek |
+| 12-13 22:41 | [名称：《伟大可以被拆解：善用逆向工程实现创新突破》(azw3+epub+mobi+pdf)](https://t.me/shareAliyun/102655) | tg-sharealiyun |
+| 12-13 22:36 | [名称：《数字劳动：算法下的新就业》(azw3+epub+mobi+pdf)](https://t.me/shareAliyun/102654) | tg-sharealiyun |
+| 12-13 22:35 | [折腾了一夜还是买了苏菲，用两天不好用给他退了](https://www.nodeseek.com/post-1127765-1) | NodeSeek |
+| 12-13 22:34 | [名称：《男性妥协：中国的城乡迁移、家庭和性别》(azw3+epub+mobi+pdf)](https://t.me/shareAliyun/102653) | tg-sharealiyun |
+| 12-13 22:23 | [甘肃地震了？](https://www.nodeseek.com/post-1127763-1) | NodeSeek |
+| 12-13 22:18 | [收]Uzumaru 泰国 THDT1 0.8$的机器](https://www.nodeseek.com/post-1127762-1) | NodeSeek |
 
 ## 源状态
 

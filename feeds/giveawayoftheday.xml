@@ -5,11 +5,58 @@
 <link>http://www.giveawayoftheday.com/</link>
 <description><![CDATA[free licensed software daily]]></description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 08:00:00 +0000</lastBuildDate>
 <atom:link href="http://www.giveawayoftheday.com/feed/" rel="self" type="application/rss+xml"></atom:link>
 <sy:updatePeriod>hourly</sy:updatePeriod>
 <sy:updateFrequency>1</sy:updateFrequency>
 <generator>FeedWriter</generator>
+<item>
+<title><![CDATA[Phototheca 2026]]></title>
+<link>https://www.giveawayoftheday.com/phototheca-2026/</link>
+<description><![CDATA[<img src="https://giveawayoftheday.com/wp-content/uploads/2026/12/383c196c6092ead26be143aeebbd8861.png" /> <b>Photo and Video Library
+</b>
+Organise tens of thousands of photos and videos in one place. Phototheca sorts them into Events by date automatically, and you can group them into Albums, rate them with stars and tag them with keywords.
+
+<b>Face Recognition
+</b>
+Phototheca finds the faces in your photos and groups them by person in the People section. Name a person once, and all their photos are one click away.
+
+<b>Easy Import</b>
+
+Import photos and videos from your iPhone, camera, memory cards and folders on your PC. Phototheca reads HEIC, RAW files from Canon, Nikon, Sony and other cameras, and iPhone videos, and skips duplicates during import.
+
+<b>Places, Calendar and Moments</b>
+
+Browse your photos on a map by the place they were taken, or by day, month and year in the Calendar. Moments bring back photos from the same day in past years.
+
+<b>Built-in Photo Editor</b>
+
+Crop, rotate, straighten and adjust the colors of your photos, apply filters and add text captions, without leaving Phototheca.
+
+<b>Safes and Sharing</b>
+
+Keep private photos in password-protected Safes, hidden from the rest of the library. Share albums and upload photos to Flickr and SmugMug directly from Phototheca.]]></description>
+<comments>https://www.giveawayoftheday.com/phototheca-2026/#comments</comments>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://www.giveawayoftheday.com/phototheca-2026/</guid>
+<dc:creator><![CDATA[GOTD_Editor]]></dc:creator>
+<category><![CDATA[photos]]></category>
+<category><![CDATA[sort]]></category>
+<category><![CDATA[EXIF]]></category>
+<category><![CDATA[View]]></category>
+<category><![CDATA[organize]]></category>
+<category><![CDATA[IPTC]]></category>
+<category><![CDATA[XMP]]></category>
+<category><![CDATA[Lunarship Software]]></category>
+<category><![CDATA[Phototheca]]></category>
+<category><![CDATA[]]></category>
+<category><![CDATA[digital images]]></category>
+<category><![CDATA[Instant search]]></category>
+<category><![CDATA[JPEG metadata]]></category>
+<category><![CDATA[Smart albums]]></category>
+<category><![CDATA[Duplicates detection]]></category>
+<slash:comments>0</slash:comments>
+</item>
 <item>
 <title><![CDATA[Word Password Recovery 1.2]]></title>
 <link>https://www.giveawayoftheday.com/word-password-recovery-2/</link>
@@ -336,51 +383,6 @@ There is an auto arrange option that automatically orders all you windows nicely
 <category><![CDATA[opposite]]></category>
 <category><![CDATA[limits]]></category>
 <slash:comments>3</slash:comments>
-</item>
-<item>
-<title><![CDATA[Voice Silence Remover 1.5]]></title>
-<link>https://www.giveawayoftheday.com/voice-silence-remover/</link>
-<description><![CDATA[<img src="https://giveawayoftheday.com/wp-content/uploads/2026/12/5e4b4adfbd5e3915a1989c1388a884f0.png" /> Voice Silence Remover automatically cuts dead air and long pauses out of audio and video recordings in batch.
-It uses voice activity detection instead of a simple volume threshold, so quiet speech is kept while background noise is trimmed.
-Drop files or point it at a folder, set the aggressiveness level, and trimmed copies are saved alongside the originals without overwriting them.
-Works with the formats your recorder produces and processes audio and video in the same run.
-Every processed file reports how many seconds were removed, and everything runs entirely offline.]]></description>
-<comments>https://www.giveawayoftheday.com/voice-silence-remover/#comments</comments>
-<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-<guid isPermaLink="false">https://www.giveawayoftheday.com/voice-silence-remover/</guid>
-<dc:creator><![CDATA[GOTD_Editor]]></dc:creator>
-<category><![CDATA[GRTSoft]]></category>
-<category><![CDATA[video editing software]]></category>
-<category><![CDATA[Voice Silence Remover]]></category>
-<category><![CDATA[Audio Silence Cutter]]></category>
-<category><![CDATA[silence remover]]></category>
-<category><![CDATA[audio silence remover]]></category>
-<category><![CDATA[video silence remover]]></category>
-<category><![CDATA[automatic silence removal]]></category>
-<category><![CDATA[remove silence from audio]]></category>
-<category><![CDATA[remove silence from video]]></category>
-<category><![CDATA[silence detection]]></category>
-<category><![CDATA[voice activity detection]]></category>
-<category><![CDATA[speech detection]]></category>
-<category><![CDATA[dead air removal]]></category>
-<category><![CDATA[automatic audio trimming]]></category>
-<category><![CDATA[video silence cutter]]></category>
-<category><![CDATA[batch audio processing]]></category>
-<category><![CDATA[batch video processing]]></category>
-<category><![CDATA[podcast editing]]></category>
-<category><![CDATA[voiceover editing]]></category>
-<category><![CDATA[speech editing]]></category>
-<category><![CDATA[audio editing software]]></category>
-<category><![CDATA[audio post-production]]></category>
-<category><![CDATA[voice recording editor]]></category>
-<category><![CDATA[automatic pause removal]]></category>
-<category><![CDATA[cut silent parts]]></category>
-<category><![CDATA[remove long pauses]]></category>
-<category><![CDATA[offline audio processing]]></category>
-<category><![CDATA[Windows audio software]]></category>
-<category><![CDATA[content creation tools]]></category>
-<category><![CDATA[audio editing automation]]></category>
-<slash:comments>1</slash:comments>
 </item>
 </channel>
 </rss>

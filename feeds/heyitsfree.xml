@@ -12,7 +12,7 @@
 	<atom:link href="https://www.heyitsfree.net/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.heyitsfree.net</link>
 	<description>Best Freebies, Samples, &#38; Daily Deals</description>
-	<lastBuildDate>Mon, 14 Dec 2026 19:21:49 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 20:01:58 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">169726358</site>	<item>
+		<title>Free PETA 2027 &#8220;Rescued&#8221; Calendar</title>
+		<link>https://www.heyitsfree.net/free-peta-calendar/</link>
+					<comments>https://www.heyitsfree.net/free-peta-calendar/#respond</comments>
+		
+		<dc:creator><![CDATA[Goob]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 20:01:58 +0000</pubDate>
+				<category><![CDATA[Home & Office]]></category>
+		<category><![CDATA[calendar]]></category>
+		<guid isPermaLink="false">https://www.heyitsfree.net/?p=268692</guid>
+
+					<description><![CDATA[Copy and paste the link below into your browser to access a form offering a free PETA 2027 calendar featured rescued animals. https://support.peta.org/page/106337/data/1 The confirmation page says to allow four weeks for delivery. While waiting, don&#8217;t forget our list of free calendars if you are still looking for another one. ... <p class="read-more-container"><a title="Free PETA 2027 &#8220;Rescued&#8221; Calendar" class="read-more button" href="https://www.heyitsfree.net/free-peta-calendar/#more-268692" aria-label="Read more about Free PETA 2027 &#8220;Rescued&#8221; Calendar">Read more</a></p>
+<p><a href="https://www.heyitsfree.net/free-peta-calendar/" rel="nofollow">Source</a></p><p>All rights reserved, this post was originally published by <a href="https://www.heyitsfree.net">Hey, It&#039;s Free!</a> as <a href="https://www.heyitsfree.net/free-peta-calendar/">Free PETA 2027 &#8220;Rescued&#8221; Calendar</a>.</p>]]></description>
+		
+					<wfw:commentRss>https://www.heyitsfree.net/free-peta-calendar/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">268692</post-id>	</item>
+		<item>
 		<title>5 Monday Amazon Deals!</title>
 		<link>https://www.heyitsfree.net/monday-amazon-deals/</link>
 					<comments>https://www.heyitsfree.net/monday-amazon-deals/#respond</comments>
@@ -381,24 +400,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">124246</post-id>	</item>
-		<item>
-		<title>Give $5 to your Amazon Driver for Free!</title>
-		<link>https://www.heyitsfree.net/amazon-driver-tip/</link>
-					<comments>https://www.heyitsfree.net/amazon-driver-tip/#comments</comments>
-		
-		<dc:creator><![CDATA[Goob]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 21:07:37 +0000</pubDate>
-				<category><![CDATA[Donations]]></category>
-		<category><![CDATA[Money]]></category>
-		<guid isPermaLink="false">https://www.heyitsfree.net/?p=129537</guid>
-
-					<description><![CDATA[Amazon is once again letting the first 2 million people press a button, which gives their most recent delivery driver an extra $5 tip at no cost to you. You can either press the yellow &#8220;thank my driver&#8221; button here or, if you have an Alexa, simply say &#8220;Alexa, thank ... <p class="read-more-container"><a title="Give $5 to your Amazon Driver for Free!" class="read-more button" href="https://www.heyitsfree.net/amazon-driver-tip/#more-129537" aria-label="Read more about Give $5 to your Amazon Driver for Free!">Read more</a></p>
-<p><a href="https://www.heyitsfree.net/amazon-driver-tip/" rel="nofollow">Source</a></p><p>All rights reserved, this post was originally published by <a href="https://www.heyitsfree.net">Hey, It&#039;s Free!</a> as <a href="https://www.heyitsfree.net/amazon-driver-tip/">Give $5 to your Amazon Driver for Free!</a>.</p>]]></description>
-		
-					<wfw:commentRss>https://www.heyitsfree.net/amazon-driver-tip/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">129537</post-id>	</item>
 	</channel>
 </rss>

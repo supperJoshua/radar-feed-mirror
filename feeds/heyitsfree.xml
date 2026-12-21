@@ -12,7 +12,7 @@
 	<atom:link href="https://www.heyitsfree.net/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.heyitsfree.net</link>
 	<description>Best Freebies, Samples, &#38; Daily Deals</description>
-	<lastBuildDate>Mon, 21 Dec 2026 19:14:54 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 20:44:45 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">169726358</site>	<item>
+		<title>Free Montana 2027 Calendar</title>
+		<link>https://www.heyitsfree.net/free-montana-calendar/</link>
+					<comments>https://www.heyitsfree.net/free-montana-calendar/#respond</comments>
+		
+		<dc:creator><![CDATA[Goob]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 20:44:45 +0000</pubDate>
+				<category><![CDATA[Home & Office]]></category>
+		<category><![CDATA[calendar]]></category>
+		<guid isPermaLink="false">https://www.heyitsfree.net/?p=268748</guid>
+
+					<description><![CDATA[I found a few more calendar freebies today, so I&#8217;m going to post them all rapid fire. Obviously, if any of these aren&#8217;t to your liking or are expired by the time you reach them, then be sure to check out our list of free calendars that should all still ... <p class="read-more-container"><a title="Free Montana 2027 Calendar" class="read-more button" href="https://www.heyitsfree.net/free-montana-calendar/#more-268748" aria-label="Read more about Free Montana 2027 Calendar">Read more</a></p>
+<p><a href="https://www.heyitsfree.net/free-montana-calendar/" rel="nofollow">Source</a></p><p>All rights reserved, this post was originally published by <a href="https://www.heyitsfree.net">Hey, It&#039;s Free!</a> as <a href="https://www.heyitsfree.net/free-montana-calendar/">Free Montana 2027 Calendar</a>.</p>]]></description>
+		
+					<wfw:commentRss>https://www.heyitsfree.net/free-montana-calendar/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">268748</post-id>	</item>
+		<item>
 		<title>5 Monday Amazon Deals!</title>
 		<link>https://www.heyitsfree.net/monday-amazon-deals/</link>
 					<comments>https://www.heyitsfree.net/monday-amazon-deals/#respond</comments>
@@ -379,25 +398,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">128908</post-id>	</item>
-		<item>
-		<title>Free Home Depot Kids Workshop on Jan 2 &#8211; Claw Machine Bank</title>
-		<link>https://www.heyitsfree.net/free-home-depot-kids-workshop/</link>
-					<comments>https://www.heyitsfree.net/free-home-depot-kids-workshop/#comments</comments>
-		
-		<dc:creator><![CDATA[Goob]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 21:25:39 +0000</pubDate>
-				<category><![CDATA[Children]]></category>
-		<category><![CDATA[In Store]]></category>
-		<category><![CDATA[kids event]]></category>
-		<guid isPermaLink="false">https://www.heyitsfree.net/?p=64274</guid>
-
-					<description><![CDATA[The next free Kids Activity Kit from Home Depot is just around the corner. Space is limited, so you need to register a spot! These in-store events take place on the first Saturday of each month from 9am to 12 noon, but this time they&#8217;re offering a bonus event later ... <p class="read-more-container"><a title="Free Home Depot Kids Workshop on Jan 2 &#8211; Claw Machine Bank" class="read-more button" href="https://www.heyitsfree.net/free-home-depot-kids-workshop/#more-64274" aria-label="Read more about Free Home Depot Kids Workshop on Jan 2 &#8211; Claw Machine Bank">Read more</a></p>
-<p><a href="https://www.heyitsfree.net/free-home-depot-kids-workshop/" rel="nofollow">Source</a></p><p>All rights reserved, this post was originally published by <a href="https://www.heyitsfree.net">Hey, It&#039;s Free!</a> as <a href="https://www.heyitsfree.net/free-home-depot-kids-workshop/">Free Home Depot Kids Workshop on Jan 2 &#8211; Claw Machine Bank</a>.</p>]]></description>
-		
-					<wfw:commentRss>https://www.heyitsfree.net/free-home-depot-kids-workshop/feed/</wfw:commentRss>
-			<slash:comments>18</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">64274</post-id>	</item>
 	</channel>
 </rss>

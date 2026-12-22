@@ -3,7 +3,48 @@
 <title>V2EX</title>
 <link>https://www.v2ex.com/api/topics/show.json?node_name=deals</link>
 <description>V2EX（GitHub Actions 镜像）</description>
-<lastBuildDate>Tue, 22 Dec 2026 03:44:27 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 04:14:44 +0000</lastBuildDate>
+<item>
+<title>🎁 福利帖｜三个人共用一个店铺环境＝连坐？LiliBrowser 三级权限＋一键回收，不限成员不限环境还不额外收费</title>
+<link>https://www.v2ex.com/t/1266589</link>
+<guid>https://www.v2ex.com/t/1266589</guid>
+<pubDate>Tue, 22 Dec 2026 03:56:10 +0000</pubDate>
+<description><![CDATA[小团队最常见的配置：一个 Shopee 环境，客服、上架、美工三个人轮流登。省事，但把三条行为轨迹揉成了一条。👥
+
+平台看到的是：同一个设备指纹，一天内出现三种不同的操作节奏——早上批量上架、下午客服回复、深夜改图。这种"一人多面"比多账号本身更异常。⚠️
+
+📊 角色权限表
+<table border="1" cellpadding="8" cellspacing="0">
+  <tr>
+    <th>角色</th>
+    <th>权限</th>
+    <th>能做什么</th>
+  </tr>
+  <tr>
+    <td>👑 店长</td>
+    <td>管理员</td>
+    <td>建环境、绑代理、分配</td>
+  </tr>
+  <tr>
+    <td>🛠️ 运营</td>
+    <td>编辑</td>
+    <td>登录操作，不能改指纹</td>
+  </tr>
+  <tr>
+    <td>🎧 客服 / 临时工</td>
+    <td>只读</td>
+    <td>仅查看，不能导出环境</td>
+  </tr>
+</table>
+
+🚪 离职交接五分钟流程：停用子账号 → 回收环境 → 查最近 7 天操作日志 → 改店铺密码。没有日志这一步，你根本不知道走之前动过什么。
+
+🧰 工具这块：多人协作最容易出事的不是权限给了谁，而是"给了之后没人记得收"。LiliBrowser 主账号可邀请成员并分管理员、编辑、只读三级，环境能一键共享或回收，操作全链路留痕，离职当场就能收回。不限成员数、不限环境数，也不额外收费。✅
+
+👉https://www.lilibrowser.com/#kwd_v2ex_v2ex]]></description>
+<category>v2ex</category>
+<category>优惠信息</category>
+</item>
 <item>
 <title>115 网盘又送空间了，免费领取最高 90tb</title>
 <link>https://www.v2ex.com/t/1263582</link>
@@ -137,17 +178,6 @@ Incoming: Cyber Monday Sale!
 It's coming...that magical post-Thanksgiving Monday when BC is on sale!
 
 Mark your calendars, and take 25% off of any Beyond Compare license on November 30th with coupon code 26CYBER: https://www.scootersoftware.com/sales/promo]]></description>
-<category>v2ex</category>
-<category>优惠信息</category>
-</item>
-<item>
-<title>支付宝黄金活动（领 18、15 无门槛红包）</title>
-<link>https://www.v2ex.com/t/1258227</link>
-<guid>https://www.v2ex.com/t/1258227</guid>
-<pubDate>Thu, 19 Nov 2026 04:01:32 +0000</pubDate>
-<description><![CDATA[搜黄金点进去做任务就可以领了，只做开户得 18 元和买一笔 820 元黄金得 15 元（可以买入后立马赎回，手续费 3 元，折算得到 12）。一万元的看情况弄
-
- ![](https://i.imgur.com/JI1z5m4.png)]]></description>
 <category>v2ex</category>
 <category>优惠信息</category>
 </item>

@@ -5,53 +5,50 @@
 <link>http://www.giveawayoftheday.com/</link>
 <description><![CDATA[free licensed software daily]]></description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 08:00:00 +0000</lastBuildDate>
 <atom:link href="http://www.giveawayoftheday.com/feed/" rel="self" type="application/rss+xml"></atom:link>
 <sy:updatePeriod>hourly</sy:updatePeriod>
 <sy:updateFrequency>1</sy:updateFrequency>
 <generator>FeedWriter</generator>
 <item>
-<title><![CDATA[CopyShelf]]></title>
-<link>https://www.giveawayoftheday.com/copyshelf/</link>
-<description><![CDATA[<img src="https://giveawayoftheday.com/wp-content/uploads/2026/11/fd45947beb7e1fe513481231f4a05d2c.png" /> <b>Please note: program archive includes a readme file with the download instructions!</b>
+<title><![CDATA[SnippyText 1.0.44]]></title>
+<link>https://www.giveawayoftheday.com/snippytext/</link>
+<description><![CDATA[<img src="https://giveawayoftheday.com/wp-content/uploads/2026/11/340003451acc9e50a986878d269c98ac.png" /> SnippyText is a text expander and snippet manager for Windows that saves you from typing the same text again and again. Type a short abbreviation, press a hotkey or pick a snippet from a quick search window, and SnippyText inserts the full text into any program: email, chat, browser, CRM or help desk. Snippets can contain formatted text, images, fill-in fields, dates and clipboard contents, and you can organize them into folders with their own hotkeys. 
 
-CopyShelf is a clipboard manager for Windows that sorts what you copy into four tabs: text, images, links and files. A paragraph you copied this morning stays easy to find after you take a screenshot. Each tab keeps its own history, and you choose how many items it holds and whether they survive a restart. Pinned items stay put when a tab reaches its limit. 
-
-Click an item to put it back on the clipboard, double-click to paste it into the app you were working in, or drag it into another application. Press Ctrl and the backtick key to bring CopyShelf up over any app. It skips what password managers and private browsing windows mark as not for history. Chrome and Edge do not mark a link copied with the right-click menu, even in a private window, so CopyShelf keeps that one in Links, where you can delete it. You can use it without making an account, and it has no AI features.]]></description>
-<comments>https://www.giveawayoftheday.com/copyshelf/#comments</comments>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
-<guid isPermaLink="false">https://www.giveawayoftheday.com/copyshelf/</guid>
+A built-in clipboard history and an optional grammar check help you write replies faster and with fewer mistakes. It is especially handy for support agents, sales teams and anyone who answers many similar messages every day.]]></description>
+<comments>https://www.giveawayoftheday.com/snippytext/#comments</comments>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://www.giveawayoftheday.com/snippytext/</guid>
 <dc:creator><![CDATA[GOTD_Editor]]></dc:creator>
-<category><![CDATA[windows]]></category>
-<category><![CDATA[click]]></category>
-<category><![CDATA[screenshot]]></category>
 <category><![CDATA[images]]></category>
-<category><![CDATA[copy]]></category>
-<category><![CDATA[Find]]></category>
-<category><![CDATA[restart]]></category>
-<category><![CDATA[files]]></category>
-<category><![CDATA[sort]]></category>
+<category><![CDATA[program]]></category>
+<category><![CDATA[hotkey]]></category>
+<category><![CDATA[browser]]></category>
+<category><![CDATA[hotkeys]]></category>
 <category><![CDATA[text]]></category>
-<category><![CDATA[history]]></category>
-<category><![CDATA[take]]></category>
-<category><![CDATA[paste]]></category>
-<category><![CDATA[links]]></category>
-<category><![CDATA[app]]></category>
-<category><![CDATA[choose]]></category>
-<category><![CDATA[paragraph]]></category>
-<category><![CDATA[working]]></category>
-<category><![CDATA[items]]></category>
-<category><![CDATA[copied]]></category>
-<category><![CDATA[CopyShelf]]></category>
-<category><![CDATA[clipboard manager]]></category>
-<category><![CDATA[four tabs]]></category>
-<category><![CDATA[holds]]></category>
-<category><![CDATA[survive]]></category>
-<category><![CDATA[pinned items]]></category>
-<category><![CDATA[stay]]></category>
-<category><![CDATA[put]]></category>
-<category><![CDATA[Hardbound Studio]]></category>
-<slash:comments>2</slash:comments>
+<category><![CDATA[quick]]></category>
+<category><![CDATA[Email]]></category>
+<category><![CDATA[organize]]></category>
+<category><![CDATA[type]]></category>
+<category><![CDATA[folders]]></category>
+<category><![CDATA[pick]]></category>
+<category><![CDATA[chat]]></category>
+<category><![CDATA[typing]]></category>
+<category><![CDATA[dates]]></category>
+<category><![CDATA[press]]></category>
+<category><![CDATA[contain]]></category>
+<category><![CDATA[SnippyText]]></category>
+<category><![CDATA[text expander]]></category>
+<category><![CDATA[snippet manager]]></category>
+<category><![CDATA[short abbreviation]]></category>
+<category><![CDATA[snippet]]></category>
+<category><![CDATA[search window]]></category>
+<category><![CDATA[CRM]]></category>
+<category><![CDATA[help desk]]></category>
+<category><![CDATA[formatted text]]></category>
+<category><![CDATA[fill-in fields]]></category>
+<category><![CDATA[clipboard contents]]></category>
+<slash:comments>0</slash:comments>
 </item>
 <item>
 <title><![CDATA[Ashampoo COLOR #8]]></title>
@@ -97,6 +94,49 @@ With COLOR #8, you can optimise your images in no time with a single mouse click
 <category><![CDATA[professional image processing]]></category>
 <category><![CDATA[Ashampoo COLOR #8]]></category>
 <slash:comments>0</slash:comments>
+</item>
+<item>
+<title><![CDATA[CopyShelf]]></title>
+<link>https://www.giveawayoftheday.com/copyshelf/</link>
+<description><![CDATA[<img src="https://giveawayoftheday.com/wp-content/uploads/2026/11/fd45947beb7e1fe513481231f4a05d2c.png" /> <b>Please note: program archive includes a readme file with the download instructions!</b>
+
+CopyShelf is a clipboard manager for Windows that sorts what you copy into four tabs: text, images, links and files. A paragraph you copied this morning stays easy to find after you take a screenshot. Each tab keeps its own history, and you choose how many items it holds and whether they survive a restart. Pinned items stay put when a tab reaches its limit. 
+
+Click an item to put it back on the clipboard, double-click to paste it into the app you were working in, or drag it into another application. Press Ctrl and the backtick key to bring CopyShelf up over any app. It skips what password managers and private browsing windows mark as not for history. Chrome and Edge do not mark a link copied with the right-click menu, even in a private window, so CopyShelf keeps that one in Links, where you can delete it. You can use it without making an account, and it has no AI features.]]></description>
+<comments>https://www.giveawayoftheday.com/copyshelf/#comments</comments>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="false">https://www.giveawayoftheday.com/copyshelf/</guid>
+<dc:creator><![CDATA[GOTD_Editor]]></dc:creator>
+<category><![CDATA[windows]]></category>
+<category><![CDATA[click]]></category>
+<category><![CDATA[screenshot]]></category>
+<category><![CDATA[images]]></category>
+<category><![CDATA[copy]]></category>
+<category><![CDATA[Find]]></category>
+<category><![CDATA[restart]]></category>
+<category><![CDATA[files]]></category>
+<category><![CDATA[sort]]></category>
+<category><![CDATA[text]]></category>
+<category><![CDATA[history]]></category>
+<category><![CDATA[take]]></category>
+<category><![CDATA[paste]]></category>
+<category><![CDATA[links]]></category>
+<category><![CDATA[app]]></category>
+<category><![CDATA[choose]]></category>
+<category><![CDATA[paragraph]]></category>
+<category><![CDATA[working]]></category>
+<category><![CDATA[items]]></category>
+<category><![CDATA[copied]]></category>
+<category><![CDATA[CopyShelf]]></category>
+<category><![CDATA[clipboard manager]]></category>
+<category><![CDATA[four tabs]]></category>
+<category><![CDATA[holds]]></category>
+<category><![CDATA[survive]]></category>
+<category><![CDATA[pinned items]]></category>
+<category><![CDATA[stay]]></category>
+<category><![CDATA[put]]></category>
+<category><![CDATA[Hardbound Studio]]></category>
+<slash:comments>2</slash:comments>
 </item>
 <item>
 <title><![CDATA[Christmas 2026 Giveaway Party]]></title>
@@ -331,38 +371,6 @@ Elevate your photos beyond their original potential – colorize, restore, and e
 <category><![CDATA[remove scratch]]></category>
 <category><![CDATA[remove digital noise]]></category>
 <slash:comments>0</slash:comments>
-</item>
-<item>
-<title><![CDATA[360 Total Security 12.0 Premium]]></title>
-<link>https://www.giveawayoftheday.com/360-total-security/</link>
-<description><![CDATA[<img src="https://giveawayoftheday.com/wp-content/uploads/2026/10/4f1a930f15b577bc31a8e0ec60256174.png" /> 360 Total Security is an all-in-one Windows security and optimization suite with antivirus protection, ransomware defense, web protection, junk cleanup, and startup speedup in one easy-to-use app. 
-
-- Virus Detection.
-- Full Protection.
-- Anti-ransomware.
-- Internet protection.
-- Cleanup Pro.
-- Sandbox.
-- Driver Updater.
-- Privacy Antitacker.
-- Professional desktop management.
-- Important Data Protection.
-- Professional technical support.]]></description>
-<comments>https://www.giveawayoftheday.com/360-total-security/#comments</comments>
-<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-<guid isPermaLink="false">https://www.giveawayoftheday.com/360-total-security/</guid>
-<dc:creator><![CDATA[GOTD_Editor]]></dc:creator>
-<category><![CDATA[app]]></category>
-<category><![CDATA[Ltd.]]></category>
-<category><![CDATA[ransomware defense]]></category>
-<category><![CDATA[web protection]]></category>
-<category><![CDATA[junk cleanup]]></category>
-<category><![CDATA[360 Total Security]]></category>
-<category><![CDATA[Windows security]]></category>
-<category><![CDATA[optimization suite]]></category>
-<category><![CDATA[startup speedup]]></category>
-<category><![CDATA[Beijing Qihu Keji Co.]]></category>
-<slash:comments>3</slash:comments>
 </item>
 </channel>
 </rss>

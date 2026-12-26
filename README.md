@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-26 23:23Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-26 23:52Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,56 +8,56 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-26 23:23 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-26 23:23 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-26 23:23 | [Avatar Legends: The Fighting Game - Tagah Character Pack](https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/) | Steam 限免 |
-| 12-26 23:23 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-26 23:23 | [UNBEATABLE（$0.00）](https://store.steampowered.com/app/2240620) | CheapShark |
-| 12-26 23:23 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
-| 12-26 23:23 | [The Seven Enchantments（$0.00）](https://www.cheapshark.com/redirect?dealID=Hk2BSgpXDEPF41s7mYOvVvIqSj8i4Q34b9%2BQwFfKhwE%3D) | CheapShark |
-| 12-26 23:23 | [Overpass（$0.99）](https://store.steampowered.com/app/773740) | CheapShark |
-| 12-26 23:23 | [X3: Reunion（$0.73）](https://store.steampowered.com/app/2810) | CheapShark |
-| 12-26 23:23 | [Evil Genius（$1.00）](https://store.steampowered.com/app/3720) | CheapShark |
-| 12-26 23:23 | [Bulb Boy（$0.89）](https://store.steampowered.com/app/390290) | CheapShark |
-| 12-26 23:23 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-26 23:23 | [Bunnyhop（$0.00）](https://www.cheapshark.com/redirect?dealID=FJoR7btl%2Fq4Rnr3MqslNGDgn1eueozeJ0J9lE4lsVps%3D) | CheapShark |
-| 12-26 23:23 | [2064: Read Only Memories（$0.90）](https://store.steampowered.com/app/330820) | CheapShark |
-| 12-26 23:23 | [Bury me, my Love（$0.47）](https://store.steampowered.com/app/808090) | CheapShark |
-| 12-26 23:23 | [Holy Potatoes! A Weapon Shop?!（$0.99）](https://store.steampowered.com/app/363600) | CheapShark |
-| 12-26 23:23 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
-| 12-26 23:23 | [Bury me, my Love（$0.50）](https://store.steampowered.com/app/808090) | CheapShark |
-| 12-26 23:23 | [Shadowgrounds Survivor（$0.90）](https://store.steampowered.com/app/11200) | CheapShark |
-| 12-26 23:23 | [Ground Control II: Operation Exodus（$0.80）](https://store.steampowered.com/app/254840) | CheapShark |
-| 12-26 23:23 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-26 23:23 | [X2: The Threat（$0.55）](https://store.steampowered.com/app/2800) | CheapShark |
-| 12-26 23:23 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
-| 12-26 23:23 | [Shadowgrounds Survivor（$1.00）](https://store.steampowered.com/app/11200) | CheapShark |
-| 12-26 23:23 | [Wondering Heart（$0.00）](https://www.cheapshark.com/redirect?dealID=FgI2tN0xeo9le0BSrNFtUxFArDMdd73lvsK%2BOBjmbTM%3D) | CheapShark |
-| 12-26 23:23 | [Together After Dark（$0.00）](https://store.steampowered.com/app/2708790) | CheapShark |
-| 12-26 23:23 | [Beholder（$0.99）](https://store.steampowered.com/app/475550) | CheapShark |
-| 12-26 23:23 | [Men of War: Assault Squad（$0.94）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-26 23:23 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
-| 12-26 23:23 | [Blackguards 2（$0.99）](https://store.steampowered.com/app/314830) | CheapShark |
-| 12-26 23:23 | [Hamilton's Great Adventure（$1.00）](https://store.steampowered.com/app/42140) | CheapShark |
-| 12-26 23:23 | [Alan Wake's American Nightmare（$0.89）](https://store.steampowered.com/app/202750) | CheapShark |
-| 12-26 23:23 | [X: Beyond the Frontier（$0.55）](https://store.steampowered.com/app/2840) | CheapShark |
-| 12-26 23:23 | [Men of War: Red Tide（$0.75）](https://store.steampowered.com/app/3130) | CheapShark |
-| 12-26 23:23 | [Shadowgrounds（$0.65）](https://store.steampowered.com/app/2500) | CheapShark |
-| 12-26 23:23 | [A New Beginning - Final Cut（$0.99）](https://store.steampowered.com/app/105000) | CheapShark |
-| 12-26 23:23 | [Vandals（$0.48）](https://store.steampowered.com/app/809240) | CheapShark |
-| 12-26 23:23 | [Men of War: Vietnam（$0.80）](https://store.steampowered.com/app/63940) | CheapShark |
-| 12-26 23:23 | [Destiny 2: Shadowkeep（$0.89）](https://www.cheapshark.com/redirect?dealID=O%2Blo1LaJDBY6AG2uTU2turEt2s6wp1aBttde%2B8COtlw%3D) | CheapShark |
-| 12-26 23:23 | [Dungeon Siege（$0.98）](https://store.steampowered.com/app/39190) | CheapShark |
-| 12-26 23:23 | [Vandals（$0.50）](https://store.steampowered.com/app/809240) | CheapShark |
-| 12-26 23:23 | [Crazy Machines 3（$0.99）](https://store.steampowered.com/app/351920) | CheapShark |
-| 12-26 23:23 | [Felix The Reaper（$0.99）](https://store.steampowered.com/app/919410) | CheapShark |
-| 12-26 23:23 | [Unity of Command（$1.00）](https://www.cheapshark.com/redirect?dealID=%2Ba%2BwwradTrSqfgBnCjGlqpqSC3tLFctUCvleqN6Iy8Y%3D) | CheapShark |
-| 12-26 23:17 | [准备去看复联5了 怎么样](https://www.nodeseek.com/post-1159866-1) | NodeSeek |
-| 12-26 23:15 | [速蹬gpt Tibo又要重置了](https://www.nodeseek.com/post-1159865-1) | NodeSeek |
-| 12-26 23:11 | [[测试留档]Datawave 新加坡 Standard A1](https://www.nodeseek.com/post-1159864-1) | NodeSeek |
-| 12-26 23:10 | [[测试留档]Datawave 香港 Standard A1](https://www.nodeseek.com/post-1159863-1) | NodeSeek |
-| 12-26 23:09 | [【出】isvoro 澳门网管特工](https://www.nodeseek.com/post-1159862-1) | NodeSeek |
-| 12-26 22:59 | [9元 出牛马云 2c2g 月付0.79 达拉斯/芝加哥/水牛城](https://www.nodeseek.com/post-1159861-1) | NodeSeek |
+| 12-26 23:52 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-26 23:52 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-26 23:52 | [Avatar Legends: The Fighting Game - Tagah Character Pack](https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/) | Steam 限免 |
+| 12-26 23:52 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-26 23:52 | [UNBEATABLE（$0.00）](https://store.steampowered.com/app/2240620) | CheapShark |
+| 12-26 23:52 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
+| 12-26 23:52 | [The Seven Enchantments（$0.00）](https://www.cheapshark.com/redirect?dealID=Hk2BSgpXDEPF41s7mYOvVvIqSj8i4Q34b9%2BQwFfKhwE%3D) | CheapShark |
+| 12-26 23:52 | [Overpass（$0.99）](https://store.steampowered.com/app/773740) | CheapShark |
+| 12-26 23:52 | [X3: Reunion（$0.73）](https://store.steampowered.com/app/2810) | CheapShark |
+| 12-26 23:52 | [Evil Genius（$1.00）](https://store.steampowered.com/app/3720) | CheapShark |
+| 12-26 23:52 | [Bulb Boy（$0.89）](https://store.steampowered.com/app/390290) | CheapShark |
+| 12-26 23:52 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
+| 12-26 23:52 | [Bunnyhop（$0.00）](https://www.cheapshark.com/redirect?dealID=FJoR7btl%2Fq4Rnr3MqslNGDgn1eueozeJ0J9lE4lsVps%3D) | CheapShark |
+| 12-26 23:52 | [2064: Read Only Memories（$0.90）](https://store.steampowered.com/app/330820) | CheapShark |
+| 12-26 23:52 | [Bury me, my Love（$0.47）](https://store.steampowered.com/app/808090) | CheapShark |
+| 12-26 23:52 | [Holy Potatoes! A Weapon Shop?!（$0.99）](https://store.steampowered.com/app/363600) | CheapShark |
+| 12-26 23:52 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
+| 12-26 23:52 | [Bury me, my Love（$0.50）](https://store.steampowered.com/app/808090) | CheapShark |
+| 12-26 23:52 | [Shadowgrounds Survivor（$0.90）](https://store.steampowered.com/app/11200) | CheapShark |
+| 12-26 23:52 | [Ground Control II: Operation Exodus（$0.80）](https://store.steampowered.com/app/254840) | CheapShark |
+| 12-26 23:52 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
+| 12-26 23:52 | [X2: The Threat（$0.55）](https://store.steampowered.com/app/2800) | CheapShark |
+| 12-26 23:52 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
+| 12-26 23:52 | [Shadowgrounds Survivor（$1.00）](https://store.steampowered.com/app/11200) | CheapShark |
+| 12-26 23:52 | [Wondering Heart（$0.00）](https://www.cheapshark.com/redirect?dealID=FgI2tN0xeo9le0BSrNFtUxFArDMdd73lvsK%2BOBjmbTM%3D) | CheapShark |
+| 12-26 23:52 | [Together After Dark（$0.00）](https://store.steampowered.com/app/2708790) | CheapShark |
+| 12-26 23:52 | [Beholder（$0.99）](https://store.steampowered.com/app/475550) | CheapShark |
+| 12-26 23:52 | [Men of War: Assault Squad（$0.94）](https://store.steampowered.com/app/64000) | CheapShark |
+| 12-26 23:52 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
+| 12-26 23:52 | [Blackguards 2（$0.99）](https://store.steampowered.com/app/314830) | CheapShark |
+| 12-26 23:52 | [Hamilton's Great Adventure（$1.00）](https://store.steampowered.com/app/42140) | CheapShark |
+| 12-26 23:52 | [Alan Wake's American Nightmare（$0.89）](https://store.steampowered.com/app/202750) | CheapShark |
+| 12-26 23:52 | [X: Beyond the Frontier（$0.55）](https://store.steampowered.com/app/2840) | CheapShark |
+| 12-26 23:52 | [Men of War: Red Tide（$0.75）](https://store.steampowered.com/app/3130) | CheapShark |
+| 12-26 23:52 | [Shadowgrounds（$0.65）](https://store.steampowered.com/app/2500) | CheapShark |
+| 12-26 23:52 | [A New Beginning - Final Cut（$0.99）](https://store.steampowered.com/app/105000) | CheapShark |
+| 12-26 23:52 | [Vandals（$0.48）](https://store.steampowered.com/app/809240) | CheapShark |
+| 12-26 23:52 | [Men of War: Vietnam（$0.80）](https://store.steampowered.com/app/63940) | CheapShark |
+| 12-26 23:52 | [Destiny 2: Shadowkeep（$0.89）](https://www.cheapshark.com/redirect?dealID=O%2Blo1LaJDBY6AG2uTU2turEt2s6wp1aBttde%2B8COtlw%3D) | CheapShark |
+| 12-26 23:52 | [Dungeon Siege（$0.98）](https://store.steampowered.com/app/39190) | CheapShark |
+| 12-26 23:52 | [Vandals（$0.50）](https://store.steampowered.com/app/809240) | CheapShark |
+| 12-26 23:52 | [Crazy Machines 3（$0.99）](https://store.steampowered.com/app/351920) | CheapShark |
+| 12-26 23:52 | [Felix The Reaper（$0.99）](https://store.steampowered.com/app/919410) | CheapShark |
+| 12-26 23:52 | [Unity of Command（$1.00）](https://www.cheapshark.com/redirect?dealID=%2Ba%2BwwradTrSqfgBnCjGlqpqSC3tLFctUCvleqN6Iy8Y%3D) | CheapShark |
+| 12-26 23:44 | [几毛钱出几个Muse，Ai，1B,2B的号](https://www.nodeseek.com/post-1159877-1) | NodeSeek |
+| 12-26 23:42 | [面包云的工单退款有人收到过吗](https://www.nodeseek.com/post-1159876-1) | NodeSeek |
+| 12-26 23:42 | [有没有surge的ipa包](https://www.nodeseek.com/post-1159875-1) | NodeSeek |
+| 12-26 23:41 | [Pro续费成功](https://www.nodeseek.com/post-1159874-1) | NodeSeek |
+| 12-26 23:41 | [【NQ】JOYSOL JP B-TCS 落地机 CN¥15.99/M CN¥159/Y](https://www.nodeseek.com/post-1159873-1) | NodeSeek |
+| 12-26 23:39 | [➕15，收个vipcloud的圣诞月付款](https://www.nodeseek.com/post-1159872-1) | NodeSeek |
 
 ## 源状态
 

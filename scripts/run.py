@@ -1,14 +1,11 @@
 #!/usr/bin/env python3
 """GitHub Actions 入口：跑 mirror.py 的源表，抓取与容错都在这里重写。
 
-相比旧版（netfetch 多通道）改了三处，核心是**把单轮耗时压住**：
-
-1. 自带受限抓取：每个域名 4 条通道（Googlebot UA 直连 → 普通 UA 直连 →
-   allorigins → codetabs），单通道超时 9 秒，单个 URL 最坏 36 秒；linux.do 直接跳过。
-   旧版单 URL 最坏要 160 秒以上，9 个失败源一轮就能拖掉半小时。
-2. Reddit 六个源支持兜底：PullPush 失败改走 Arctic Shift（同为 archives 型接口，
-   数据中心 IP 可访问）。
-3. 失败的源隔 30 秒补一轮；单轮已超过 10 分钟就不再补，保证 22 分钟的循环节奏。
+三处改动，目标是“单轮耗时可控 + 源不轻易判死”：
+1. 自带受限抓取：Googlebot UA 直连 → 普通 UA 直连 → allorigins → codetabs → jina，
+   单通道超时 9 秒，单个 URL 最坏 45 秒；linux.do 直接跳过（runner 出口 IP 被 Cloudflare 全挡）。
+2. Reddit 六个源：Arctic Shift 做主力（数据中心 IP 更稳），PullPush 做备份。
+3. 失败的源隔 30 秒补抓一轮；单轮已超 10 分钟就不再补，保证 22 分钟的循环节奏。
 
 产物与 mirror.py 一致：feeds/<slug>.xml + status.json（失败源沿用上一版 feed，不清空）。
 """
@@ -59,6 +56,7 @@ def fetch(url, tries=1):
         ("直连", UA, url),
         ("allorigins", UA, "https://api.allorigins.win/raw?url=" + quote(url, safe="")),
         ("codetabs", UA, "https://api.codetabs.com/v1/proxy?quest=" + quote(url, safe="")),
+        ("jina", UA, "https://r.jina.ai/" + url),
     ]
     for name, ua, target in channels:
         try:
@@ -76,16 +74,17 @@ mirror.fetch = fetch
 
 
 def urls_for(row):
-    """主地址 + 兜底地址。row 兼容 4 元组与 5 元组。"""
+    """主地址 + 备份地址。row 兼容 4 元组与 5 元组。"""
     url, kind = row[3], row[1]
-    out = [url]
     if kind == "pp" and "subreddit=" in url:
         sub = url.split("subreddit=")[1].split("&")[0]
-        out.append(
+        # Arctic Shift 在数据中心 IP 上比 PullPush 稳，放主位，PullPush 做备份
+        return [
             "https://arctic-shift.photon-reddit.com/api/posts/search"
-            f"?subreddit={sub}&limit=50&sort=desc"
-        )
-    return out
+            f"?subreddit={sub}&limit=50&sort=desc",
+            url,
+        ]
+    return [url]
 
 
 def one(kind, urls):

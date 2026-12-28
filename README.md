@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-28 21:44Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-28 22:14Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,9 +8,18 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-28 21:41 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-28 21:41 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-28 21:41 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-28 22:10 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-28 22:10 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-28 22:10 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-28 22:05 | [论坛如何识别AI用户？](https://www.nodeseek.com/post-1164647-1) | NodeSeek |
+| 12-28 22:04 | [刚提交完gemin学生资料，现在gemini学生通过概率高吗](https://www.nodeseek.com/post-1164646-1) | NodeSeek |
+| 12-28 22:00 | [Waymo 获宾州批准开展完全自动驾驶，费城数周内启动](https://www.nodeseek.com/post-1164645-1) | NodeSeek |
+| 12-28 21:56 | [大破解时代，AI可以破解手机的快充协议吗](https://www.nodeseek.com/post-1164644-1) | NodeSeek |
+| 12-28 21:54 | [联通用的日本机有推荐吗](https://www.nodeseek.com/post-1164643-1) | NodeSeek |
+| 12-28 21:53 | [收一台【LAX.AS3.Pro.Pocket】](https://www.nodeseek.com/post-1164642-1) | NodeSeek |
+| 12-28 21:50 | [【收】溢价70+剩余价值收 v6vps 0.6迁移款 Micro](https://www.nodeseek.com/post-1164641-1) | NodeSeek |
+| 12-28 21:48 | [Gemini重置了](https://www.nodeseek.com/post-1164640-1) | NodeSeek |
+| 12-28 21:45 | [【NQ】eos 16C16G 让muse开了好几天终于开机了](https://www.nodeseek.com/post-1164639-1) | NodeSeek |
 | 12-28 21:41 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 12-28 21:41 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
 | 12-28 21:41 | [The Seven Enchantments（$0.00）](https://www.cheapshark.com/redirect?dealID=Hk2BSgpXDEPF41s7mYOvVvIqSj8i4Q34b9%2BQwFfKhwE%3D) | CheapShark |
@@ -49,15 +58,6 @@
 | 12-28 21:41 | [Beholder（$0.99）](https://store.steampowered.com/app/475550) | CheapShark |
 | 12-28 21:41 | [Silverfall（$0.75）](https://store.steampowered.com/app/4420) | CheapShark |
 | 12-28 21:41 | [Men of War: Assault Squad（$0.94）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-28 21:41 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
-| 12-28 21:41 | [Sniper Ghost Warrior 2（$1.00）](https://store.steampowered.com/app/34870) | CheapShark |
-| 12-28 21:38 | [【出】750 出 Netcup RS1000 G12 美东正价年付版](https://www.nodeseek.com/post-1164638-1) | NodeSeek |
-| 12-28 21:28 | [收个软银VPS](https://www.nodeseek.com/post-1164637-1) | NodeSeek |
-| 12-28 21:13 | [antigravity突然重置了](https://www.nodeseek.com/post-1164636-1) | NodeSeek |
-| 12-28 21:12 | [［出］Datawave SG 月付12小鸡](https://www.nodeseek.com/post-1164635-1) | NodeSeek |
-| 12-28 21:07 | [收 云悠yunyoo 洛杉矶C.Pre CVM - Plus 号段要216的](https://www.nodeseek.com/post-1164634-1) | NodeSeek |
-| 12-28 21:07 | [想要的鸡一只都不见了](https://www.nodeseek.com/post-1164633-1) | NodeSeek |
-| 12-28 21:03 | [也许会得罪一些商家，但我还是想说，论坛90%以上的《真家宽》都只是ISP2级分发的住宅代理池](https://www.nodeseek.com/post-1164632-1) | NodeSeek |
 
 ## 源状态
 

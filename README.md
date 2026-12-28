@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-28 15:15Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-28 15:45Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,31 +8,33 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-28 15:11 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-28 15:11 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-28 15:11 | [Avatar Legends: The Fighting Game - Tagah Character Pack](https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/) | Steam 限免 |
-| 12-28 15:11 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-28 15:41 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-28 15:41 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-28 15:41 | [Avatar Legends: The Fighting Game - Tagah Character Pack](https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/) | Steam 限免 |
+| 12-28 15:41 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-28 15:39 | [名称：一斩苍穹 (2026) 更至24集 [4K][国漫/玄幻/动画]](https://t.me/yunpanxunlei/43330) | tg-yunpanxunlei |
+| 12-28 15:37 | [电子护照被破了](https://www.nodeseek.com/post-1164356-1) | NodeSeek |
+| 12-28 15:36 | [现在出这么高价买megabox pro的到底是什么群体](https://www.nodeseek.com/post-1164355-1) | NodeSeek |
+| 12-28 15:35 | [最近在看一部很久远的韩国爱情剧【爱的迫降】，感觉韩国文化好单薄，豆瓣评分却很高，说明什么呢？](https://www.nodeseek.com/post-1164354-1) | NodeSeek |
+| 12-28 15:35 | [名称：吞噬星空(2026) 更至256集 [4K][国漫][奇幻/动画]](https://t.me/yunpanxunlei/43329) | tg-yunpanxunlei |
+| 12-28 15:34 | [【NQ留档】搬瓦工 圣何塞 CN2 GIA [USCA_SJC5]](https://www.nodeseek.com/post-1164353-1) | NodeSeek |
+| 12-28 15:33 | [香港这么招D哥喜欢嘛？](https://www.nodeseek.com/post-1164352-1) | NodeSeek |
+| 12-28 15:33 | [打算出租个正价开的Claude pro](https://www.nodeseek.com/post-1164351-1) | NodeSeek |
+| 12-28 15:33 | [【送会员】全功能工具站上线，发一批会员兑换码，求提Bug/建议/需求](https://www.nodeseek.com/post-1164350-1) | NodeSeek |
+| 12-28 15:32 | [【出】有台VMISS.US.LA.9929，下月12号到期，有没有溢价空间！](https://www.nodeseek.com/post-1164349-1) | NodeSeek |
+| 12-28 15:31 | [不懂就问 大佬们说的P0到底是啥鸡](https://www.nodeseek.com/post-1164348-1) | NodeSeek |
+| 12-28 15:31 | [为什么老菲区gpt20x号有溢价？](https://www.nodeseek.com/post-1164347-1) | NodeSeek |
+| 12-28 15:30 | [还有特价win机吗？](https://www.nodeseek.com/post-1164346-1) | NodeSeek |
+| 12-28 15:30 | [问问各位大佬都是怎么买U的](https://www.nodeseek.com/post-1164345-1) | NodeSeek |
+| 12-28 15:30 | [芯片管制法案你说市场会变成啥样](https://www.nodeseek.com/post-1164344-1) | NodeSeek |
+| 12-28 15:28 | [【NQ+TQ】JoysolData：日本优化B-TCS 1Cores，2026-12-28](https://www.nodeseek.com/post-1164343-1) | NodeSeek |
+| 12-28 15:28 | [【车找人】spotify 阿根廷区，一年 75¥](https://www.nodeseek.com/post-1164342-1) | NodeSeek |
+| 12-28 15:27 | [【收】总价30 Joysol JP 日本优化 B-TCS 1T 15.99¥/月](https://www.nodeseek.com/post-1164340-1) | NodeSeek |
+| 12-28 15:25 | [关于tello在美基站激活后过了两天重新下发二维码激活的问题](https://www.nodeseek.com/post-1164339-1) | NodeSeek |
+| 12-28 15:25 | [出一台zouterjp28月付优惠鸡，216段](https://www.nodeseek.com/post-1164338-1) | NodeSeek |
+| 12-28 15:24 | [有没有佬安卓设备刷出Gemini Pro优惠的？](https://www.nodeseek.com/post-1164337-1) | NodeSeek |
+| 12-28 15:24 | [（只测不评）灵车Server44 双路Intel 4116 24核心48线程 128G内存 1T SSD+108T HDD $45/M](https://www.nodeseek.com/post-1164336-1) | NodeSeek |
 | 12-28 15:08 | [名称：魂环](https://t.me/shareAliyun/103157) | tg-sharealiyun |
-| 12-28 15:07 | [【留党察看】KFC JP T1](https://www.nodeseek.com/post-1164300-1) | NodeSeek |
-| 12-28 15:07 | [原来调优脚本真的有效，为甚么？](https://www.nodeseek.com/post-1164299-1) | NodeSeek |
-| 12-28 15:06 | [【NQ/TQ】新商家aiarks JPP Special 1.99$/月](https://www.nodeseek.com/post-1164298-1) | NodeSeek |
-| 12-28 15:05 | [昨晚闲的没事收了个megabox，电信网，说实话用起来和艾云的ggb毛区别没有，ip还不如艾云干净](https://www.nodeseek.com/post-1164297-1) | NodeSeek |
-| 12-28 15:05 | [某ITDOG开启了夜间访问保护](https://www.nodeseek.com/post-1164296-1) | NodeSeek |
-| 12-28 15:05 | [[出]一些吃灰小🐔](https://www.nodeseek.com/post-1164295-1) | NodeSeek |
-| 12-28 15:04 | [matomo统计太耗资源，但确实好用](https://www.nodeseek.com/post-1164294-1) | NodeSeek |
-| 12-28 15:03 | [EBSSystems家宽发生什么事了，有什么内幕消息吗，怎么今晚十几个扎堆在抛的？](https://www.nodeseek.com/post-1164293-1) | NodeSeek |
-| 12-28 14:58 | [linode 最高是多少赠金啊？](https://www.nodeseek.com/post-1164292-1) | NodeSeek |
-| 12-28 14:58 | [朋友的肥猫！](https://www.nodeseek.com/post-1164291-1) | NodeSeek |
-| 12-28 14:58 | [【出】溢价140出 BageVM Hong Kong Lite - TINY $20.65/年](https://www.nodeseek.com/post-1164290-1) | NodeSeek |
-| 12-28 14:58 | [日区学生720日元这个月自动续费了还没有收到退订邮件](https://www.nodeseek.com/post-1164288-1) | NodeSeek |
-| 12-28 14:58 | [【已出】Heptasky QHIX-500G 年付六折款 $86.40](https://www.nodeseek.com/post-1164287-1) | NodeSeek |
-| 12-28 14:57 | [【你有就收】oai赠金2.8/刀纯生图 日志可查！](https://www.nodeseek.com/post-1164286-1) | NodeSeek |
-| 12-28 14:57 | [【折价出】50元出移动快乐机 Gullo 新加坡 NAT，$3.5/年，2029年12月到期，剩余价值72元，NS邮箱push](https://www.nodeseek.com/post-1164285-1) | NodeSeek |
-| 12-28 14:57 | [半买半白嫖，包了一个月，如今要分开了，才发现她真好](https://www.nodeseek.com/post-1164284-1) | NodeSeek |
-| 12-28 14:56 | [新人上路，对于这个站有好多问题](https://www.nodeseek.com/post-1164283-1) | NodeSeek |
-| 12-28 14:56 | [【出鸡】320出EBSSystems美东Verizon家宽 $4.99/月](https://www.nodeseek.com/post-1164282-1) | NodeSeek |
-| 12-28 14:56 | [netcup eos 价格不便宜，测试账号一个月给200欧额度，8核16G100G 一个月差不多要80欧💶](https://www.nodeseek.com/post-1164281-1) | NodeSeek |
-| 12-28 14:54 | [【出】GoMami JPN.Pulse.Nano 年付8折款，剩余价值85折改邮](https://www.nodeseek.com/post-1164280-1) | NodeSeek |
 | 12-28 14:50 | [名称：仙逆 年番3(2026)【更173集】【4K.臻彩】【内嵌简中】【动画/奇幻】](https://t.me/yunpanxunlei/43328) | tg-yunpanxunlei |
 | 12-28 14:38 | [名称：心诉(2026)【更23集】【4K.SDR】【内嵌简中】【剧情/悬疑】【孙千/王阳】](https://t.me/yunpanxunlei/43327) | tg-yunpanxunlei |
 | 12-28 14:30 | [《漂流瓶》](https://t.me/YioveComplex/75792) | tg-yiove |
@@ -56,8 +58,6 @@
 | 12-28 14:14 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
 | 12-28 14:14 | [Bunnyhop（$0.00）](https://www.cheapshark.com/redirect?dealID=FJoR7btl%2Fq4Rnr3MqslNGDgn1eueozeJ0J9lE4lsVps%3D) | CheapShark |
 | 12-28 14:14 | [2064: Read Only Memories（$0.90）](https://store.steampowered.com/app/330820) | CheapShark |
-| 12-28 14:14 | [Two Skateboards Driving Simulator（$0.00）](https://www.cheapshark.com/redirect?dealID=8avSWkczJeITfrggMLttjsB3WogZrrUGHfD9SQq4S0A%3D) | CheapShark |
-| 12-28 14:14 | [Bury me, my Love（$0.47）](https://store.steampowered.com/app/808090) | CheapShark |
 
 ## 源状态
 

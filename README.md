@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-29 01:30Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-29 01:57Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,30 +8,32 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-29 01:27 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-29 01:27 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-29 01:27 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-29 01:23 | [【出】1Password 家庭版6年20元 个人版4年8.8元 ChatGPT Plus 115元 谷歌Gmail Telegram 苹果 Apple iD](https://www.nodeseek.com/post-1164822-1) | NodeSeek |
-| 12-29 01:23 | [按照GPT的尿性 大家知道要重置还不猛蹬 会不会被飞控或者降智](https://www.nodeseek.com/post-1164821-1) | NodeSeek |
-| 12-29 01:23 | [nexroute.com 无人驾驶 预警提示](https://www.nodeseek.com/post-1164820-1) | NodeSeek |
-| 12-29 01:23 | [讨论：假如对方机器是是论坛邮箱，被骗了，邮箱怎么处理呢？](https://www.nodeseek.com/post-1164819-1) | NodeSeek |
-| 12-29 01:23 | [溢价+200 收绿云 美西 7777 lax](https://www.nodeseek.com/post-1164818-1) | NodeSeek |
-| 12-29 01:22 | [电信广东星好像是QCI6？](https://www.nodeseek.com/post-1164817-1) | NodeSeek |
-| 12-29 01:22 | [溢价5000收 DMIT Shinagawa 品川199 840G](https://www.nodeseek.com/post-1164816-1) | NodeSeek |
-| 12-29 01:22 | [（水）今天的签到收益是1个鸡腿](https://www.nodeseek.com/post-1164815-1) | NodeSeek |
-| 12-29 01:21 | [[车找人] 台区 spotify（2/6)](https://www.nodeseek.com/post-1164814-1) | NodeSeek |
-| 12-29 01:21 | [国模订阅哪家性价比高](https://www.nodeseek.com/post-1164813-1) | NodeSeek |
-| 12-29 01:20 | [【车找人】ICloud国区2TB合租，4人车（当前缺1）每人500G](https://www.nodeseek.com/post-1164812-1) | NodeSeek |
-| 12-29 01:19 | [+200出 DMIT LAX.AN5.EB.TINY 12.98USD/月（那老哥以为是pro, 继续出）](https://www.nodeseek.com/post-1164810-1) | NodeSeek |
-| 12-29 01:18 | [gpt重置](https://www.nodeseek.com/post-1164809-1) | NodeSeek |
-| 12-29 01:18 | [Tibo:  明天还重置，大家加油蹬,  今天预告提前发的](https://www.nodeseek.com/post-1164808-1) | NodeSeek |
-| 12-29 01:17 | [收台dmit 的t1 53刀，香港和日本都可以](https://www.nodeseek.com/post-1164807-1) | NodeSeek |
-| 12-29 01:17 | [codex显示正在重新连接](https://www.nodeseek.com/post-1164806-1) | NodeSeek |
-| 12-29 01:17 | [Shandun HK 还没好么？这都第三天了。](https://www.nodeseek.com/post-1164805-1) | NodeSeek |
+| 12-29 01:55 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-29 01:55 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 01:55 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 01:52 | [慢讯 哈基米重置了](https://www.nodeseek.com/post-1164894-1) | NodeSeek |
+| 12-29 01:51 | [OVH的机子交付了还能改硬件吗。](https://www.nodeseek.com/post-1164893-1) | NodeSeek |
+| 12-29 01:51 | [GPT 这个重置 太爽了。](https://www.nodeseek.com/post-1164892-1) | NodeSeek |
+| 12-29 01:50 | [【+1400收】OVH-KS-STOR（法国GRA机房），10G上下对等，IE区+500G（SSD）+4*6T（HDD）](https://www.nodeseek.com/post-1164891-1) | NodeSeek |
+| 12-29 01:50 | [Photon 美国号码 $15 赠金抵扣，约 7 个月免费（需绑卡，实测）](https://www.nodeseek.com/post-1164890-1) | NodeSeek |
+| 12-29 01:50 | [请问大家这个bot怎么使用](https://www.nodeseek.com/post-1164889-1) | NodeSeek |
+| 12-29 01:50 | [[剩余出] DataWave FRA 9929 BF-B](https://www.nodeseek.com/post-1164888-1) | NodeSeek |
+| 12-29 01:50 | [Exos 特价 10Gbps 独服测试](https://www.nodeseek.com/post-1164887-1) | NodeSeek |
+| 12-29 01:50 | [从今天开始拥有自己的美国家宽落地咯（自用不炒）](https://www.nodeseek.com/post-1164885-1) | NodeSeek |
+| 12-29 01:49 | [我的ONE NZ的app 登录不上了，有其他坛友遇到吗？](https://www.nodeseek.com/post-1164884-1) | NodeSeek |
+| 12-29 01:48 | [ios 有什么 ssh 工具吗](https://www.nodeseek.com/post-1164883-1) | NodeSeek |
+| 12-29 01:47 | [bybit卡不允许0元订阅gpt了，换ip各位有解决方案么](https://www.nodeseek.com/post-1164882-1) | NodeSeek |
+| 12-29 01:47 | [claude 还有稳定用的办法嘛？ 除了日不落计划](https://www.nodeseek.com/post-1164881-1) | NodeSeek |
+| 12-29 01:46 | [名称：黑雾杀机](https://t.me/shareAliyun/103163) | tg-sharealiyun |
+| 12-29 01:45 | [【出】明盘60出台datawave SG新加坡 12/月](https://www.nodeseek.com/post-1164880-1) | NodeSeek |
+| 12-29 01:45 | [130天了，还有IP没有放出来的吗？](https://www.nodeseek.com/post-1164879-1) | NodeSeek |
+| 12-29 01:45 | [已出  shandun US pre 三网优化 4刀款](https://www.nodeseek.com/post-1164878-1) | NodeSeek |
+| 12-29 01:45 | [老中护照的 RSA好像被 gank 了 ?](https://www.nodeseek.com/post-1164877-1) | NodeSeek |
+| 12-29 01:44 | [[出]VMISS的US.LA.TRI.Core](https://www.nodeseek.com/post-1164876-1) | NodeSeek |
+| 12-29 01:44 | [【NQ+TQ】记录云悠洛杉矶C.Pre CVM - Basic](https://www.nodeseek.com/post-1164875-1) | NodeSeek |
+| 12-29 01:43 | [各位怎么用 Muse、grok bot、claude duet 这种工具呢？](https://www.nodeseek.com/post-1164874-1) | NodeSeek |
+| 12-29 01:42 | [名称：慕课网 - (新升级)RN入门到进阶，打造高质量上线App](https://t.me/shareAliyun/103162) | tg-sharealiyun |
 | 12-29 01:17 | [名称：慕课网 - Selenium3与Python3实战Web自动化测试框架](https://t.me/shareAliyun/103161) | tg-sharealiyun |
-| 12-29 01:16 | [喜提上榜，话说有没有 esim 或者别的倒爷目录](https://www.nodeseek.com/post-1164804-1) | NodeSeek |
-| 12-29 01:16 | [Claude 偷窥了你什么，逆向 防封](https://www.nodeseek.com/post-1164803-1) | NodeSeek |
-| 12-29 01:15 | [美区playpass人找长期车](https://www.nodeseek.com/post-1164802-1) | NodeSeek |
 | 12-29 01:05 | [名称：慕课网 - 结合编程学数学 专为程序员设计的线性代数](https://t.me/shareAliyun/103160) | tg-sharealiyun |
 | 12-29 01:03 | [名称：第二个信号 두번째 시그널 (2026) [1080P] [内封简繁] [全8集] [附第1季]](https://t.me/yunpanxunlei/43354) | tg-yunpanxunlei |
 | 12-29 00:58 | [名称：家在澳门 (2026) [WEB-4K] [国语中字] [更至13集]](https://t.me/yunpanxunlei/43353) | tg-yunpanxunlei |
@@ -56,8 +58,6 @@
 | 12-28 23:38 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
 | 12-28 23:38 | [Bunnyhop（$0.00）](https://www.cheapshark.com/redirect?dealID=FJoR7btl%2Fq4Rnr3MqslNGDgn1eueozeJ0J9lE4lsVps%3D) | CheapShark |
 | 12-28 23:38 | [2064: Read Only Memories（$0.90）](https://store.steampowered.com/app/330820) | CheapShark |
-| 12-28 23:38 | [Two Skateboards Driving Simulator（$0.00）](https://www.cheapshark.com/redirect?dealID=8avSWkczJeITfrggMLttjsB3WogZrrUGHfD9SQq4S0A%3D) | CheapShark |
-| 12-28 23:38 | [Bury me, my Love（$0.47）](https://store.steampowered.com/app/808090) | CheapShark |
 
 ## 源状态
 

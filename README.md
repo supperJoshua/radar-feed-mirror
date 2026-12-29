@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-29 20:26Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-29 20:55Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,10 +8,19 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-29 20:22 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-29 20:22 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-29 20:22 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-29 20:13 | [不再神秘的乌克兰神秘家宽 Astra Cloud](https://www.nodeseek.com/post-1167184-1) | NodeSeek |
+| 12-29 20:52 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-29 20:52 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 20:52 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 20:42 | [有没有壮🐻](https://www.nodeseek.com/post-1167190-1) | NodeSeek |
+| 12-29 20:36 | [疑似ai参与抽奖小号](https://www.nodeseek.com/post-1167189-1) | NodeSeek |
+| 12-29 20:35 | [德国沃达丰挂vohive的时候要注意一下](https://www.nodeseek.com/post-1167188-1) | NodeSeek |
+| 12-29 20:30 | [《漂流瓶》](https://t.me/YioveComplex/75831) | tg-yiove |
+| 12-29 20:30 | [《漂流瓶》](https://t.me/YioveComplex/75829) | tg-yiove |
+| 12-29 20:30 | [《漂流瓶》](https://t.me/YioveComplex/75830) | tg-yiove |
+| 12-29 20:27 | [BEROHOST 9950X DE 4c16g 测试](https://www.nodeseek.com/post-1167187-1) | NodeSeek |
+| 12-29 20:23 | [N站鸡腿是不是跟我无缘](https://www.nodeseek.com/post-1167186-1) | NodeSeek |
+| 12-29 20:20 | [INDEXHOSTING 7950X3D DE 2c8g 测试](https://www.nodeseek.com/post-1167185-1) | NodeSeek |
+| 12-29 20:13 | [【扒一下】3.3欧 乌克兰家宽 Astra Cloud（AS49824）背景与全段IP质量分析（另收DMIT HKG.AS3.Pro.TINY）](https://www.nodeseek.com/post-1167184-1) | NodeSeek |
 | 12-29 20:13 | [有没有佬出65欧续费的rise s 9700x 64g的](https://www.nodeseek.com/post-1167183-1) | NodeSeek |
 | 12-29 20:10 | [话术NS没有官方APP吗](https://www.nodeseek.com/post-1167182-1) | NodeSeek |
 | 12-29 20:07 | [收一台绿云 GreenCloud 香港 DC1](https://www.nodeseek.com/post-1167181-1) | NodeSeek |
@@ -25,12 +34,6 @@
 | 12-29 19:39 | [大晚上好冷怎么办？](https://www.nodeseek.com/post-1167173-1) | NodeSeek |
 | 12-29 19:35 | [次把撒真的蛮屌的 cloudnium SEA 电信晚高峰也有500mbps 优化线路可能真的是伪需求了](https://www.nodeseek.com/post-1167172-1) | NodeSeek |
 | 12-29 19:34 | [bybit卡可以开免费GPT Business吗](https://www.nodeseek.com/post-1167171-1) | NodeSeek |
-| 12-29 19:29 | [+100收一个绿云1313美国区或+168收一个1313 sjc区,pm](https://www.nodeseek.com/post-1167170-1) | NodeSeek |
-| 12-29 19:29 | [【TQ】VMR L3](https://www.nodeseek.com/post-1167169-1) | NodeSeek |
-| 12-29 19:28 | [【NQ】VMR L3](https://www.nodeseek.com/post-1167168-1) | NodeSeek |
-| 12-29 19:26 | [【收】Azure GPT / AI Studio / Gemini / Claude 官方额度，跑多少付多少](https://www.nodeseek.com/post-1167167-1) | NodeSeek |
-| 12-29 19:23 | [【出】500+剩余价值出netcup rs1000 g9.5德国翻倍](https://www.nodeseek.com/post-1167166-1) | NodeSeek |
-| 12-29 19:18 | [zouter jp的国际互联是不是不是太好](https://www.nodeseek.com/post-1167165-1) | NodeSeek |
 | 12-29 19:17 | [名称：心诉(2026)【30集全】【4K.SDR】【内嵌简中】【剧情/悬疑】【孙千/王阳】](https://t.me/yunpanxunlei/43408) | tg-yunpanxunlei |
 | 12-29 18:58 | [名称：紫色大丽花(2026)【更08集】【4K.HQ.HDR/4K】【高码率】【内嵌简中】【贾静雯/陈靖可】](https://t.me/yunpanxunlei/43407) | tg-yunpanxunlei |
 | 12-29 18:54 | [名称：大王别慌张2/大王别慌张 第二季(2026)【更19集】【4K.HDR】【内嵌简中】【喜剧/古装】【附第一季】](https://t.me/yunpanxunlei/43406) | tg-yunpanxunlei |
@@ -55,9 +58,6 @@
 | 12-29 14:30 | [《漂流瓶》](https://t.me/YioveComplex/75825) | tg-yiove |
 | 12-29 14:30 | [《漂流瓶》](https://t.me/YioveComplex/75824) | tg-yiove |
 | 12-29 14:30 | [《漂流瓶》](https://t.me/YioveComplex/75823) | tg-yiove |
-| 12-29 14:26 | [名称：广州风云(2026) 4K 更新至30集](https://t.me/shareAliyun/103185) | tg-sharealiyun |
-| 12-29 14:24 | [名称：心诉(2026) 4K 更新至30集完结](https://t.me/shareAliyun/103184) | tg-sharealiyun |
-| 12-29 14:08 | [名称：吸血鬼莱斯特](https://t.me/shareAliyun/103183) | tg-sharealiyun |
 
 ## 源状态
 

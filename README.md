@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-29 22:22Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-29 22:51Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,9 +8,14 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-29 22:20 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-29 22:20 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-29 22:20 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 22:48 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-29 22:48 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 22:48 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 22:44 | [60包push出，shandun9929 uk，3刀月付](https://www.nodeseek.com/post-1167217-1) | NodeSeek |
+| 12-29 22:43 | [原价收个smarthost jp 10.95刀](https://www.nodeseek.com/post-1167216-1) | NodeSeek |
+| 12-29 22:30 | [《漂流瓶》](https://t.me/YioveComplex/75834) | tg-yiove |
+| 12-29 22:30 | [《漂流瓶》](https://t.me/YioveComplex/75833) | tg-yiove |
+| 12-29 22:30 | [《漂流瓶》](https://t.me/YioveComplex/75832) | tg-yiove |
 | 12-29 22:20 | [The Survivalists（$0.00）](https://store.steampowered.com/app/897450) | CheapShark |
 | 12-29 22:20 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 12-29 22:20 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
@@ -53,11 +58,6 @@
 | 12-29 22:20 | [Blackguards 2（$0.99）](https://store.steampowered.com/app/314830) | CheapShark |
 | 12-29 22:08 | [各位彦祖,月付50刀内,香港不限流量的三网线路鸡有那些](https://www.nodeseek.com/post-1167215-1) | NodeSeek |
 | 12-29 22:06 | [大牛手搓开源微信，建议先找个律师](https://www.nodeseek.com/post-1167214-1) | NodeSeek |
-| 12-29 22:03 | [重新+200收jcoud high01](https://www.nodeseek.com/post-1167213-1) | NodeSeek |
-| 12-29 22:01 | [什么时候有国内能用的u卡就好了](https://www.nodeseek.com/post-1167212-1) | NodeSeek |
-| 12-29 22:00 | [神秘小众变态奇妙家宽](https://www.nodeseek.com/post-1167211-1) | NodeSeek |
-| 12-29 22:00 | [Tibo 今天8点重置之后还可能再来吗？](https://www.nodeseek.com/post-1167210-1) | NodeSeek |
-| 12-29 21:55 | [有没有人去逆向分析一下豆包输入法](https://www.nodeseek.com/post-1167209-1) | NodeSeek |
 
 ## 源状态
 

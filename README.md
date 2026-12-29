@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-29 21:26Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-29 21:54Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,6 +8,16 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
+| 12-29 21:51 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-29 21:51 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 21:51 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 21:47 | [【NQ】M1pro 32g 神秘物理鸡](https://www.nodeseek.com/post-1167207-1) | NodeSeek |
+| 12-29 21:44 | [🤣 2026 年开源模型下载量统计](https://www.nodeseek.com/post-1167206-1) | NodeSeek |
+| 12-29 21:39 | [我的2026,多图流量高危预警!](https://www.nodeseek.com/post-1167205-1) | NodeSeek |
+| 12-29 21:39 | [求亚太移动快乐机，最近太卡了](https://www.nodeseek.com/post-1167204-1) | NodeSeek |
+| 12-29 21:34 | [运维真的是最轻松的工作!](https://www.nodeseek.com/post-1167203-1) | NodeSeek |
+| 12-29 21:32 | [PPF这是把补货频道当广告用了吗](https://www.nodeseek.com/post-1167202-1) | NodeSeek |
+| 12-29 21:26 | [claude两倍这么耐蹬吗](https://www.nodeseek.com/post-1167201-1) | NodeSeek |
 | 12-29 21:26 | [The Survivalists（$0.00）](https://store.steampowered.com/app/897450) | CheapShark |
 | 12-29 21:26 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 12-29 21:26 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
@@ -48,16 +58,6 @@
 | 12-29 21:26 | [Men of War: Assault Squad（$0.94）](https://store.steampowered.com/app/64000) | CheapShark |
 | 12-29 21:26 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
 | 12-29 21:26 | [Sniper Ghost Warrior 2（$1.00）](https://store.steampowered.com/app/34870) | CheapShark |
-| 12-29 21:21 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-29 21:21 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-29 21:21 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-29 21:09 | [微信聊天记录云端备份人人都有吗](https://www.nodeseek.com/post-1167199-1) | NodeSeek |
-| 12-29 21:05 | [【收】溢价 500 收绿云东京软银 VDS 21.6刀 / 溢价 1500 收 10.8刀款 原邮包中介](https://www.nodeseek.com/post-1167198-1) | NodeSeek |
-| 12-29 21:03 | [神秘乌克兰家宽astra](https://www.nodeseek.com/post-1167197-1) | NodeSeek |
-| 12-29 20:56 | [自己傻逼了水个帖](https://www.nodeseek.com/post-1167196-1) | NodeSeek |
-| 12-29 20:54 | [伤心的云-战力云Lv4，晚高峰切路由4837](https://www.nodeseek.com/post-1167195-1) | NodeSeek |
-| 12-29 20:53 | [微信开始测试聊天记录云备份](https://www.nodeseek.com/post-1167194-1) | NodeSeek |
-| 12-29 20:52 | [各位大佬，绿云到底有没有放出过日本软银的1313鸡](https://www.nodeseek.com/post-1167193-1) | NodeSeek |
 
 ## 源状态
 

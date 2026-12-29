@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-29 13:02Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-29 13:33Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,29 +8,33 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-29 12:58 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-29 12:58 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-29 12:58 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-29 12:54 | [【NQ】绿云软银2222](https://www.nodeseek.com/post-1166557-1) | NodeSeek |
-| 12-29 12:54 | [收ovh sys-1](https://www.nodeseek.com/post-1166556-1) | NodeSeek |
-| 12-29 12:54 | [[NQ]YunYoo 三周年 · 日本东京Lite](https://www.nodeseek.com/post-1166555-1) | NodeSeek |
-| 12-29 12:53 | [收到绿云greencloud 维护邮件](https://www.nodeseek.com/post-1166554-1) | NodeSeek |
-| 12-29 12:53 | [收纽约大学校友邮箱](https://www.nodeseek.com/post-1166553-1) | NodeSeek |
-| 12-29 12:53 | [求推荐u卡](https://www.nodeseek.com/post-1166552-1) | NodeSeek |
-| 12-29 12:52 | [+40 出云悠三周年 · 日本东京Lite](https://www.nodeseek.com/post-1166550-1) | NodeSeek |
-| 12-29 12:52 | [NQ/TQ 總花費破萬的小秘書hk perf harbor](https://www.nodeseek.com/post-1166549-1) | NodeSeek |
-| 12-29 12:52 | [关于鹈鹕思考开多高？](https://www.nodeseek.com/post-1166548-1) | NodeSeek |
-| 12-29 12:52 | [GPT是不是pro取消后，还能用几天？](https://www.nodeseek.com/post-1166547-1) | NodeSeek |
-| 12-29 12:51 | [push出 OVH IE区 KS-LE-B 小满贯 1270V6 32G 1.92T x 2 波兰机房](https://www.nodeseek.com/post-1166546-1) | NodeSeek |
-| 12-29 12:51 | [（车找人）美区Google ultra20X](https://www.nodeseek.com/post-1166545-1) | NodeSeek |
-| 12-29 12:51 | [（不知道方法）OpenAI漏洞！！！codex无限使用astra6.3！！！](https://www.nodeseek.com/post-1166544-1) | NodeSeek |
-| 12-29 12:50 | [平安夜晚上撬开的龟壳，昨天二验](https://www.nodeseek.com/post-1166543-1) | NodeSeek |
-| 12-29 12:50 | [谭秦东去世了，那些各种补救/补药现在怎么样了？](https://www.nodeseek.com/post-1166542-1) | NodeSeek |
-| 12-29 12:50 | [嘿嘿，终于lv2了](https://www.nodeseek.com/post-1166541-1) | NodeSeek |
-| 12-29 12:49 | [我要怎么曝光这个muse骗子，骗了我650U](https://www.nodeseek.com/post-1166540-1) | NodeSeek |
-| 12-29 12:49 | [谷歌日区学生pro独享反重力40r/月](https://www.nodeseek.com/post-1166539-1) | NodeSeek |
-| 12-29 12:49 | [[Netflix][网飞][奈菲][合租][车找人] 4K HDR最高版本 老车补一人](https://www.nodeseek.com/post-1166538-1) | NodeSeek |
-| 12-29 12:47 | [现在想要wise卡最好的路径就是那个英区企业号是吗](https://www.nodeseek.com/post-1166537-1) | NodeSeek |
+| 12-29 13:28 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-29 13:28 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 13:28 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 13:27 | [名称：遮天 年番4(2026) 4K 更新至196集](https://t.me/yunpanxunlei/43393) | tg-yunpanxunlei |
+| 12-29 13:24 | [怎么最近好像各家都在上sg的机子](https://www.nodeseek.com/post-1166624-1) | NodeSeek |
+| 12-29 13:23 | [akile 半个月了提现申请仍旧不处理](https://www.nodeseek.com/post-1166623-1) | NodeSeek |
+| 12-29 13:23 | [看到一张梗图，笑死我了](https://www.nodeseek.com/post-1166622-1) | NodeSeek |
+| 12-29 13:23 | [找一个车](https://www.nodeseek.com/post-1166621-1) | NodeSeek |
+| 12-29 13:23 | [【NQ】PPFlight LIFT S3 存档](https://www.nodeseek.com/post-1166620-1) | NodeSeek |
+| 12-29 13:23 | [原价出个PPFlight LITE S2](https://www.nodeseek.com/post-1166619-1) | NodeSeek |
+| 12-29 13:23 | [[测]猫彦祖 32.95 EUR (Annually)](https://www.nodeseek.com/post-1166618-1) | NodeSeek |
+| 12-29 13:21 | [名称：一念永恒 完结季(2026) 4K 更新至26集](https://t.me/yunpanxunlei/43392) | tg-yunpanxunlei |
+| 12-29 13:20 | [刚收了个vipcloud的圣诞鸡，我看口子是60m的，他家有什么不成文的规定吗？限速之类的](https://www.nodeseek.com/post-1166617-1) | NodeSeek |
+| 12-29 13:20 | [收一个muse老号](https://www.nodeseek.com/post-1166616-1) | NodeSeek |
+| 12-29 13:19 | [bero圣诞鸡、周年庆鸡区别。](https://www.nodeseek.com/post-1166615-1) | NodeSeek |
+| 12-29 13:19 | [绿云发邮件了，要在面板里重启](https://www.nodeseek.com/post-1166614-1) | NodeSeek |
+| 12-29 13:19 | [买了voxi优惠码怎么开卡呢](https://www.nodeseek.com/post-1166613-1) | NodeSeek |
+| 12-29 13:18 | [【快讯】Panstar 上新原生ip SG 39.99刀/每年](https://www.nodeseek.com/post-1166612-1) | NodeSeek |
+| 12-29 13:18 | [甲骨文的ARM能用来做什么](https://www.nodeseek.com/post-1166611-1) | NodeSeek |
+| 12-29 13:18 | [cliproxy的IP拿来临时用如何](https://www.nodeseek.com/post-1166610-1) | NodeSeek |
+| 12-29 13:17 | [前几天有个人秀他的博客 打开全是动画特效特别卡的那个帖子发下？](https://www.nodeseek.com/post-1166608-1) | NodeSeek |
+| 12-29 13:17 | [DMIT大妈的机器aff会一直吃吗？](https://www.nodeseek.com/post-1166607-1) | NodeSeek |
+| 12-29 13:17 | [Panstar LAXpre Nano DC1 停机一天了](https://www.nodeseek.com/post-1166606-1) | NodeSeek |
+| 12-29 13:16 | [10R收个wap.ac台湾独立IPV6](https://www.nodeseek.com/post-1166605-1) | NodeSeek |
+| 12-29 13:16 | [BERO Ryzen 2C8G 4.9o（2028-01-07 到期 / 340元官方Push）](https://www.nodeseek.com/post-1166604-1) | NodeSeek |
+| 12-29 13:07 | [名称：墨西哥 1986：主办大作战](https://t.me/shareAliyun/103182) | tg-sharealiyun |
+| 12-29 13:01 | [名称：隐瞒之事‎ (2026) 【更18集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】](https://t.me/yunpanxunlei/43391) | tg-yunpanxunlei |
 | 12-29 12:40 | [名称：寻找哈利：魔法背后的匠心 (2026) 4K WEB-DL 中文字幕 H265 DDP 5.1](https://t.me/yunpanxunlei/43390) | tg-yunpanxunlei |
 | 12-29 12:40 | [名称：妈妈又要嫁！ (2026) 1080p WEB-DL 中文字幕 H264 AAC 2.0](https://t.me/yunpanxunlei/43389) | tg-yunpanxunlei |
 | 12-29 12:30 | [《漂流瓶》](https://t.me/YioveComplex/75822) | tg-yiove |
@@ -54,10 +58,6 @@
 | 12-29 11:46 | [名称：【PC游戏】《死亡搁浅2：冥滩之上》 数字豪华版官中-全DLC](https://t.me/shareAliyun/103172) | tg-sharealiyun |
 | 12-29 11:46 | [名称：【PC游戏】《黎明行者之血》豪华中文-全DLC+预购特典](https://t.me/shareAliyun/103171) | tg-sharealiyun |
 | 12-29 11:45 | [名称：【PC游戏】《刺客信条：黑旗 记忆重置》豪华版官方中文全DLC（VBS2.0.1一键启动）](https://t.me/shareAliyun/103170) | tg-sharealiyun |
-| 12-29 11:45 | [名称：明日乐园 末日乐园(2026)【4K.HDR.60fps】【内封简中】【更09集】【悬疑/奇幻】【钟楚曦/尹昉】](https://t.me/yunpanxunlei/43382) | tg-yunpanxunlei |
-| 12-29 11:43 | [名称：广州风云 广州十三行(2026)【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更30集】【剧情/古装】【朱亚文/俞灏明】](https://t.me/yunpanxunlei/43381) | tg-yunpanxunlei |
-| 12-29 11:18 | [名称：士兵荣耀 (2026) [WEB-4K] [国语中字] [更至4集]](https://t.me/yunpanxunlei/43380) | tg-yunpanxunlei |
-| 12-29 11:12 | [名称：新聊斋 (2026)剧情 爱情 奇幻 张淼怡 4KHDR60FPS 更新32集](https://t.me/yunpanxunlei/43379) | tg-yunpanxunlei |
 
 ## 源状态
 

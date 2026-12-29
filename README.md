@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-29 14:01Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-29 14:30Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,29 +8,32 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-29 13:58 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-29 13:58 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-29 13:58 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-29 13:54 | [微软 CEO 纳德拉发文质疑 AI 能否真正改善普通人生活](https://www.nodeseek.com/post-1166704-1) | NodeSeek |
-| 12-29 13:54 | [🍉又有人到lowendtalk丢人现眼了](https://www.nodeseek.com/post-1166703-1) | NodeSeek |
-| 12-29 13:54 | [免费chatgpt pro100那些人上车了](https://www.nodeseek.com/post-1166702-1) | NodeSeek |
-| 12-29 13:53 | [+50收一台PPFlight LIFT S2](https://www.nodeseek.com/post-1166701-1) | NodeSeek |
-| 12-29 13:53 | [CDT求助](https://www.nodeseek.com/post-1166700-1) | NodeSeek |
-| 12-29 13:53 | [【TQ】panstar LAXPre.DC2 Nano晚高峰存档](https://www.nodeseek.com/post-1166699-1) | NodeSeek |
-| 12-29 13:52 | [有没有冷门体验不错的三网各自优化，推荐一下](https://www.nodeseek.com/post-1166698-1) | NodeSeek |
-| 12-29 13:52 | [30收个v6vps v4   4.79](https://www.nodeseek.com/post-1166697-1) | NodeSeek |
-| 12-29 13:51 | [【TQ】Saltyfish FRA 测试存档](https://www.nodeseek.com/post-1166696-1) | NodeSeek |
-| 12-29 13:50 | [「收」临期GPT PRO账号](https://www.nodeseek.com/post-1166695-1) | NodeSeek |
-| 12-29 13:50 | [【收】+750 收251刀奶爸neburst hk 或者 + 200收个季付69.9刀](https://www.nodeseek.com/post-1166694-1) | NodeSeek |
-| 12-29 13:50 | [〖出〗六六云美国三网 CN2 GIA](https://www.nodeseek.com/post-1166693-1) | NodeSeek |
-| 12-29 13:49 | [这个假软件是怎么回事](https://www.nodeseek.com/post-1166692-1) | NodeSeek |
-| 12-29 13:49 | [收 bero12o  1c2g20g v4v6](https://www.nodeseek.com/post-1166691-1) | NodeSeek |
-| 12-29 13:49 | [收一個DigitalOcean老號](https://www.nodeseek.com/post-1166690-1) | NodeSeek |
-| 12-29 13:48 | [现在有没有比较好的大流量CPU和内存机器](https://www.nodeseek.com/post-1166689-1) | NodeSeek |
-| 12-29 13:48 | [逆天akile官网](https://www.nodeseek.com/post-1166688-1) | NodeSeek |
-| 12-29 13:48 | [chatgpt pro100会员 gpt6.3astra 鹈鹕测试](https://www.nodeseek.com/post-1166687-1) | NodeSeek |
-| 12-29 13:48 | [gemini的neon容量也不足啊](https://www.nodeseek.com/post-1166686-1) | NodeSeek |
-| 12-29 13:47 | [出 4299 华为云 沪日 IEPL 预售](https://www.nodeseek.com/post-1166685-1) | NodeSeek |
+| 12-29 14:27 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-29 14:27 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 14:27 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 14:24 | [名称：心诉(2026) 4K 更新至30集完结](https://t.me/shareAliyun/103184) | tg-sharealiyun |
+| 12-29 14:23 | [今天开了一张voxi卡](https://www.nodeseek.com/post-1166767-1) | NodeSeek |
+| 12-29 14:22 | [佬们，你们出门在外有电量和流量焦虑吗？](https://www.nodeseek.com/post-1166766-1) | NodeSeek |
+| 12-29 14:22 | [【复测留档】PQS 彰化 HiNet 动态家宽 600M｜晚高峰](https://www.nodeseek.com/post-1166765-1) | NodeSeek |
+| 12-29 14:21 | [Muse机器人福利](https://www.nodeseek.com/post-1166764-1) | NodeSeek |
+| 12-29 14:21 | [今天没挨老婆骂](https://www.nodeseek.com/post-1166763-1) | NodeSeek |
+| 12-29 14:21 | [V.PS Performance补货&涨价](https://www.nodeseek.com/post-1166762-1) | NodeSeek |
+| 12-29 14:21 | [【NQ】V6VPS 0.48刀/月](https://www.nodeseek.com/post-1166761-1) | NodeSeek |
+| 12-29 14:20 | [[车找人]美西 ATT 商宽合租 5 人车](https://www.nodeseek.com/post-1166760-1) | NodeSeek |
+| 12-29 14:20 | [【TQ】v6vps HK 独立v4 300mbps 晚高](https://www.nodeseek.com/post-1166759-1) | NodeSeek |
+| 12-29 14:20 | [腾讯版 Muse，内测申请入口开了](https://www.nodeseek.com/post-1166758-1) | NodeSeek |
+| 12-29 14:20 | [美区礼品卡万事达卡风控多久会解除？](https://www.nodeseek.com/post-1166757-1) | NodeSeek |
+| 12-29 14:19 | [出2FA谷歌gmail邮箱，GV，TextNow，TextPlus](https://www.nodeseek.com/post-1166756-1) | NodeSeek |
+| 12-29 14:18 | [10出 牛马云 / cloudnium 0.79 la NS邮箱转移](https://www.nodeseek.com/post-1166755-1) | NodeSeek |
+| 12-29 14:17 | [联通mjj还是猛，以前亚太快乐鸡，再也不能猛猛快乐了](https://www.nodeseek.com/post-1166754-1) | NodeSeek |
+| 12-29 14:17 | [[NQ+TQ] 【晚高峰】云悠 yunyoo 洛杉矶C.Std.T - Plus](https://www.nodeseek.com/post-1166753-1) | NodeSeek |
+| 12-29 14:17 | [这种情况如何处理？](https://www.nodeseek.com/post-1166752-1) | NodeSeek |
+| 12-29 14:17 | [datawave SG新加坡 12/月和新的每月15，是什么配置流量](https://www.nodeseek.com/post-1166751-1) | NodeSeek |
+| 12-29 14:16 | [【NQ】 Lyerhost US2-ISP Lite 2.3u/m](https://www.nodeseek.com/post-1166750-1) | NodeSeek |
+| 12-29 14:15 | [萨摩耶音乐站用户大合唱开启，50个邀请码先到先得](https://www.nodeseek.com/post-1166749-1) | NodeSeek |
+| 12-29 14:15 | [出 总价20 Shandun US Premium 200M-500G 4刀月付 三网优化
+154.7.176号段  1.6到期 剩余100g](https://www.nodeseek.com/post-1166747-1) | NodeSeek |
+| 12-29 14:08 | [名称：吸血鬼莱斯特](https://t.me/shareAliyun/103183) | tg-sharealiyun |
 | 12-29 13:27 | [名称：遮天 年番4(2026) 4K 更新至196集](https://t.me/yunpanxunlei/43393) | tg-yunpanxunlei |
 | 12-29 13:21 | [名称：一念永恒 完结季(2026) 4K 更新至26集](https://t.me/yunpanxunlei/43392) | tg-yunpanxunlei |
 | 12-29 13:07 | [名称：墨西哥 1986：主办大作战](https://t.me/shareAliyun/103182) | tg-sharealiyun |
@@ -56,8 +59,6 @@
 | 12-29 11:46 | [名称：【PC游戏】《男性止步！美女公寓的秘密》免安装中文版下载](https://t.me/shareAliyun/103174) | tg-sharealiyun |
 | 12-29 11:46 | [名称：【PC游戏】《全面战争：三国》官中-全DLC](https://t.me/shareAliyun/103173) | tg-sharealiyun |
 | 12-29 11:46 | [名称：【PC游戏】《死亡搁浅2：冥滩之上》 数字豪华版官中-全DLC](https://t.me/shareAliyun/103172) | tg-sharealiyun |
-| 12-29 11:46 | [名称：【PC游戏】《黎明行者之血》豪华中文-全DLC+预购特典](https://t.me/shareAliyun/103171) | tg-sharealiyun |
-| 12-29 11:45 | [名称：【PC游戏】《刺客信条：黑旗 记忆重置》豪华版官方中文全DLC（VBS2.0.1一键启动）](https://t.me/shareAliyun/103170) | tg-sharealiyun |
 
 ## 源状态
 

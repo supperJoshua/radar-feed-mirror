@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-29 00:32Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-29 01:01Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,32 +8,33 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-29 00:31 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-29 00:31 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-29 00:31 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-29 00:30 | [数字生命卡兹克分享AI辅助短视频制作全套工作流](https://www.nodeseek.com/post-1164735-1) | NodeSeek |
+| 12-29 00:58 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-29 00:58 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 00:58 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 00:52 | [现在美国想买紫卡只能ebay吗？还有什么渠道？](https://www.nodeseek.com/post-1164760-1) | NodeSeek |
+| 12-29 00:52 | [名称：PSYREN 决战游戏 PSYREN -サイレン- (2026) [1080P] [内封简繁] [更至10集]](https://t.me/yunpanxunlei/43352) | tg-yunpanxunlei |
+| 12-29 00:51 | [免费两个月 gemini pro 呀](https://www.nodeseek.com/post-1164759-1) | NodeSeek |
+| 12-29 00:51 | [都是套路：Cuba 袭击前，Polymarket 新账户激增](https://www.nodeseek.com/post-1164758-1) | NodeSeek |
+| 12-29 00:49 | [Gemini也重置了](https://www.nodeseek.com/post-1164757-1) | NodeSeek |
+| 12-29 00:48 | [想骂人 被Muse弄丢一台4C8G小鸡](https://www.nodeseek.com/post-1164756-1) | NodeSeek |
+| 12-29 00:45 | [聊聊大模型推理为什么首字慢、后面快：预填充和解码的区别](https://www.nodeseek.com/post-1164755-1) | NodeSeek |
+| 12-29 00:45 | [Ava.hosting中奖鸡有人要吗](https://www.nodeseek.com/post-1164754-1) | NodeSeek |
+| 12-29 00:44 | [一个月精品TEAM 0刀单席位母号](https://www.nodeseek.com/post-1164753-1) | NodeSeek |
+| 12-29 00:44 | [「NQ留档」v.ps HK Performance](https://www.nodeseek.com/post-1164752-1) | NodeSeek |
+| 12-29 00:43 | [【慢收】150收taxi SG isp 10刀/年](https://www.nodeseek.com/post-1164751-1) | NodeSeek |
+| 12-29 00:42 | [看到有个《NodeSeek 倒爷名录》，忍不住了，我也想上榜+加入炒鸡队伍，现在还来得及吗？](https://www.nodeseek.com/post-1164750-1) | NodeSeek |
+| 12-29 00:42 | [muse注册](https://www.nodeseek.com/post-1164749-1) | NodeSeek |
+| 12-29 00:41 | [【出】6R 云悠YUNYOO洛杉矶C.Std.T - Plus](https://www.nodeseek.com/post-1164748-1) | NodeSeek |
+| 12-29 00:40 | [TIBO 哈机米组团偷袭](https://www.nodeseek.com/post-1164746-1) | NodeSeek |
+| 12-29 00:40 | [RouterPlus Deepseek Pass $5 $10 套餐补货了](https://www.nodeseek.com/post-1164745-1) | NodeSeek |
+| 12-29 00:38 | [总价 6.5*15=97.5 以1比6.5出15刀干杯云中奖Apple美区点卡](https://www.nodeseek.com/post-1164744-1) | NodeSeek |
+| 12-29 00:37 | [满讯!哈基米又重置了](https://www.nodeseek.com/post-1164743-1) | NodeSeek |
+| 12-29 00:37 | [土区499 GPTplus多久不缴费会掉啊](https://www.nodeseek.com/post-1164742-1) | NodeSeek |
+| 12-29 00:34 | [发现个好玩东西：NodeSeek 倒爷名录](https://www.nodeseek.com/post-1164741-1) | NodeSeek |
+| 12-29 00:32 | [+120收白丝cloudsilk4837的159年付](https://www.nodeseek.com/post-1164740-1) | NodeSeek |
 | 12-29 00:30 | [《漂流瓶》](https://t.me/YioveComplex/75804) | tg-yiove |
 | 12-29 00:30 | [《漂流瓶》](https://t.me/YioveComplex/75802) | tg-yiove |
 | 12-29 00:30 | [《漂流瓶》](https://t.me/YioveComplex/75803) | tg-yiove |
-| 12-29 00:28 | [【收】溢价100收闪盾 shandun de 2刀](https://www.nodeseek.com/post-1164734-1) | NodeSeek |
-| 12-29 00:27 | [夏威夷 vds 多了一个黑名单标记，meta 也送中了](https://www.nodeseek.com/post-1164733-1) | NodeSeek |
-| 12-29 00:25 | [今天大概率有grok4.8！期待文爱能力！](https://www.nodeseek.com/post-1164732-1) | NodeSeek |
-| 12-29 00:25 | [价格挂高点你们叫我倒爷](https://www.nodeseek.com/post-1164731-1) | NodeSeek |
-| 12-29 00:24 | [hermes agent + astra 6.3 太爽了，现在 hermes 的记忆功能和原生全平台客户端做得超级好](https://www.nodeseek.com/post-1164730-1) | NodeSeek |
-| 12-29 00:23 | [Grok4.8 不是说今天发布的吗？毛线没有](https://www.nodeseek.com/post-1164729-1) | NodeSeek |
-| 12-29 00:20 | [gpt已重置](https://www.nodeseek.com/post-1164728-1) | NodeSeek |
-| 12-29 00:20 | [加程内注入老是被反调试检测拦住](https://www.nodeseek.com/post-1164727-1) | NodeSeek |
-| 12-29 00:19 | [【收】+130收个ccs 3c4g 15.6刀金牌u地区不限](https://www.nodeseek.com/post-1164726-1) | NodeSeek |
-| 12-29 00:19 | [香港节点是不是出事了，昨天一整天都打不开和今天](https://www.nodeseek.com/post-1164725-1) | NodeSeek |
-| 12-29 00:18 | [【出】288 出 RAKsmart 美西硅谷大陆优化 VIP｜2C4G｜5G口3T｜年付49.9刀](https://www.nodeseek.com/post-1164724-1) | NodeSeek |
-| 12-29 00:18 | [圣诞节好啊，gemini也重置了](https://www.nodeseek.com/post-1164723-1) | NodeSeek |
-| 12-29 00:18 | [【收】+70 收 hhost 美西三网优化 39 刀年付](https://www.nodeseek.com/post-1164722-1) | NodeSeek |
-| 12-29 00:17 | [溢价1500 收一个 V.PS SG 369.5o 年付](https://www.nodeseek.com/post-1164721-1) | NodeSeek |
-| 12-29 00:16 | [春川回归了](https://www.nodeseek.com/post-1164720-1) | NodeSeek |
-| 12-29 00:15 | [missionhost 货还挺多的嘛](https://www.nodeseek.com/post-1164719-1) | NodeSeek |
-| 12-29 00:15 | [投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值](https://www.nodeseek.com/post-1164718-1) | NodeSeek |
-| 12-29 00:14 | [---](https://www.nodeseek.com/post-1164717-1) | NodeSeek |
-| 12-29 00:14 | [[NQ]各位早鸟看补货监控都买到没missionhost](https://www.nodeseek.com/post-1164716-1) | NodeSeek |
 | 12-28 23:38 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 12-28 23:38 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
 | 12-28 23:38 | [The Seven Enchantments（$0.00）](https://www.cheapshark.com/redirect?dealID=Hk2BSgpXDEPF41s7mYOvVvIqSj8i4Q34b9%2BQwFfKhwE%3D) | CheapShark |
@@ -57,7 +58,6 @@
 | 12-28 23:38 | [Bury me, my Love（$0.50）](https://store.steampowered.com/app/808090) | CheapShark |
 | 12-28 23:38 | [Shadowgrounds Survivor（$0.90）](https://store.steampowered.com/app/11200) | CheapShark |
 | 12-28 23:38 | [Yesterday（$0.72）](https://store.steampowered.com/app/205840) | CheapShark |
-| 12-28 23:38 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
 
 ## 源状态
 

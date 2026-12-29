@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-29 13:33Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-29 14:01Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,31 +8,31 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-29 13:28 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-29 13:28 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-29 13:28 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 13:58 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-29 13:58 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 13:58 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 13:54 | [微软 CEO 纳德拉发文质疑 AI 能否真正改善普通人生活](https://www.nodeseek.com/post-1166704-1) | NodeSeek |
+| 12-29 13:54 | [🍉又有人到lowendtalk丢人现眼了](https://www.nodeseek.com/post-1166703-1) | NodeSeek |
+| 12-29 13:54 | [免费chatgpt pro100那些人上车了](https://www.nodeseek.com/post-1166702-1) | NodeSeek |
+| 12-29 13:53 | [+50收一台PPFlight LIFT S2](https://www.nodeseek.com/post-1166701-1) | NodeSeek |
+| 12-29 13:53 | [CDT求助](https://www.nodeseek.com/post-1166700-1) | NodeSeek |
+| 12-29 13:53 | [【TQ】panstar LAXPre.DC2 Nano晚高峰存档](https://www.nodeseek.com/post-1166699-1) | NodeSeek |
+| 12-29 13:52 | [有没有冷门体验不错的三网各自优化，推荐一下](https://www.nodeseek.com/post-1166698-1) | NodeSeek |
+| 12-29 13:52 | [30收个v6vps v4   4.79](https://www.nodeseek.com/post-1166697-1) | NodeSeek |
+| 12-29 13:51 | [【TQ】Saltyfish FRA 测试存档](https://www.nodeseek.com/post-1166696-1) | NodeSeek |
+| 12-29 13:50 | [「收」临期GPT PRO账号](https://www.nodeseek.com/post-1166695-1) | NodeSeek |
+| 12-29 13:50 | [【收】+750 收251刀奶爸neburst hk 或者 + 200收个季付69.9刀](https://www.nodeseek.com/post-1166694-1) | NodeSeek |
+| 12-29 13:50 | [〖出〗六六云美国三网 CN2 GIA](https://www.nodeseek.com/post-1166693-1) | NodeSeek |
+| 12-29 13:49 | [这个假软件是怎么回事](https://www.nodeseek.com/post-1166692-1) | NodeSeek |
+| 12-29 13:49 | [收 bero12o  1c2g20g v4v6](https://www.nodeseek.com/post-1166691-1) | NodeSeek |
+| 12-29 13:49 | [收一個DigitalOcean老號](https://www.nodeseek.com/post-1166690-1) | NodeSeek |
+| 12-29 13:48 | [现在有没有比较好的大流量CPU和内存机器](https://www.nodeseek.com/post-1166689-1) | NodeSeek |
+| 12-29 13:48 | [逆天akile官网](https://www.nodeseek.com/post-1166688-1) | NodeSeek |
+| 12-29 13:48 | [chatgpt pro100会员 gpt6.3astra 鹈鹕测试](https://www.nodeseek.com/post-1166687-1) | NodeSeek |
+| 12-29 13:48 | [gemini的neon容量也不足啊](https://www.nodeseek.com/post-1166686-1) | NodeSeek |
+| 12-29 13:47 | [出 4299 华为云 沪日 IEPL 预售](https://www.nodeseek.com/post-1166685-1) | NodeSeek |
 | 12-29 13:27 | [名称：遮天 年番4(2026) 4K 更新至196集](https://t.me/yunpanxunlei/43393) | tg-yunpanxunlei |
-| 12-29 13:24 | [怎么最近好像各家都在上sg的机子](https://www.nodeseek.com/post-1166624-1) | NodeSeek |
-| 12-29 13:23 | [akile 半个月了提现申请仍旧不处理](https://www.nodeseek.com/post-1166623-1) | NodeSeek |
-| 12-29 13:23 | [看到一张梗图，笑死我了](https://www.nodeseek.com/post-1166622-1) | NodeSeek |
-| 12-29 13:23 | [找一个车](https://www.nodeseek.com/post-1166621-1) | NodeSeek |
-| 12-29 13:23 | [【NQ】PPFlight LIFT S3 存档](https://www.nodeseek.com/post-1166620-1) | NodeSeek |
-| 12-29 13:23 | [原价出个PPFlight LITE S2](https://www.nodeseek.com/post-1166619-1) | NodeSeek |
-| 12-29 13:23 | [[测]猫彦祖 32.95 EUR (Annually)](https://www.nodeseek.com/post-1166618-1) | NodeSeek |
 | 12-29 13:21 | [名称：一念永恒 完结季(2026) 4K 更新至26集](https://t.me/yunpanxunlei/43392) | tg-yunpanxunlei |
-| 12-29 13:20 | [刚收了个vipcloud的圣诞鸡，我看口子是60m的，他家有什么不成文的规定吗？限速之类的](https://www.nodeseek.com/post-1166617-1) | NodeSeek |
-| 12-29 13:20 | [收一个muse老号](https://www.nodeseek.com/post-1166616-1) | NodeSeek |
-| 12-29 13:19 | [bero圣诞鸡、周年庆鸡区别。](https://www.nodeseek.com/post-1166615-1) | NodeSeek |
-| 12-29 13:19 | [绿云发邮件了，要在面板里重启](https://www.nodeseek.com/post-1166614-1) | NodeSeek |
-| 12-29 13:19 | [买了voxi优惠码怎么开卡呢](https://www.nodeseek.com/post-1166613-1) | NodeSeek |
-| 12-29 13:18 | [【快讯】Panstar 上新原生ip SG 39.99刀/每年](https://www.nodeseek.com/post-1166612-1) | NodeSeek |
-| 12-29 13:18 | [甲骨文的ARM能用来做什么](https://www.nodeseek.com/post-1166611-1) | NodeSeek |
-| 12-29 13:18 | [cliproxy的IP拿来临时用如何](https://www.nodeseek.com/post-1166610-1) | NodeSeek |
-| 12-29 13:17 | [前几天有个人秀他的博客 打开全是动画特效特别卡的那个帖子发下？](https://www.nodeseek.com/post-1166608-1) | NodeSeek |
-| 12-29 13:17 | [DMIT大妈的机器aff会一直吃吗？](https://www.nodeseek.com/post-1166607-1) | NodeSeek |
-| 12-29 13:17 | [Panstar LAXpre Nano DC1 停机一天了](https://www.nodeseek.com/post-1166606-1) | NodeSeek |
-| 12-29 13:16 | [10R收个wap.ac台湾独立IPV6](https://www.nodeseek.com/post-1166605-1) | NodeSeek |
-| 12-29 13:16 | [BERO Ryzen 2C8G 4.9o（2028-01-07 到期 / 340元官方Push）](https://www.nodeseek.com/post-1166604-1) | NodeSeek |
 | 12-29 13:07 | [名称：墨西哥 1986：主办大作战](https://t.me/shareAliyun/103182) | tg-sharealiyun |
 | 12-29 13:01 | [名称：隐瞒之事‎ (2026) 【更18集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】](https://t.me/yunpanxunlei/43391) | tg-yunpanxunlei |
 | 12-29 12:40 | [名称：寻找哈利：魔法背后的匠心 (2026) 4K WEB-DL 中文字幕 H265 DDP 5.1](https://t.me/yunpanxunlei/43390) | tg-yunpanxunlei |

@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-29 15:27Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-29 15:54Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,29 +8,29 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-29 15:24 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-29 15:24 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-29 15:24 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-29 15:20 | [ifast或者wise直接买成品号开虚拟卡用能行吗？](https://www.nodeseek.com/post-1166884-1) | NodeSeek |
-| 12-29 15:19 | [Google play支付claude应该是必定kyc了](https://www.nodeseek.com/post-1166882-1) | NodeSeek |
-| 12-29 15:19 | [接几个哈基米学生认证  德国某小众学校资料  不过包退  目前很稳](https://www.nodeseek.com/post-1166881-1) | NodeSeek |
-| 12-29 15:19 | [现在有什么银行卡是值得办理的](https://www.nodeseek.com/post-1166880-1) | NodeSeek |
-| 12-29 15:19 | [GPT试用 验卡求助](https://www.nodeseek.com/post-1166879-1) | NodeSeek |
-| 12-29 15:19 | [paypal 10英镑换85人民币](https://www.nodeseek.com/post-1166878-1) | NodeSeek |
-| 12-29 15:19 | [元旦后想搞个gemini pro](https://www.nodeseek.com/post-1166877-1) | NodeSeek |
-| 12-29 15:18 | [阿里云 API KEY 泄露元凶找到了，兄弟们帮忙看看！](https://www.nodeseek.com/post-1166876-1) | NodeSeek |
-| 12-29 15:18 | [【NQ】ShanDun UK 9929 ISP](https://www.nodeseek.com/post-1166875-1) | NodeSeek |
-| 12-29 15:18 | [GPT语音电话每个月还有额度吗？](https://www.nodeseek.com/post-1166874-1) | NodeSeek |
-| 12-29 15:18 | [试着移动走电信回程……](https://www.nodeseek.com/post-1166873-1) | NodeSeek |
-| 12-29 15:18 | [Bybit内收30收U，6.7](https://www.nodeseek.com/post-1166872-1) | NodeSeek |
-| 12-29 15:17 | [[NQ测评留档]Aiarks-JP Special](https://www.nodeseek.com/post-1166871-1) | NodeSeek |
-| 12-29 15:17 | [哈基米的额度是不是少了？](https://www.nodeseek.com/post-1166870-1) | NodeSeek |
-| 12-29 15:17 | [阿里云cdt首尔留档（2026-12-29 凌晨+晚高峰）](https://www.nodeseek.com/post-1166869-1) | NodeSeek |
-| 12-29 15:16 | [【NodeQuality】Panstar SGS Nano 2.09$](https://www.nodeseek.com/post-1166868-1) | NodeSeek |
-| 12-29 15:16 | [netcatty的隐私情况分析](https://www.nodeseek.com/post-1166867-1) | NodeSeek |
-| 12-29 15:16 | [有没有大佬介绍一下tg的广告类型](https://www.nodeseek.com/post-1166866-1) | NodeSeek |
-| 12-29 15:15 | [佬们，有谁有小传家宝要出吗?年付10刀内的小玩具](https://www.nodeseek.com/post-1166865-1) | NodeSeek |
-| 12-29 15:15 | [【收】HostHatch/ Advin Extreme H3 等各类美西高性能机，16g内存以上](https://www.nodeseek.com/post-1166864-1) | NodeSeek |
+| 12-29 15:52 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-29 15:52 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 15:52 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 15:49 | [NQ shandun uk9929isp 留档](https://www.nodeseek.com/post-1166925-1) | NodeSeek |
+| 12-29 15:48 | [（NQ ）joysol 日本优化B-TCS 1Cores 1T 15.99元/月 原生JPV4+广播V6](https://www.nodeseek.com/post-1166924-1) | NodeSeek |
+| 12-29 15:47 | [快讯：谷歌遭遇黑客攻击，Gemini 代码泄漏，国模即将崛起](https://www.nodeseek.com/post-1166923-1) | NodeSeek |
+| 12-29 15:46 | [【老鸡新测】三网4837绿油油](https://www.nodeseek.com/post-1166922-1) | NodeSeek |
+| 12-29 15:45 | [收 牛马云cloudnium 洛杉矶 0.79](https://www.nodeseek.com/post-1166921-1) | NodeSeek |
+| 12-29 15:44 | [gemini重置了？](https://www.nodeseek.com/post-1166920-1) | NodeSeek |
+| 12-29 15:43 | [快放假了突感不适](https://www.nodeseek.com/post-1166919-1) | NodeSeek |
+| 12-29 15:42 | [【TQ】YT.NET DE.FRA.A 德国法兰克福 三网优化](https://www.nodeseek.com/post-1166917-1) | NodeSeek |
+| 12-29 15:41 | [大家手上都有几只鸡呀？](https://www.nodeseek.com/post-1166916-1) | NodeSeek |
+| 12-29 15:41 | [（258）收/换v6vps 3t](https://www.nodeseek.com/post-1166915-1) | NodeSeek |
+| 12-29 15:41 | [【NQ】dedirock  la 1c2g 10.8$/y 实测结果分享](https://www.nodeseek.com/post-1166914-1) | NodeSeek |
+| 12-29 15:40 | [一个月前买了半年 jp gen2 看到最近新出的 hkg 眼红了](https://www.nodeseek.com/post-1166913-1) | NodeSeek |
+| 12-29 15:40 | [一加8T 成功刷入armbian 附跑分 GB5单核 901](https://www.nodeseek.com/post-1166912-1) | NodeSeek |
+| 12-29 15:39 | [电视要啥软件看 emby 呀](https://www.nodeseek.com/post-1166911-1) | NodeSeek |
+| 12-29 15:38 | [【人找车/车找人】求拼AT&T真家宽纯落地，另外手里DMIT EB Tiny中转找人拼车回点血](https://www.nodeseek.com/post-1166910-1) | NodeSeek |
+| 12-29 15:37 | [字节的小豆邀请码](https://www.nodeseek.com/post-1166909-1) | NodeSeek |
+| 12-29 15:35 | [再收一台牛马云0.79，地区不限](https://www.nodeseek.com/post-1166908-1) | NodeSeek |
+| 12-29 15:35 | [【NQ|TQ】AWS Tokyo  疑似找到电信快乐鸡了](https://www.nodeseek.com/post-1166907-1) | NodeSeek |
+| 12-29 15:34 | [【230出】taxi la mini 10刀/年  Premium](https://www.nodeseek.com/post-1166906-1) | NodeSeek |
+| 12-29 15:34 | [【求助】反重力老是听写繁忙](https://www.nodeseek.com/post-1166905-1) | NodeSeek |
 | 12-29 14:30 | [名称：哈利·波特与魔法石(2026)4K DV&HDR 更新至02集 附幕后花絮](https://t.me/shareAliyun/103186) | tg-sharealiyun |
 | 12-29 14:30 | [《漂流瓶》](https://t.me/YioveComplex/75825) | tg-yiove |
 | 12-29 14:30 | [《漂流瓶》](https://t.me/YioveComplex/75824) | tg-yiove |

@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-29 06:33Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-29 07:03Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,33 +8,33 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-29 06:31 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-29 06:31 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-29 06:31 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 06:59 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-29 06:59 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 06:59 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 06:55 | [便宜，出个3字符域名](https://www.nodeseek.com/post-1165635-1) | NodeSeek |
+| 12-29 06:55 | [raksmart的网站控制台是真的难用啊 慢慢的很安心](https://www.nodeseek.com/post-1165634-1) | NodeSeek |
+| 12-29 06:55 | [出 smarthost JP Black Friday 2026 $10.95 USD](https://www.nodeseek.com/post-1165633-1) | NodeSeek |
+| 12-29 06:54 | [Vodafone DE的 2 个月Gemini pro，Antigravity还是免费的](https://www.nodeseek.com/post-1165632-1) | NodeSeek |
+| 12-29 06:53 | [【收】云悠 三周年日本和美国](https://www.nodeseek.com/post-1165631-1) | NodeSeek |
+| 12-29 06:53 | [7个月美国手机号+韩国pickle](https://www.nodeseek.com/post-1165630-1) | NodeSeek |
+| 12-29 06:53 | [有没有啥便宜不是非常灵的hinet](https://www.nodeseek.com/post-1165629-1) | NodeSeek |
+| 12-29 06:53 | [想买vps，但是不知道该买哪个](https://www.nodeseek.com/post-1165628-1) | NodeSeek |
+| 12-29 06:53 | [50过谷歌学生认证 不过退款](https://www.nodeseek.com/post-1165627-1) | NodeSeek |
+| 12-29 06:53 | [我的小秘书怎么都被江苏电信封了](https://www.nodeseek.com/post-1165626-1) | NodeSeek |
+| 12-29 06:52 | [卖家委托，总价1050出DMIT，LAX.AN4.EB.INTRO，续费$29.9/年，卖家包中介费](https://www.nodeseek.com/post-1165625-1) | NodeSeek |
+| 12-29 06:52 | [溢价收两台Colocrossing流量330TB款](https://www.nodeseek.com/post-1165624-1) | NodeSeek |
+| 12-29 06:51 | [apple礼品卡官网买的被取消不发货，钱也被冻住了不退钱](https://www.nodeseek.com/post-1165623-1) | NodeSeek |
+| 12-29 06:51 | [gpt team 10X炸弹车，周限额度3000刀，现在上车还差一位，60r，支付宝口令+邮箱看到就拉（也可以留下你得联系方式看到就加你）](https://www.nodeseek.com/post-1165622-1) | NodeSeek |
+| 12-29 06:51 | [【NQ】留档 vps.taxi LA 三网回程优化（电信/联通 9929，移动 CMIN2） $5/m](https://www.nodeseek.com/post-1165621-1) | NodeSeek |
+| 12-29 06:49 | [【出】总价190元 出咸鱼云fra.e1.mini  季付22.5刀 原邮出](https://www.nodeseek.com/post-1165620-1) | NodeSeek |
+| 12-29 06:49 | [[NQ+TQ]Joysol JP 日本优化 B-TCS 1T 15.99¥/月](https://www.nodeseek.com/post-1165619-1) | NodeSeek |
+| 12-29 06:49 | [50出一台v6vps hk 八折款 4.79/月](https://www.nodeseek.com/post-1165618-1) | NodeSeek |
+| 12-29 06:48 | [【收】SmartHost 美西 15.95刀/年 9900X 小钢炮，想要圣克拉拉的](https://www.nodeseek.com/post-1165617-1) | NodeSeek |
+| 12-29 06:47 | [【开源自荐】一个把Gemini网页额度榨干用起来的工具 求star 求PR](https://www.nodeseek.com/post-1165616-1) | NodeSeek |
 | 12-29 06:31 | [名称：宇宙年糕店](https://t.me/shareAliyun/103167) | tg-sharealiyun |
 | 12-29 06:30 | [《漂流瓶》](https://t.me/YioveComplex/75813) | tg-yiove |
 | 12-29 06:30 | [《漂流瓶》](https://t.me/YioveComplex/75812) | tg-yiove |
 | 12-29 06:30 | [《漂流瓶》](https://t.me/YioveComplex/75811) | tg-yiove |
-| 12-29 06:28 | [[出]打包出四个ChatGPT Plus月抛账号](https://www.nodeseek.com/post-1165568-1) | NodeSeek |
-| 12-29 06:28 | [50出谷歌学生认证 不过退款](https://www.nodeseek.com/post-1165567-1) | NodeSeek |
-| 12-29 06:28 | [【收】想要dmit独享或者拼车](https://www.nodeseek.com/post-1165566-1) | NodeSeek |
-| 12-29 06:28 | [[出] Koti 芬兰赫尔辛基 Agent Box｜$14.90/月｜剩余价值 Push](https://www.nodeseek.com/post-1165565-1) | NodeSeek |
-| 12-29 06:27 | [【出】VMISS US.LA.TRI.Basic 月付4.5CAD](https://www.nodeseek.com/post-1165564-1) | NodeSeek |
-| 12-29 06:27 | [溢价收各种RFC JP CO老六折](https://www.nodeseek.com/post-1165563-1) | NodeSeek |
-| 12-29 06:27 | [如何使用Claude](https://www.nodeseek.com/post-1165562-1) | NodeSeek |
-| 12-29 06:27 | [【收】taxi SG isp 3刀款](https://www.nodeseek.com/post-1165561-1) | NodeSeek |
-| 12-29 06:27 | [大家凤凰城的原生ip，还是广播ip，是否可以改为原生ip。](https://www.nodeseek.com/post-1165560-1) | NodeSeek |
-| 12-29 06:27 | [【收】2000收claude解封账号](https://www.nodeseek.com/post-1165559-1) | NodeSeek |
-| 12-29 06:26 | [这两天香港小鸡怎么都炸了？是咋回事？](https://www.nodeseek.com/post-1165558-1) | NodeSeek |
-| 12-29 06:26 | [GPT买API额度会比直接开plus便宜吗？api存在的意义是什么](https://www.nodeseek.com/post-1165557-1) | NodeSeek |
-| 12-29 06:26 | [还剩207cad，vmiss帮续费，包push，打包7折](https://www.nodeseek.com/post-1165556-1) | NodeSeek |
-| 12-29 06:25 | [Claude问题咨询](https://www.nodeseek.com/post-1165555-1) | NodeSeek |
-| 12-29 06:24 | [出 yunyoo 洛杉矶C.pre Pro](https://www.nodeseek.com/post-1165554-1) | NodeSeek |
-| 12-29 06:24 | [[NQ] netcup EOS 平台 16C16G测试](https://www.nodeseek.com/post-1165553-1) | NodeSeek |
-| 12-29 06:24 | [出ppf GLIDE M3 9.84刀那款（PUSH）加40](https://www.nodeseek.com/post-1165552-1) | NodeSeek |
-| 12-29 06:24 | [PikPak 拼车是不是大家可以互相看到对方存的文件?](https://www.nodeseek.com/post-1165551-1) | NodeSeek |
-| 12-29 06:23 | [这个Komari的功能敢用吗...](https://www.nodeseek.com/post-1165550-1) | NodeSeek |
-| 12-29 06:23 | [【oh-my-vpsEye! v2.5 更新】时隔半个月的翻修，更好用的筛选，增加我自己的测评收录和已有机子的网络探针，优化不少细节。](https://www.nodeseek.com/post-1165549-1) | NodeSeek |
 | 12-29 06:11 | [名称：新聊斋 (2026)【更31集】【4K.HDR/SDR】【高码率】【内封简中】【爱情/奇幻】【张淼怡/常华森】](https://t.me/yunpanxunlei/43365) | tg-yunpanxunlei |
 | 12-29 05:37 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 12-29 05:37 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |

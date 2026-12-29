@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-29 08:27Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-29 12:32Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,56 +8,56 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-29 08:25 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-29 08:25 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-29 08:25 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-29 08:21 | [lowendrack怎么又断了](https://www.nodeseek.com/post-1165868-1) | NodeSeek |
-| 12-29 08:21 | [大妈（DMIT） 洛杉矶路由器400G升级](https://www.nodeseek.com/post-1165867-1) | NodeSeek |
-| 12-29 08:21 | [LowEndRack又1033了](https://www.nodeseek.com/post-1165865-1) | NodeSeek |
-| 12-29 08:21 | [收一台RFC HK CO 先锋版G口](https://www.nodeseek.com/post-1165864-1) | NodeSeek |
-| 12-29 08:20 | [¥235【出】NewNB Cloud 沪日专线年付机 SHAIX-JP-Yearly-2-CM 到期时间：2027-07-2](https://www.nodeseek.com/post-1165862-1) | NodeSeek |
-| 12-29 08:20 | [2222收改邮瓦工megabox](https://www.nodeseek.com/post-1165861-1) | NodeSeek |
-| 12-29 08:19 | [96GB 超大显存！摩尔线程 MTT S180 全功能显卡发布，3A 游戏大作全部畅玩](https://www.nodeseek.com/post-1165860-1) | NodeSeek |
-| 12-29 08:19 | [【NQ】留档VPS.TAXI LA Pre三网优化 3刀/月（含V6）](https://www.nodeseek.com/post-1165859-1) | NodeSeek |
-| 12-29 08:18 | [出MK广新IXP](https://www.nodeseek.com/post-1165858-1) | NodeSeek |
-| 12-29 08:18 | [80包Push出V6VPS 香港 V6 LXC $4.8/年](https://www.nodeseek.com/post-1165857-1) | NodeSeek |
-| 12-29 08:17 | [求佬们推荐硬件好一点的美家宽小鸡2C2G以上 最近出的几款硬件都有点烂](https://www.nodeseek.com/post-1165856-1) | NodeSeek |
-| 12-29 08:17 | [Claude、antigravity、codex速度讨论](https://www.nodeseek.com/post-1165855-1) | NodeSeek |
-| 12-29 08:16 | [[收] 想收个Centrixnodes月付0.64刀的机玩玩](https://www.nodeseek.com/post-1165854-1) | NodeSeek |
-| 12-29 08:16 | [50收一个v2ex邀请码](https://www.nodeseek.com/post-1165853-1) | NodeSeek |
-| 12-29 08:15 | [Gemini上岸学生认证](https://www.nodeseek.com/post-1165852-1) | NodeSeek |
-| 12-29 08:14 | [【收】收个 Centrixnodes月付 0.64刀1C1G10GB10Gbps20TB流量玩玩](https://www.nodeseek.com/post-1165851-1) | NodeSeek |
-| 12-29 08:13 | [怎么迁移机器里面的服务保证可用又方便](https://www.nodeseek.com/post-1165850-1) | NodeSeek |
-| 12-29 08:13 | [小道消息，raksmart后续精品cn2，联通可能从4837切到9929](https://www.nodeseek.com/post-1165849-1) | NodeSeek |
-| 12-29 08:13 | [现在这个AI Agent时代。是不是只有Mac能发挥出来AI的全部实力？](https://www.nodeseek.com/post-1165848-1) | NodeSeek |
-| 12-29 08:11 | [如何把cluade免费号串起来使用，如何请求api](https://www.nodeseek.com/post-1165847-1) | NodeSeek |
-| 12-29 07:56 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
-| 12-29 07:56 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
-| 12-29 07:56 | [The Seven Enchantments（$0.00）](https://www.cheapshark.com/redirect?dealID=Hk2BSgpXDEPF41s7mYOvVvIqSj8i4Q34b9%2BQwFfKhwE%3D) | CheapShark |
-| 12-29 07:56 | [Pix the Cat（$0.75）](https://store.steampowered.com/app/330180) | CheapShark |
-| 12-29 07:56 | [The Next BIG Thing（$0.72）](https://store.steampowered.com/app/58570) | CheapShark |
-| 12-29 07:56 | [X3: Reunion（$1.00）](https://store.steampowered.com/app/2810) | CheapShark |
-| 12-29 07:56 | [City Life 2008（$1.00）](https://store.steampowered.com/app/4460) | CheapShark |
-| 12-29 07:56 | [Runaway, A Road Adventure（$0.75）](https://store.steampowered.com/app/7210) | CheapShark |
-| 12-29 07:56 | [X: Beyond the Frontier（$0.50）](https://store.steampowered.com/app/2840) | CheapShark |
-| 12-29 07:56 | [Space Run（$0.75）](https://store.steampowered.com/app/275670) | CheapShark |
-| 12-29 07:56 | [Etherium（$1.00）](https://store.steampowered.com/app/245370) | CheapShark |
-| 12-29 07:56 | [X3: Reunion（$0.73）](https://store.steampowered.com/app/2810) | CheapShark |
-| 12-29 07:56 | [Evil Genius（$1.00）](https://store.steampowered.com/app/3720) | CheapShark |
-| 12-29 07:56 | [Bulb Boy（$0.89）](https://store.steampowered.com/app/390290) | CheapShark |
-| 12-29 07:56 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-29 07:56 | [2064: Read Only Memories（$0.90）](https://store.steampowered.com/app/330820) | CheapShark |
-| 12-29 07:56 | [Two Skateboards Driving Simulator（$0.00）](https://www.cheapshark.com/redirect?dealID=8avSWkczJeITfrggMLttjsB3WogZrrUGHfD9SQq4S0A%3D) | CheapShark |
-| 12-29 07:56 | [Bury me, my Love（$0.47）](https://store.steampowered.com/app/808090) | CheapShark |
-| 12-29 07:56 | [Holy Potatoes! A Weapon Shop?!（$0.99）](https://store.steampowered.com/app/363600) | CheapShark |
-| 12-29 07:56 | [Bury me, my Love（$0.50）](https://store.steampowered.com/app/808090) | CheapShark |
-| 12-29 07:56 | [Shadowgrounds Survivor（$0.90）](https://store.steampowered.com/app/11200) | CheapShark |
-| 12-29 07:56 | [Yesterday（$0.72）](https://store.steampowered.com/app/205840) | CheapShark |
-| 12-29 07:56 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
-| 12-29 07:56 | [Final Exam（$0.75）](https://store.steampowered.com/app/233190) | CheapShark |
-| 12-29 07:56 | [Ground Control II: Operation Exodus（$0.80）](https://store.steampowered.com/app/254840) | CheapShark |
-| 12-29 07:56 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-29 07:56 | [Yesterday（$0.75）](https://store.steampowered.com/app/205840) | CheapShark |
+| 12-29 12:27 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-29 12:27 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-29 12:27 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-29 12:23 | [muse 反代 好用吗？](https://www.nodeseek.com/post-1166483-1) | NodeSeek |
+| 12-29 12:23 | [下午一时兴起吃完饭去做了个美甲](https://www.nodeseek.com/post-1166482-1) | NodeSeek |
+| 12-29 12:22 | [出 一台 PPFlight LIFT S3](https://www.nodeseek.com/post-1166481-1) | NodeSeek |
+| 12-29 12:22 | [你门使用agent经常压缩 换窗口吗？](https://www.nodeseek.com/post-1166480-1) | NodeSeek |
+| 12-29 12:22 | [【出】30r 出 v6vps hk 4.79刀](https://www.nodeseek.com/post-1166479-1) | NodeSeek |
+| 12-29 12:22 | [【出】199原价出 六六云 美西NTT 4837 199/年](https://www.nodeseek.com/post-1166478-1) | NodeSeek |
+| 12-29 12:22 | [快来恭喜我这个b](https://www.nodeseek.com/post-1166477-1) | NodeSeek |
+| 12-29 12:22 | [110包push出，isvoro USLA Pro Mini，剩余220 ，245买的](https://www.nodeseek.com/post-1166476-1) | NodeSeek |
+| 12-29 12:21 | [还有谁](https://www.nodeseek.com/post-1166475-1) | NodeSeek |
+| 12-29 12:21 | [用AI写了两个网站一个薅羊毛的一个看运气的](https://www.nodeseek.com/post-1166474-1) | NodeSeek |
+| 12-29 12:21 | [现在欧易跟币安注册都不支持86了吗](https://www.nodeseek.com/post-1166473-1) | NodeSeek |
+| 12-29 12:20 | [线路机的流量用不完可以拿出来拼吗？](https://www.nodeseek.com/post-1166472-1) | NodeSeek |
+| 12-29 12:19 | [曝光 ATTVPS：aff避雷 佣金不结算,用户必须续费才结算第一月佣金，至今吞100刀左右。](https://www.nodeseek.com/post-1166471-1) | NodeSeek |
+| 12-29 12:18 | [谁懂我看到这两个帖一起出现的救赎感](https://www.nodeseek.com/post-1166470-1) | NodeSeek |
+| 12-29 12:18 | [出NewNB/Nobrand/NNB 沪港IX 无前置款 144/年](https://www.nodeseek.com/post-1166469-1) | NodeSeek |
+| 12-29 12:18 | [cmin2正常了](https://www.nodeseek.com/post-1166468-1) | NodeSeek |
+| 12-29 12:17 | [出 cloudleadinno 美国 ISP家宽云](https://www.nodeseek.com/post-1166467-1) | NodeSeek |
+| 12-29 12:17 | [恭喜你在「三周年抽奖活动」中抽中：香港荃湾Global 周年限定产品 (12个月)](https://www.nodeseek.com/post-1166466-1) | NodeSeek |
+| 12-29 12:16 | [名称：遮天 年番4(2026)4K 更新至196集](https://t.me/shareAliyun/103180) | tg-sharealiyun |
+| 12-29 12:15 | [muse 是正人君子，骗不到怎么办](https://www.nodeseek.com/post-1166465-1) | NodeSeek |
+| 12-29 12:15 | [来试试问gpt这个，看看你的gpt降智没，“不联网，你所知的最新新闻有哪些？”](https://www.nodeseek.com/post-1166464-1) | NodeSeek |
+| 12-29 12:14 | [名称：一念永恒 完结季(2026) 4K 更新至26集](https://t.me/shareAliyun/103179) | tg-sharealiyun |
+| 12-29 12:11 | [名称：士兵荣耀(2026) 4K 更新至04集](https://t.me/shareAliyun/103178) | tg-sharealiyun |
+| 12-29 12:07 | [名称：美顺与长生(2026) 4K 更新至06集](https://t.me/shareAliyun/103177) | tg-sharealiyun |
+| 12-29 12:05 | [名称：新聊斋(2026) 4K 更新至32集](https://t.me/shareAliyun/103176) | tg-sharealiyun |
+| 12-29 12:05 | [名称：心诉 雷霆公诉 极限刑诉(2026)【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【30集全】【剧情/悬疑】【王阳/孙千】](https://t.me/yunpanxunlei/43388) | tg-yunpanxunlei |
+| 12-29 12:03 | [名称：明日乐园(2026) 4K 更新至09集](https://t.me/shareAliyun/103175) | tg-sharealiyun |
+| 12-29 12:01 | [名称：广州风云 (2026) [WEB-4K] [国语中字] [更至30集]](https://t.me/yunpanxunlei/43387) | tg-yunpanxunlei |
+| 12-29 11:50 | [名称：心诉 (2026) [WEB-4K] [国语中字] [全30集]](https://t.me/yunpanxunlei/43386) | tg-yunpanxunlei |
+| 12-29 11:49 | [名称：士兵荣耀 合成令(2026)【4K.HDR.60fps】【内封简中】【更04集】【剧情】【陈永胜/李昀锐】](https://t.me/yunpanxunlei/43385) | tg-yunpanxunlei |
+| 12-29 11:47 | [名称：一念永恒 完结季(2026)4K更新26集](https://t.me/yunpanxunlei/43384) | tg-yunpanxunlei |
+| 12-29 11:47 | [名称：新聊斋 聊斋新编 聊斋(2026)【4K.HDR.60fps】【内封简中】【更32集】【爱情/奇幻】【张淼怡/常华森】](https://t.me/yunpanxunlei/43383) | tg-yunpanxunlei |
+| 12-29 11:46 | [名称：【PC游戏】《男性止步！美女公寓的秘密》免安装中文版下载](https://t.me/shareAliyun/103174) | tg-sharealiyun |
+| 12-29 11:46 | [名称：【PC游戏】《全面战争：三国》官中-全DLC](https://t.me/shareAliyun/103173) | tg-sharealiyun |
+| 12-29 11:46 | [名称：【PC游戏】《死亡搁浅2：冥滩之上》 数字豪华版官中-全DLC](https://t.me/shareAliyun/103172) | tg-sharealiyun |
+| 12-29 11:46 | [名称：【PC游戏】《黎明行者之血》豪华中文-全DLC+预购特典](https://t.me/shareAliyun/103171) | tg-sharealiyun |
+| 12-29 11:45 | [名称：【PC游戏】《刺客信条：黑旗 记忆重置》豪华版官方中文全DLC（VBS2.0.1一键启动）](https://t.me/shareAliyun/103170) | tg-sharealiyun |
+| 12-29 11:45 | [名称：明日乐园 末日乐园(2026)【4K.HDR.60fps】【内封简中】【更09集】【悬疑/奇幻】【钟楚曦/尹昉】](https://t.me/yunpanxunlei/43382) | tg-yunpanxunlei |
+| 12-29 11:43 | [名称：广州风云 广州十三行(2026)【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更30集】【剧情/古装】【朱亚文/俞灏明】](https://t.me/yunpanxunlei/43381) | tg-yunpanxunlei |
+| 12-29 11:18 | [名称：士兵荣耀 (2026) [WEB-4K] [国语中字] [更至4集]](https://t.me/yunpanxunlei/43380) | tg-yunpanxunlei |
+| 12-29 11:12 | [名称：新聊斋 (2026)剧情 爱情 奇幻 张淼怡 4KHDR60FPS 更新32集](https://t.me/yunpanxunlei/43379) | tg-yunpanxunlei |
+| 12-29 11:11 | [名称：明日乐园 (2026)悬疑 奇幻 钟楚曦 4KHDR60FPS 更新09集](https://t.me/yunpanxunlei/43378) | tg-yunpanxunlei |
+| 12-29 11:08 | [名称：美顺与长生 (2026)剧情 黄轩 刘浩存 4K 更新06集](https://t.me/yunpanxunlei/43377) | tg-yunpanxunlei |
+| 12-29 10:59 | [名称：大王别慌张2 大王别慌张 第二季(2026)【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更19集】【喜剧/古装】【吕严/土豆】【附第一季】](https://t.me/yunpanxunlei/43376) | tg-yunpanxunlei |
+| 12-29 10:56 | [名称：紫色大丽花(2026)【4K.HDR.60fps】【内封简中】【更08集】【剧情】【贾静雯/陈靖可】](https://t.me/yunpanxunlei/43375) | tg-yunpanxunlei |
+| 12-29 10:56 | [名称：隐瞒之事(2026)【4K.HDR.60fps】【内封简中】【更18集】【爱情/犯罪】【陈晓/杨子姗】](https://t.me/yunpanxunlei/43374) | tg-yunpanxunlei |
+| 12-29 10:55 | [名称：士兵荣耀 (2026) 剧情 4K 更新04集](https://t.me/yunpanxunlei/43373) | tg-yunpanxunlei |
 
 ## 源状态
 

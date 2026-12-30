@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-30 11:45Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-30 12:13Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,29 +8,32 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-30 11:42 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-30 11:42 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-30 11:42 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-30 11:38 | [google ultra 20x的antigravity被禁了，appeal要多久才能解封啊](https://www.nodeseek.com/post-1168868-1) | NodeSeek |
-| 12-30 11:36 | [这个还挺好看的](https://www.nodeseek.com/post-1168867-1) | NodeSeek |
-| 12-30 11:36 | [怎么最近出现很多低价双isp机器](https://www.nodeseek.com/post-1168866-1) | NodeSeek |
-| 12-30 11:36 | [论坛登陆请况](https://www.nodeseek.com/post-1168865-1) | NodeSeek |
-| 12-30 11:35 | [剩余价值出干杯云10号线家宽，续费138](https://www.nodeseek.com/post-1168864-1) | NodeSeek |
-| 12-30 11:35 | [新的赛博鸡蛋--1250刀--Adaptionlabs](https://www.nodeseek.com/post-1168863-1) | NodeSeek |
-| 12-30 11:34 | [豆包一个月68的订阅有人开吗](https://www.nodeseek.com/post-1168862-1) | NodeSeek |
-| 12-30 11:34 | [每个月小鸡花的钱购买一把自动步🧱biubiubiu了](https://www.nodeseek.com/post-1168861-1) | NodeSeek |
-| 12-30 11:33 | [CC Pro 成品，稳得很！](https://www.nodeseek.com/post-1168860-1) | NodeSeek |
-| 12-30 11:33 | [用Carbon调了很久的参数，终于把Pro6000的功耗从300W干到600W](https://www.nodeseek.com/post-1168859-1) | NodeSeek |
-| 12-30 11:32 | [【出】Zout JP 日本原生 IP 28¥/月](https://www.nodeseek.com/post-1168858-1) | NodeSeek |
-| 12-30 11:31 | [【NQ留档】Zout JP 日本原生 IP 28¥/月](https://www.nodeseek.com/post-1168857-1) | NodeSeek |
-| 12-30 11:31 | [溢价200 收奶爸 hk 年付 251](https://www.nodeseek.com/post-1168855-1) | NodeSeek |
-| 12-30 11:30 | [大佬们，有没有便宜的英国小鸡](https://www.nodeseek.com/post-1168854-1) | NodeSeek |
-| 12-30 11:30 | [「感恩」我们要学会感恩 高贵的龙系大人](https://www.nodeseek.com/post-1168852-1) | NodeSeek |
-| 12-30 11:29 | [大佬们几级才能发私信啊](https://www.nodeseek.com/post-1168851-1) | NodeSeek |
-| 12-30 11:28 | [佬们，哪里能搞到美国废弃的sim或者esim卡呀](https://www.nodeseek.com/post-1168850-1) | NodeSeek |
-| 12-30 11:28 | [【收】+80收 3.99 + ISP 1.81 已组内网 ISP未送中](https://www.nodeseek.com/post-1168849-1) | NodeSeek |
-| 12-30 11:28 | [不行了，群友说他的RN注册了Muse，还点击就送，大佬们你们什么看法？](https://www.nodeseek.com/post-1168848-1) | NodeSeek |
-| 12-30 11:28 | [12 收一个 0.79 la牛马云](https://www.nodeseek.com/post-1168847-1) | NodeSeek |
+| 12-30 12:10 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-30 12:10 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-30 12:10 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-30 12:08 | [名称：广州风云 (2026) [WEB-4K] [国语中字] [全36集]](https://t.me/yunpanxunlei/43436) | tg-yunpanxunlei |
+| 12-30 12:07 | [名称：广州风云 (2026)【更34集】【4K.SDR】【内封简中】【剧情/古装】【朱亚文/俞灏明】](https://t.me/yunpanxunlei/43435) | tg-yunpanxunlei |
+| 12-30 12:07 | [【出】+100出干杯云 美国加州AT&T家宽5号线 自带网关升级](https://www.nodeseek.com/post-1168925-1) | NodeSeek |
+| 12-30 12:07 | [要多少级可以改签名](https://www.nodeseek.com/post-1168924-1) | NodeSeek |
+| 12-30 12:07 | [google gemini千万别找陌生人开车拼车，站里好几个人去开车3天不到被封反重力agy](https://www.nodeseek.com/post-1168923-1) | NodeSeek |
+| 12-30 12:06 | [兄弟们天气冷了，你们都这么玩电脑的，被窝还是坐着，床上有没有什么比较方便的方案](https://www.nodeseek.com/post-1168922-1) | NodeSeek |
+| 12-30 12:06 | [反重力额度感觉好耐用](https://www.nodeseek.com/post-1168921-1) | NodeSeek |
+| 12-30 12:04 | [现在买个vps机子这么难吗](https://www.nodeseek.com/post-1168919-1) | NodeSeek |
+| 12-30 12:03 | [VOXI的esim卡，给谁发短信保号啊？目前好像只有发给85075能够成功](https://www.nodeseek.com/post-1168918-1) | NodeSeek |
+| 12-30 12:03 | [咨询一个codex使用技巧](https://www.nodeseek.com/post-1168917-1) | NodeSeek |
+| 12-30 12:02 | [求香港稳定鸡鸡推荐](https://www.nodeseek.com/post-1168916-1) | NodeSeek |
+| 12-30 12:01 | [有没有大佬买了solidvps的这个杜甫盲盒的呀？](https://www.nodeseek.com/post-1168915-1) | NodeSeek |
+| 12-30 12:01 | [出懒猫云3折新加坡狗妈小杯 100r](https://www.nodeseek.com/post-1168914-1) | NodeSeek |
+| 12-30 12:01 | [【车找人】正价开的gemini pro 网页端/独享 美区，剩余22天，共10r ，可以拿小号来](https://www.nodeseek.com/post-1168913-1) | NodeSeek |
+| 12-30 12:00 | [出• 套餐类型：SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE](https://www.nodeseek.com/post-1168912-1) | NodeSeek |
+| 12-30 12:00 | [bitget fiat24老卡可以充gpt pro 100 200吗？](https://www.nodeseek.com/post-1168911-1) | NodeSeek |
+| 12-30 11:59 | [最近DMIT TYO修好了？](https://www.nodeseek.com/post-1168910-1) | NodeSeek |
+| 12-30 11:59 | [元旦节大家去哪里玩](https://www.nodeseek.com/post-1168909-1) | NodeSeek |
+| 12-30 11:59 | [现在哪里买whmcs便宜？](https://www.nodeseek.com/post-1168908-1) | NodeSeek |
+| 12-30 11:58 | [卧槽啊，TEAM双倍额度车，1.7号到期](https://www.nodeseek.com/post-1168907-1) | NodeSeek |
+| 12-30 11:58 | [现在德国沃达丰保号啥姿势](https://www.nodeseek.com/post-1168906-1) | NodeSeek |
+| 12-30 11:56 | [【求问】收搬瓦工，有pp账单，但是过了180天，可以收吗？](https://www.nodeseek.com/post-1168905-1) | NodeSeek |
+| 12-30 11:42 | [名称：士兵荣耀 (2026)【更05集】【4K.HDR】【内封简中】【陈永胜/李昀锐】【剧情】](https://t.me/yunpanxunlei/43434) | tg-yunpanxunlei |
 | 12-30 11:10 | [[Steam] (Game) Deep Drift Signal Below](https://t.me/FreeGamesNews/13864) | tg-freegamesnews |
 | 12-30 11:08 | [名称：隐瞒之事‎ (2026) 【更19集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】](https://t.me/yunpanxunlei/43433) | tg-yunpanxunlei |
 | 12-30 10:50 | [名称：美顺与长生(2026)【4K.SDR】【更08集】【剧情】【黄轩/刘浩存】](https://t.me/yunpanxunlei/43432) | tg-yunpanxunlei |
@@ -55,9 +58,6 @@
 | 12-30 10:48 | [Two Skateboards Driving Simulator（$0.00）](https://www.cheapshark.com/redirect?dealID=8avSWkczJeITfrggMLttjsB3WogZrrUGHfD9SQq4S0A%3D) | CheapShark |
 | 12-30 10:48 | [Bury me, my Love（$0.47）](https://store.steampowered.com/app/808090) | CheapShark |
 | 12-30 10:48 | [Holy Potatoes! A Weapon Shop?!（$0.99）](https://store.steampowered.com/app/363600) | CheapShark |
-| 12-30 10:48 | [Bury me, my Love（$0.50）](https://store.steampowered.com/app/808090) | CheapShark |
-| 12-30 10:48 | [Shadowgrounds Survivor（$0.90）](https://store.steampowered.com/app/11200) | CheapShark |
-| 12-30 10:48 | [Yesterday（$0.72）](https://store.steampowered.com/app/205840) | CheapShark |
 
 ## 源状态
 

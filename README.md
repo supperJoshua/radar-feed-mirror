@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-30 13:11Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-30 16:44Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,56 +8,56 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-30 13:07 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-30 13:07 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-30 13:07 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-30 13:05 | [名称：明日乐园 (2026) [WEB-4K] [国语中字] [更至11集]](https://t.me/yunpanxunlei/43443) | tg-yunpanxunlei |
-| 12-30 13:05 | [名称：大王别慌张2 大王别慌张 第二季(2026)【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【27集全】【喜剧/古装】【吕严/土豆】【附第一季】](https://t.me/yunpanxunlei/43442) | tg-yunpanxunlei |
-| 12-30 13:04 | [UU远程有没有开了的？](https://www.nodeseek.com/post-1169062-1) | NodeSeek |
-| 12-30 13:04 | [收 akile 年付60以下的 香港 澳门 台湾](https://www.nodeseek.com/post-1169061-1) | NodeSeek |
-| 12-30 13:03 | [出Bero 4.9o 圣诞限量版 年付](https://www.nodeseek.com/post-1169060-1) | NodeSeek |
-| 12-30 13:03 | [出clubsim卡，65r](https://www.nodeseek.com/post-1169059-1) | NodeSeek |
-| 12-30 13:01 | [【溢价100】Isvoro - 云服务器 - HK lite(元旦特供)](https://www.nodeseek.com/post-1169057-1) | NodeSeek |
-| 12-30 13:01 | [【出】搬瓦工NODESEEK-MEGABOX-PRO｜Gmail 原邮｜Paypal 已过180天](https://www.nodeseek.com/post-1169055-1) | NodeSeek |
-| 12-30 13:01 | [有没有谷歌flow权益不用的，视频生成模型，有偿求](https://www.nodeseek.com/post-1169054-1) | NodeSeek |
-| 12-30 13:00 | [[+40收]Lightlayer HK 20M 5刀/月](https://www.nodeseek.com/post-1169053-1) | NodeSeek |
-| 12-30 12:59 | [挂个刚复活的bot](https://www.nodeseek.com/post-1169052-1) | NodeSeek |
-| 12-30 12:59 | [请求击毙](https://www.nodeseek.com/post-1169051-1) | NodeSeek |
-| 12-30 12:59 | [【27R出售】VOXI 成品号 已激活拉WiFi Callingesim 不带余额，自行充值，购买前请看清楚！！！](https://www.nodeseek.com/post-1169050-1) | NodeSeek |
-| 12-30 12:59 | [华为积分买什么最合适？(有鸡腿）](https://www.nodeseek.com/post-1169049-1) | NodeSeek |
-| 12-30 12:58 | [新人好奇一张卡可以开两个oracle账号吗？](https://www.nodeseek.com/post-1169048-1) | NodeSeek |
-| 12-30 12:58 | [isvoro的HK和澳门是移动快乐机么？电信可以么？](https://www.nodeseek.com/post-1169047-1) | NodeSeek |
-| 12-30 12:58 | [名称：美顺与长生(2026) 4K 更新至08集](https://t.me/shareAliyun/103207) | tg-sharealiyun |
-| 12-30 12:57 | [【上新+晚高峰TQ实测】Wawo/NexRoute 新加坡 Lite 正式上架 3 档配置（最低 $15.99/年、高配 25G 口）& 首年免税](https://www.nodeseek.com/post-1169045-1) | NodeSeek |
-| 12-30 12:57 | [100 出 Xhosts UK 7英镑/年 原生IP](https://www.nodeseek.com/post-1169044-1) | NodeSeek |
-| 12-30 12:56 | [「收鸡」VMISS 东京/洛杉矶（JPN STD Basic / US.LA.CN2 Basic 或 Core）](https://www.nodeseek.com/post-1169043-1) | NodeSeek |
-| 12-30 12:56 | [慢讯 isvoro Mo Lite 澳门(元旦刀关志特供) 放货了](https://www.nodeseek.com/post-1169042-1) | NodeSeek |
-| 12-30 12:55 | [[NQ] 荫云日本双ISP VPS](https://www.nodeseek.com/post-1169041-1) | NodeSeek |
-| 12-30 12:55 | [gemini pro 学生，4天前掉了，退款$8.7](https://www.nodeseek.com/post-1169040-1) | NodeSeek |
-| 12-30 12:54 | [名称：新聊斋(2026) 4K 更新至33集](https://t.me/shareAliyun/103206) | tg-sharealiyun |
-| 12-30 12:52 | [名称：士兵荣耀(2026) 4K 更新至06集](https://t.me/shareAliyun/103205) | tg-sharealiyun |
-| 12-30 12:51 | [名称：士兵荣耀 (2026) [WEB-4K] [国语中字] [更至6集]](https://t.me/yunpanxunlei/43441) | tg-yunpanxunlei |
-| 12-30 12:50 | [名称：明日乐园(2026) 4K 更新至11集](https://t.me/shareAliyun/103204) | tg-sharealiyun |
-| 12-30 12:48 | [名称：紫色大丽花(2026) 4K 更新至09集](https://t.me/shareAliyun/103203) | tg-sharealiyun |
-| 12-30 12:46 | [名称：隐瞒之事(2026) 4K 更新至19集](https://t.me/shareAliyun/103202) | tg-sharealiyun |
-| 12-30 12:35 | [名称：春光乍泄 春光乍洩](https://t.me/shareAliyun/103201) | tg-sharealiyun |
-| 12-30 12:33 | [名称：雪中悍刀行(2026)4K更新至06集](https://t.me/yunpanxunlei/43440) | tg-yunpanxunlei |
-| 12-30 12:33 | [名称：雪中悍刀行(2026)4K更新至06集](https://t.me/shareAliyun/103200) | tg-sharealiyun |
-| 12-30 12:30 | [《漂流瓶》](https://t.me/YioveComplex/75855) | tg-yiove |
-| 12-30 12:30 | [《漂流瓶》](https://t.me/YioveComplex/75854) | tg-yiove |
-| 12-30 12:30 | [《漂流瓶》](https://t.me/YioveComplex/75853) | tg-yiove |
-| 12-30 12:23 | [名称：新聊斋 (2026) [WEB-4K] [国语中字] [更至33集]](https://t.me/yunpanxunlei/43439) | tg-yunpanxunlei |
-| 12-30 12:23 | [名称：【PC游戏】《双影奇境》官中-附联机补丁](https://t.me/shareAliyun/103199) | tg-sharealiyun |
-| 12-30 12:23 | [名称：【PC游戏】《仁王3》 豪华中文-天草大乱DLC+全DLC+全季票+预购特典-支持手柄](https://t.me/shareAliyun/103198) | tg-sharealiyun |
-| 12-30 12:23 | [名称：【PC游戏】《博德之门3》 豪华中文-全DLC](https://t.me/shareAliyun/103197) | tg-sharealiyun |
-| 12-30 12:22 | [名称：【PC游戏】《红色沙漠》官中数字豪华版-全DLC+预购特典-VS38免虚拟机-解压即玩版](https://t.me/shareAliyun/103196) | tg-sharealiyun |
-| 12-30 12:22 | [名称：【PC游戏】《真三国无双：起源》中字国语-金兔马+梦幻四英杰+预购特典+全DLC](https://t.me/shareAliyun/103195) | tg-sharealiyun |
-| 12-30 12:18 | [名称：三体短篇集：平行之境(2026) 4K 高码 更新至03集](https://t.me/yunpanxunlei/43438) | tg-yunpanxunlei |
-| 12-30 12:18 | [名称：三体短篇集：平行之境(2026) 4K 高码 更新至03集](https://t.me/shareAliyun/103194) | tg-sharealiyun |
-| 12-30 12:10 | [名称：灵境行者(2026)4K 更新至19集](https://t.me/yunpanxunlei/43437) | tg-yunpanxunlei |
-| 12-30 12:10 | [名称：灵境行者(2026)4K 更新至19集](https://t.me/shareAliyun/103193) | tg-sharealiyun |
-| 12-30 12:08 | [名称：广州风云 (2026) [WEB-4K] [国语中字] [全36集]](https://t.me/yunpanxunlei/43436) | tg-yunpanxunlei |
-| 12-30 12:07 | [名称：广州风云 (2026)【更34集】【4K.SDR】【内封简中】【剧情/古装】【朱亚文/俞灏明】](https://t.me/yunpanxunlei/43435) | tg-yunpanxunlei |
+| 12-30 16:41 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-30 16:41 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-30 16:41 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-30 16:37 | [【出】+150 出missionhost 4刀/月 绝版家宽](https://www.nodeseek.com/post-1169498-1) | NodeSeek |
+| 12-30 16:37 | [[IP-Quality留档] Resiux三号线](https://www.nodeseek.com/post-1169497-1) | NodeSeek |
+| 12-30 16:37 | [机器滞销，帮帮我们😭出租netcup-4C-8G-德国和美东的性能机（用途：PT、Ai、跑agent、建站测试等）](https://www.nodeseek.com/post-1169496-1) | NodeSeek |
+| 12-30 16:37 | [为啥新换的dmit的ip IPQS分数99](https://www.nodeseek.com/post-1169495-1) | NodeSeek |
+| 12-30 16:37 | [有没有性价比的日本流量机推荐，或者收一个](https://www.nodeseek.com/post-1169494-1) | NodeSeek |
+| 12-30 16:36 | [电信宽带，美西小鸡深夜测速 53Mbps，晚高峰一般掉多少？](https://www.nodeseek.com/post-1169493-1) | NodeSeek |
+| 12-30 16:35 | [chatgpt重置与否看tibo的推特，反重力看谁的？](https://www.nodeseek.com/post-1169492-1) | NodeSeek |
+| 12-30 16:35 | [40出，gpt team高级席位炸弹车，成品号，已有7天挽留期](https://www.nodeseek.com/post-1169491-1) | NodeSeek |
+| 12-30 16:34 | [[nq]德国🐔自测留档](https://www.nodeseek.com/post-1169490-1) | NodeSeek |
+| 12-30 16:33 | [中国银行 2233万事达借记卡](https://www.nodeseek.com/post-1169489-1) | NodeSeek |
+| 12-30 16:33 | [【出】溢价150出mission 4刀/一个月](https://www.nodeseek.com/post-1169488-1) | NodeSeek |
+| 12-30 16:33 | [最近NTT ISP的厂家突然冒出一大堆 是啥情况](https://www.nodeseek.com/post-1169487-1) | NodeSeek |
+| 12-30 16:32 | [【TQ+NQ】DMIT LAX.AS3.Pro.TINY 11.9$ 留档](https://www.nodeseek.com/post-1169486-1) | NodeSeek |
+| 12-30 16:32 | [Ebssystems支持改邮箱吗？](https://www.nodeseek.com/post-1169485-1) | NodeSeek |
+| 12-30 16:32 | [出TG 2013年老号靓id 好看不贵经济实惠](https://www.nodeseek.com/post-1169484-1) | NodeSeek |
+| 12-30 16:32 | [bitget新卡](https://www.nodeseek.com/post-1169483-1) | NodeSeek |
+| 12-30 16:31 | [2027年1月15日后intel mac用不了codex客户端了吗。](https://www.nodeseek.com/post-1169482-1) | NodeSeek |
+| 12-30 16:31 | [dedione 59.99$一年三网双程优化？](https://www.nodeseek.com/post-1169481-1) | NodeSeek |
+| 12-30 16:31 | [[IP Quality] Dallas Cox 仅留档](https://www.nodeseek.com/post-1169480-1) | NodeSeek |
+| 12-30 16:31 | [【收】DMIT 品川 Shinagawa 199/239 款，溢价收，自用](https://www.nodeseek.com/post-1169479-1) | NodeSeek |
+| 12-30 16:30 | [《漂流瓶》](https://t.me/YioveComplex/75861) | tg-yiove |
+| 12-30 16:30 | [《漂流瓶》](https://t.me/YioveComplex/75860) | tg-yiove |
+| 12-30 16:30 | [《漂流瓶》](https://t.me/YioveComplex/75859) | tg-yiove |
+| 12-30 16:01 | [名称：家在澳门 (2026) 更至15集 [4K][都市生活][赵志伟/吴宣仪]](https://t.me/yunpanxunlei/43461) | tg-yunpanxunlei |
+| 12-30 16:00 | [[Epic Games] (Game) Another Crab's Treasure](https://t.me/FreeGamesNews/13868) | tg-freegamesnews |
+| 12-30 16:00 | [[Steam] (Game) Evoland 2](https://t.me/FreeGamesNews/13869) | tg-freegamesnews |
+| 12-30 15:59 | [名称：警是个大佬 (2026) 更至13集 [港剧][罗子溢/林盛斌/王敏奕][奇幻/ 喜剧]](https://t.me/yunpanxunlei/43460) | tg-yunpanxunlei |
+| 12-30 15:56 | [名称：广州风云 (2026) 更至36集完结 [4K][清代/剧情][朱亚文/俞灏明]/ 广州十三行](https://t.me/yunpanxunlei/43459) | tg-yunpanxunlei |
+| 12-30 15:51 | [名称：心诉 (2026) 全30集完结 [4K][刑侦/司法][王阳/孙千/涂松岩/谢可寅]](https://t.me/yunpanxunlei/43458) | tg-yunpanxunlei |
+| 12-30 15:49 | [名称：新聊斋 (2026) 更至33集 [4K][志怪/奇幻][陈若轩/李嘉琦]](https://t.me/yunpanxunlei/43457) | tg-yunpanxunlei |
+| 12-30 15:43 | [名称：明日乐园 (2026) 更新至11集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]](https://t.me/yunpanxunlei/43456) | tg-yunpanxunlei |
+| 12-30 15:41 | [名称：士兵荣耀 (2026) 更至06集 [4K][军旅][陈永胜/李昀锐]](https://t.me/yunpanxunlei/43455) | tg-yunpanxunlei |
+| 12-30 15:39 | [名称：美顺与长生 (2026) 更至08集 [4K][剧情][黄轩/刘浩存]](https://t.me/yunpanxunlei/43454) | tg-yunpanxunlei |
+| 12-30 15:37 | [名称：紫色大丽花 (2026) 更至09集 [4K][都市爱情][陈靖可/贾静雯]](https://t.me/yunpanxunlei/43453) | tg-yunpanxunlei |
+| 12-30 15:35 | [名称：隐瞒之事 (2026) 更至19集 [4K][悬疑/爱情/刑侦][陈晓/杨子姗]](https://t.me/yunpanxunlei/43452) | tg-yunpanxunlei |
+| 12-30 15:33 | [名称：都市古仙医 (2026) 更至242集 [4K][国漫][奇幻/动画]](https://t.me/yunpanxunlei/43451) | tg-yunpanxunlei |
+| 12-30 15:30 | [名称：大夏守墓人 (2026) 更至29集 [都市奇幻/国漫]](https://t.me/yunpanxunlei/43450) | tg-yunpanxunlei |
+| 12-30 15:28 | [名称：凌天独尊 (2026)更至73集 [4K][国漫][奇幻/动画]](https://t.me/yunpanxunlei/43449) | tg-yunpanxunlei |
+| 12-30 15:25 | [名称：闽都侠仙传之靖姑 (2026) 更至02集 [4K/H265][古风/武侠/2D]](https://t.me/yunpanxunlei/43448) | tg-yunpanxunlei |
+| 12-30 15:24 | [名称：广州风云(2026) 4K 更新至36集完结](https://t.me/shareAliyun/103212) | tg-sharealiyun |
+| 12-30 15:24 | [名称：一本小学语文同步训练2年级上册-自主测评卷](https://t.me/shareAliyun/103211) | tg-sharealiyun |
+| 12-30 15:18 | [名称：三体短篇集：平行之境 (2026) 更至03集 [4K][H265][科幻/奇幻]](https://t.me/yunpanxunlei/43447) | tg-yunpanxunlei |
+| 12-30 15:15 | [名称：灵境行者 (2026) 更至19集 [4K][国漫/奇幻/动画]](https://t.me/yunpanxunlei/43446) | tg-yunpanxunlei |
+| 12-30 15:09 | [名称：雪中悍刀行 (2026) 更至06集 [4K][武侠/国漫/动画]](https://t.me/yunpanxunlei/43445) | tg-yunpanxunlei |
+| 12-30 14:43 | [名称：张惠妹 - 阿密特3 (2026) FLAC](https://t.me/yunpanxunlei/43444) | tg-yunpanxunlei |
+| 12-30 14:37 | [名称：他心不难测](https://t.me/shareAliyun/103210) | tg-sharealiyun |
+| 12-30 14:30 | [《漂流瓶》](https://t.me/YioveComplex/75858) | tg-yiove |
 
 ## 源状态
 

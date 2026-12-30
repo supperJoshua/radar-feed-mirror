@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-30 20:03Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-30 20:29Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,9 +8,20 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-30 20:00 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-30 20:00 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-30 20:00 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-30 20:27 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-30 20:27 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-30 20:27 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-30 20:24 | [大家知道元旦GPT还会重置额度吗？](https://www.nodeseek.com/post-1169685-1) | NodeSeek |
+| 12-30 20:21 | [[收] 欧洲 xtom/K系 线路鸡](https://www.nodeseek.com/post-1169684-1) | NodeSeek |
+| 12-30 20:19 | [[杀鸡]nuyek 11刀款](https://www.nodeseek.com/post-1169683-1) | NodeSeek |
+| 12-30 20:17 | [[收] 想要个raksmart家isp 1.8款](https://www.nodeseek.com/post-1169682-1) | NodeSeek |
+| 12-30 20:13 | [出个四字符叠字域名](https://www.nodeseek.com/post-1169681-1) | NodeSeek |
+| 12-30 20:13 | [【收】+20收个DediRock LA 10刀以内一年的](https://www.nodeseek.com/post-1169680-1) | NodeSeek |
+| 12-30 20:10 | [[TQ] nexroute sg lite](https://www.nodeseek.com/post-1169679-1) | NodeSeek |
+| 12-30 20:08 | [输入法会中毒吗？](https://www.nodeseek.com/post-1169678-1) | NodeSeek |
+| 12-30 20:08 | [关定位是系统关定位吗？](https://www.nodeseek.com/post-1169677-1) | NodeSeek |
+| 12-30 20:04 | [沃达丰送谷歌pro结束了吗？](https://www.nodeseek.com/post-1169676-1) | NodeSeek |
+| 12-30 19:59 | [codex有没有测指纹好用的工具](https://www.nodeseek.com/post-1169675-1) | NodeSeek |
 | 12-30 19:55 | [绿云 东京软银 2222](https://www.nodeseek.com/post-1169674-1) | NodeSeek |
 | 12-30 19:52 | [【NQ/TQ留档】ZoroCloud - JP-TRI-Plus](https://www.nodeseek.com/post-1169673-1) | NodeSeek |
 | 12-30 19:52 | [神秘v6优化小鸡，还送个神秘伪家宽](https://www.nodeseek.com/post-1169672-1) | NodeSeek |
@@ -20,17 +31,6 @@
 | 12-30 19:47 | [收PPF的Global，就是可以搭建内网的那个，年付+350，季付+300。如果一个号机子都有，那整个号也可以收，根据鸡子报价。](https://www.nodeseek.com/post-1169668-1) | NodeSeek |
 | 12-30 19:46 | [【收】妙妙屋X永久付费许可证](https://www.nodeseek.com/post-1169667-1) | NodeSeek |
 | 12-30 19:44 | [workbudy缓存只有5分钟](https://www.nodeseek.com/post-1169666-1) | NodeSeek |
-| 12-30 19:43 | [cc switch切换gpt账号的时候, 登录授权会失效..](https://www.nodeseek.com/post-1169665-1) | NodeSeek |
-| 12-30 19:41 | [这波Tibo重置浪潮终于蹬完了，明天去旅游了，旅游回来后再蹬](https://www.nodeseek.com/post-1169664-1) | NodeSeek |
-| 12-30 19:38 | [[NQ] nexroute sg lite](https://www.nodeseek.com/post-1169663-1) | NodeSeek |
-| 12-30 19:35 | [收gpt生图key的靠谱吗](https://www.nodeseek.com/post-1169662-1) | NodeSeek |
-| 12-30 19:32 | [每天一万次的http出站请求，有啥小鸡推荐吗](https://www.nodeseek.com/post-1169661-1) | NodeSeek |
-| 12-30 19:31 | [狗妈和奶爸事还是灵车状态吗](https://www.nodeseek.com/post-1169660-1) | NodeSeek |
-| 12-30 19:28 | [【收】六六云美西NTT，199/年](https://www.nodeseek.com/post-1169659-1) | NodeSeek |
-| 12-30 19:24 | [中转站的Claude好贵啊](https://www.nodeseek.com/post-1169658-1) | NodeSeek |
-| 12-30 19:24 | [AI发展的这么快。。各位都是怎么拿ai变现的？](https://www.nodeseek.com/post-1169657-1) | NodeSeek |
-| 12-30 19:24 | [临期的GPT team是不是容易降智？](https://www.nodeseek.com/post-1169656-1) | NodeSeek |
-| 12-30 19:21 | [ai中转站有什么比较好用的？](https://www.nodeseek.com/post-1169654-1) | NodeSeek |
 | 12-30 18:44 | [名称：哈利·波特与魔法石/哈利·波特/哈利波特(2026)【更02集】【4K.高码率】【内封简繁英】【杜比全景声】](https://t.me/yunpanxunlei/43465) | tg-yunpanxunlei |
 | 12-30 18:30 | [《漂流瓶》](https://t.me/YioveComplex/75864) | tg-yiove |
 | 12-30 18:30 | [《漂流瓶》](https://t.me/YioveComplex/75863) | tg-yiove |

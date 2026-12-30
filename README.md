@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-30 12:13Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-30 12:42Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,31 +8,47 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-30 12:10 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-30 12:10 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-30 12:10 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-30 12:38 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-30 12:38 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-30 12:38 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-30 12:35 | [名称：春光乍泄 春光乍洩](https://t.me/shareAliyun/103201) | tg-sharealiyun |
+| 12-30 12:33 | [名称：雪中悍刀行(2026)4K更新至06集](https://t.me/yunpanxunlei/43440) | tg-yunpanxunlei |
+| 12-30 12:33 | [名称：雪中悍刀行(2026)4K更新至06集](https://t.me/shareAliyun/103200) | tg-sharealiyun |
+| 12-30 12:33 | [【18出】出个牛马云洛杉矶，cloudnium lax 0.79](https://www.nodeseek.com/post-1168988-1) | NodeSeek |
+| 12-30 12:33 | [有没有大佬知道gpt plus的重置卡要怎么获得？我记得我刚开始用时，总是有重置卡，但现在己经很久没有了，，](https://www.nodeseek.com/post-1168987-1) | NodeSeek |
+| 12-30 12:33 | [GPT 48月Business套餐单席位疑问](https://www.nodeseek.com/post-1168986-1) | NodeSeek |
+| 12-30 12:32 | [【出】剩余价值出 干杯云 洛杉矶 AT&T 家宽 2C2G-20G 80M口 110/120 包push 两个](https://www.nodeseek.com/post-1168985-1) | NodeSeek |
+| 12-30 12:32 | [【NQ+TQ】Misaka Berlin.Perminum.Pro](https://www.nodeseek.com/post-1168984-1) | NodeSeek |
+| 12-30 12:32 | [改邮出isvoro余额20](https://www.nodeseek.com/post-1168983-1) | NodeSeek |
+| 12-30 12:32 | [龟壳敲开了~~~](https://www.nodeseek.com/post-1168982-1) | NodeSeek |
+| 12-30 12:31 | [谷歌退订黑五 学生认证，原来是为了腾出算力，给大家用开源的Carbon Hydrogen](https://www.nodeseek.com/post-1168981-1) | NodeSeek |
+| 12-30 12:30 | [GPT 5小时额度可以让dot 踢](https://www.nodeseek.com/post-1168980-1) | NodeSeek |
+| 12-30 12:30 | [龙系怎么了？为什么最近那么难用](https://www.nodeseek.com/post-1168979-1) | NodeSeek |
+| 12-30 12:30 | [【mjj历险记】世界boss记录](https://www.nodeseek.com/post-1168978-1) | NodeSeek |
+| 12-30 12:30 | [《漂流瓶》](https://t.me/YioveComplex/75855) | tg-yiove |
+| 12-30 12:30 | [《漂流瓶》](https://t.me/YioveComplex/75854) | tg-yiove |
+| 12-30 12:30 | [《漂流瓶》](https://t.me/YioveComplex/75853) | tg-yiove |
+| 12-30 12:29 | [氖基米怎么道德感这么强](https://www.nodeseek.com/post-1168977-1) | NodeSeek |
+| 12-30 12:29 | [出奶爸 Neburst HK 251USD 年付](https://www.nodeseek.com/post-1168976-1) | NodeSeek |
+| 12-30 12:28 | [【40收】wawo Hk-Kvm-ipv4-D組 - HK-Simple-0.5G-1-LS 年付33款](https://www.nodeseek.com/post-1168975-1) | NodeSeek |
+| 12-30 12:28 | [忆往昔](https://www.nodeseek.com/post-1168974-1) | NodeSeek |
+| 12-30 12:28 | [[NQ] Zouter JP](https://www.nodeseek.com/post-1168973-1) | NodeSeek |
+| 12-30 12:28 | [gemini天天回答都要带一点泄露的思考链🤣](https://www.nodeseek.com/post-1168972-1) | NodeSeek |
+| 12-30 12:28 | [RN大水牛使用建议](https://www.nodeseek.com/post-1168971-1) | NodeSeek |
+| 12-30 12:26 | [有咩有玩饭否的老登](https://www.nodeseek.com/post-1168970-1) | NodeSeek |
+| 12-30 12:26 | [（只测不评）DMIT TYO Shinagawa $199.9/Y](https://www.nodeseek.com/post-1168969-1) | NodeSeek |
+| 12-30 12:23 | [名称：新聊斋 (2026) [WEB-4K] [国语中字] [更至33集]](https://t.me/yunpanxunlei/43439) | tg-yunpanxunlei |
+| 12-30 12:23 | [名称：【PC游戏】《双影奇境》官中-附联机补丁](https://t.me/shareAliyun/103199) | tg-sharealiyun |
+| 12-30 12:23 | [名称：【PC游戏】《仁王3》 豪华中文-天草大乱DLC+全DLC+全季票+预购特典-支持手柄](https://t.me/shareAliyun/103198) | tg-sharealiyun |
+| 12-30 12:23 | [名称：【PC游戏】《博德之门3》 豪华中文-全DLC](https://t.me/shareAliyun/103197) | tg-sharealiyun |
+| 12-30 12:22 | [名称：【PC游戏】《红色沙漠》官中数字豪华版-全DLC+预购特典-VS38免虚拟机-解压即玩版](https://t.me/shareAliyun/103196) | tg-sharealiyun |
+| 12-30 12:22 | [名称：【PC游戏】《真三国无双：起源》中字国语-金兔马+梦幻四英杰+预购特典+全DLC](https://t.me/shareAliyun/103195) | tg-sharealiyun |
+| 12-30 12:18 | [名称：三体短篇集：平行之境(2026) 4K 高码 更新至03集](https://t.me/yunpanxunlei/43438) | tg-yunpanxunlei |
+| 12-30 12:18 | [名称：三体短篇集：平行之境(2026) 4K 高码 更新至03集](https://t.me/shareAliyun/103194) | tg-sharealiyun |
+| 12-30 12:10 | [名称：灵境行者(2026)4K 更新至19集](https://t.me/yunpanxunlei/43437) | tg-yunpanxunlei |
+| 12-30 12:10 | [名称：灵境行者(2026)4K 更新至19集](https://t.me/shareAliyun/103193) | tg-sharealiyun |
 | 12-30 12:08 | [名称：广州风云 (2026) [WEB-4K] [国语中字] [全36集]](https://t.me/yunpanxunlei/43436) | tg-yunpanxunlei |
 | 12-30 12:07 | [名称：广州风云 (2026)【更34集】【4K.SDR】【内封简中】【剧情/古装】【朱亚文/俞灏明】](https://t.me/yunpanxunlei/43435) | tg-yunpanxunlei |
-| 12-30 12:07 | [【出】+100出干杯云 美国加州AT&T家宽5号线 自带网关升级](https://www.nodeseek.com/post-1168925-1) | NodeSeek |
-| 12-30 12:07 | [要多少级可以改签名](https://www.nodeseek.com/post-1168924-1) | NodeSeek |
-| 12-30 12:07 | [google gemini千万别找陌生人开车拼车，站里好几个人去开车3天不到被封反重力agy](https://www.nodeseek.com/post-1168923-1) | NodeSeek |
-| 12-30 12:06 | [兄弟们天气冷了，你们都这么玩电脑的，被窝还是坐着，床上有没有什么比较方便的方案](https://www.nodeseek.com/post-1168922-1) | NodeSeek |
-| 12-30 12:06 | [反重力额度感觉好耐用](https://www.nodeseek.com/post-1168921-1) | NodeSeek |
-| 12-30 12:04 | [现在买个vps机子这么难吗](https://www.nodeseek.com/post-1168919-1) | NodeSeek |
-| 12-30 12:03 | [VOXI的esim卡，给谁发短信保号啊？目前好像只有发给85075能够成功](https://www.nodeseek.com/post-1168918-1) | NodeSeek |
-| 12-30 12:03 | [咨询一个codex使用技巧](https://www.nodeseek.com/post-1168917-1) | NodeSeek |
-| 12-30 12:02 | [求香港稳定鸡鸡推荐](https://www.nodeseek.com/post-1168916-1) | NodeSeek |
-| 12-30 12:01 | [有没有大佬买了solidvps的这个杜甫盲盒的呀？](https://www.nodeseek.com/post-1168915-1) | NodeSeek |
-| 12-30 12:01 | [出懒猫云3折新加坡狗妈小杯 100r](https://www.nodeseek.com/post-1168914-1) | NodeSeek |
-| 12-30 12:01 | [【车找人】正价开的gemini pro 网页端/独享 美区，剩余22天，共10r ，可以拿小号来](https://www.nodeseek.com/post-1168913-1) | NodeSeek |
-| 12-30 12:00 | [出• 套餐类型：SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE](https://www.nodeseek.com/post-1168912-1) | NodeSeek |
-| 12-30 12:00 | [bitget fiat24老卡可以充gpt pro 100 200吗？](https://www.nodeseek.com/post-1168911-1) | NodeSeek |
-| 12-30 11:59 | [最近DMIT TYO修好了？](https://www.nodeseek.com/post-1168910-1) | NodeSeek |
-| 12-30 11:59 | [元旦节大家去哪里玩](https://www.nodeseek.com/post-1168909-1) | NodeSeek |
-| 12-30 11:59 | [现在哪里买whmcs便宜？](https://www.nodeseek.com/post-1168908-1) | NodeSeek |
-| 12-30 11:58 | [卧槽啊，TEAM双倍额度车，1.7号到期](https://www.nodeseek.com/post-1168907-1) | NodeSeek |
-| 12-30 11:58 | [现在德国沃达丰保号啥姿势](https://www.nodeseek.com/post-1168906-1) | NodeSeek |
-| 12-30 11:56 | [【求问】收搬瓦工，有pp账单，但是过了180天，可以收吗？](https://www.nodeseek.com/post-1168905-1) | NodeSeek |
 | 12-30 11:42 | [名称：士兵荣耀 (2026)【更05集】【4K.HDR】【内封简中】【陈永胜/李昀锐】【剧情】](https://t.me/yunpanxunlei/43434) | tg-yunpanxunlei |
 | 12-30 11:10 | [[Steam] (Game) Deep Drift Signal Below](https://t.me/FreeGamesNews/13864) | tg-freegamesnews |
 | 12-30 11:08 | [名称：隐瞒之事‎ (2026) 【更19集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】](https://t.me/yunpanxunlei/43433) | tg-yunpanxunlei |
@@ -42,22 +58,6 @@
 | 12-30 10:48 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
 | 12-30 10:48 | [Pix the Cat（$0.75）](https://store.steampowered.com/app/330180) | CheapShark |
 | 12-30 10:48 | [The Next BIG Thing（$0.72）](https://store.steampowered.com/app/58570) | CheapShark |
-| 12-30 10:48 | [X3: Reunion（$1.00）](https://store.steampowered.com/app/2810) | CheapShark |
-| 12-30 10:48 | [City Life 2008（$1.00）](https://store.steampowered.com/app/4460) | CheapShark |
-| 12-30 10:48 | [Runaway, A Road Adventure（$0.75）](https://store.steampowered.com/app/7210) | CheapShark |
-| 12-30 10:48 | [X: Beyond the Frontier（$0.50）](https://store.steampowered.com/app/2840) | CheapShark |
-| 12-30 10:48 | [Space Run（$0.75）](https://store.steampowered.com/app/275670) | CheapShark |
-| 12-30 10:48 | [Etherium（$1.00）](https://store.steampowered.com/app/245370) | CheapShark |
-| 12-30 10:48 | [X3: Reunion（$0.73）](https://store.steampowered.com/app/2810) | CheapShark |
-| 12-30 10:48 | [Evil Genius（$1.00）](https://store.steampowered.com/app/3720) | CheapShark |
-| 12-30 10:48 | [Bulb Boy（$0.89）](https://store.steampowered.com/app/390290) | CheapShark |
-| 12-30 10:48 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-30 10:48 | [Inversion（$0.74）](https://store.steampowered.com/app/212410) | CheapShark |
-| 12-30 10:48 | [Bunnyhop（$0.00）](https://www.cheapshark.com/redirect?dealID=FJoR7btl%2Fq4Rnr3MqslNGDgn1eueozeJ0J9lE4lsVps%3D) | CheapShark |
-| 12-30 10:48 | [2064: Read Only Memories（$0.90）](https://store.steampowered.com/app/330820) | CheapShark |
-| 12-30 10:48 | [Two Skateboards Driving Simulator（$0.00）](https://www.cheapshark.com/redirect?dealID=8avSWkczJeITfrggMLttjsB3WogZrrUGHfD9SQq4S0A%3D) | CheapShark |
-| 12-30 10:48 | [Bury me, my Love（$0.47）](https://store.steampowered.com/app/808090) | CheapShark |
-| 12-30 10:48 | [Holy Potatoes! A Weapon Shop?!（$0.99）](https://store.steampowered.com/app/363600) | CheapShark |
 
 ## 源状态
 

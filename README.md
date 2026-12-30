@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-30 03:57Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-30 04:26Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,29 +8,32 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-30 03:54 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-30 03:54 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-30 03:54 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-30 03:52 | [在colab上部署破限模型会封号吗？](https://www.nodeseek.com/post-1167793-1) | NodeSeek |
-| 12-30 03:51 | [【NQ】DMIT US T1测评](https://www.nodeseek.com/post-1167792-1) | NodeSeek |
-| 12-30 03:51 | [(出) vmiss  US.LA.TRI.Basic](https://www.nodeseek.com/post-1167791-1) | NodeSeek |
-| 12-30 03:50 | [想买只宠物犬](https://www.nodeseek.com/post-1167790-1) | NodeSeek |
-| 12-30 03:50 | [CCS3c4g40t年付正价23.99现在买不到了吗？](https://www.nodeseek.com/post-1167789-1) | NodeSeek |
-| 12-30 03:49 | [gpt网页界面没有选择模型的地方，是因为免费的吗。](https://www.nodeseek.com/post-1167788-1) | NodeSeek |
-| 12-30 03:48 | [【出】78 DataWave SG 10.8/月 并送VPS.TAXI SG](https://www.nodeseek.com/post-1167787-1) | NodeSeek |
-| 12-30 03:48 | [出claude解封号](https://www.nodeseek.com/post-1167786-1) | NodeSeek |
-| 12-30 03:48 | [中转服务器推荐](https://www.nodeseek.com/post-1167785-1) | NodeSeek |
-| 12-30 03:47 | [SQLite测试代码是业务代码的590倍](https://www.nodeseek.com/post-1167783-1) | NodeSeek |
-| 12-30 03:47 | [dmit pro 调优请教](https://www.nodeseek.com/post-1167782-1) | NodeSeek |
-| 12-30 03:46 | [怎么支付搞定google AI订阅？](https://www.nodeseek.com/post-1167781-1) | NodeSeek |
-| 12-30 03:46 | [高价回收TG新号、双向号](https://www.nodeseek.com/post-1167780-1) | NodeSeek |
-| 12-30 03:46 | [【3/8】team炸弹车高级席位，持续发车，已提前六小时发车](https://www.nodeseek.com/post-1167779-1) | NodeSeek |
-| 12-30 03:46 | [【出】CstServer CVM EPYC DEX1 法兰克福云服务器（中国精品CN2）（500G流量）｜netlab上游｜三网精品CN2 GIA/9929/CMIN2](https://www.nodeseek.com/post-1167778-1) | NodeSeek |
-| 12-30 03:45 | [【车找人】Google ultra 20x 招人](https://www.nodeseek.com/post-1167777-1) | NodeSeek |
-| 12-30 03:45 | [Raksmart 避坑后续：把 QEMU Guest Agent 偷家日志交工单，客服直接装傻甩锅说是用户自己机内的问题](https://www.nodeseek.com/post-1167776-1) | NodeSeek |
-| 12-30 03:45 | [【NQ复测】JoySol的日B，我觉得值得年付留着用了。](https://www.nodeseek.com/post-1167775-1) | NodeSeek |
-| 12-30 03:45 | [【NQ】vmiss tri 23段](https://www.nodeseek.com/post-1167774-1) | NodeSeek |
-| 12-30 03:44 | [【招测试】写了个小内存 VPS 拼车面板，找几个人测试一下](https://www.nodeseek.com/post-1167773-1) | NodeSeek |
+| 12-30 04:23 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-30 04:23 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-30 04:23 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-30 04:19 | [【书接上回】Codex拼车｜ChatGPT Pro200 20x｜280元/月](https://www.nodeseek.com/post-1167851-1) | NodeSeek |
+| 12-30 04:19 | [日本大阪谷歌邮箱被封了，龟后台是不是可以更换邮箱？](https://www.nodeseek.com/post-1167850-1) | NodeSeek |
+| 12-30 04:19 | [【出】六六云 美西双ISP NTT 新网段￥199年付特价，摸完就出](https://www.nodeseek.com/post-1167849-1) | NodeSeek |
+| 12-30 04:17 | [最近攻击事件这么多，有没有大善人把所有银行黑了，储户的钱平均分掉](https://www.nodeseek.com/post-1167848-1) | NodeSeek |
+| 12-30 04:15 | [Pickle 邀请码自取，Kr那边类似 Muse 的助理](https://www.nodeseek.com/post-1167846-1) | NodeSeek |
+| 12-30 04:15 | [绿云的 4tb 大盘鸡 软银 有出的吗？](https://www.nodeseek.com/post-1167845-1) | NodeSeek |
+| 12-30 04:15 | [收个美国家宽ip vps 优先：洛杉矶+att](https://www.nodeseek.com/post-1167844-1) | NodeSeek |
+| 12-30 04:14 | [出SSNAICloud 1号线 剩余价值出](https://www.nodeseek.com/post-1167843-1) | NodeSeek |
+| 12-30 04:14 | [我发现模型是不是有甜点区域？](https://www.nodeseek.com/post-1167842-1) | NodeSeek |
+| 12-30 04:13 | [claude max号池微注入现签 0.8x倍率对接的中转站私信 随时可以测试](https://www.nodeseek.com/post-1167841-1) | NodeSeek |
+| 12-30 04:13 | [[出]75出vps.taxi LA IPv6 Only Mini 6刀/年](https://www.nodeseek.com/post-1167840-1) | NodeSeek |
+| 12-30 04:13 | [Muse风控了，](https://www.nodeseek.com/post-1167838-1) | NodeSeek |
+| 12-30 04:13 | [[出]gpt plus日抛号](https://www.nodeseek.com/post-1167837-1) | NodeSeek |
+| 12-30 04:12 | [【出】300出 EBSSystems 的Verizon家宽 1C2G 4.99刀续费同价](https://www.nodeseek.com/post-1167836-1) | NodeSeek |
+| 12-30 04:11 | [【2人拼车】🇲🇾 马来西亚 Mac mini M4 16G + 家庭宽带｜Claude Ultra 用户进](https://www.nodeseek.com/post-1167835-1) | NodeSeek |
+| 12-30 04:10 | [需要美区礼品卡随时可以找我](https://www.nodeseek.com/post-1167834-1) | NodeSeek |
+| 12-30 04:09 | [去香港办卡把路费赚回来](https://www.nodeseek.com/post-1167833-1) | NodeSeek |
+| 12-30 04:08 | [museapp低系统](https://www.nodeseek.com/post-1167831-1) | NodeSeek |
+| 12-30 04:08 | [[NodeQuality] DataWave hk](https://www.nodeseek.com/post-1167830-1) | NodeSeek |
+| 12-30 04:07 | [Mitce 避雷这个✈，据说是新加坡的。望避雷避雷避雷！！！！！！！！！！！](https://www.nodeseek.com/post-1167829-1) | NodeSeek |
+| 12-30 04:05 | [名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至19集]](https://t.me/yunpanxunlei/43415) | tg-yunpanxunlei |
+| 12-30 04:02 | [名称：警是个大佬 警是個大佬(2026)【更12集】【1080p.SDR】【喜剧/奇幻】【罗子溢/林盛斌】](https://t.me/yunpanxunlei/43414) | tg-yunpanxunlei |
+| 12-30 03:57 | [名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [更至9集]](https://t.me/yunpanxunlei/43413) | tg-yunpanxunlei |
 | 12-30 03:30 | [The Survivalists（$0.00）](https://store.steampowered.com/app/897450) | CheapShark |
 | 12-30 03:30 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 12-30 03:30 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
@@ -55,9 +58,6 @@
 | 12-30 03:30 | [Yesterday（$0.72）](https://store.steampowered.com/app/205840) | CheapShark |
 | 12-30 03:30 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
 | 12-30 03:30 | [Final Exam（$0.75）](https://store.steampowered.com/app/233190) | CheapShark |
-| 12-30 03:30 | [Ground Control II: Operation Exodus（$0.80）](https://store.steampowered.com/app/254840) | CheapShark |
-| 12-30 03:30 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-30 03:30 | [Yesterday（$0.75）](https://store.steampowered.com/app/205840) | CheapShark |
 
 ## 源状态
 

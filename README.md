@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-30 19:06Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-30 19:35Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,33 +8,33 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-30 19:02 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-30 19:02 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-30 19:02 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-30 18:56 | [【+120收】Zouter HK 首发 2T 年付99](https://www.nodeseek.com/post-1169641-1) | NodeSeek |
+| 12-30 19:31 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-30 19:31 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-30 19:31 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-30 19:24 | [中转站的Claude好贵啊](https://www.nodeseek.com/post-1169658-1) | NodeSeek |
+| 12-30 19:24 | [AI发展的这么快。。各位都是怎么拿ai变现的？](https://www.nodeseek.com/post-1169657-1) | NodeSeek |
+| 12-30 19:24 | [临期的GPT team是不是容易降智？](https://www.nodeseek.com/post-1169656-1) | NodeSeek |
+| 12-30 19:23 | [OVH 10G现在好开了吗？](https://www.nodeseek.com/post-1169655-1) | NodeSeek |
+| 12-30 19:21 | [现在OVH 10G好赌了嘛](https://www.nodeseek.com/post-1169654-1) | NodeSeek |
+| 12-30 19:19 | [收OVH 10G对等](https://www.nodeseek.com/post-1169653-1) | NodeSeek |
+| 12-30 19:19 | [30出pro100成品号一周左右使用，无质保](https://www.nodeseek.com/post-1169652-1) | NodeSeek |
+| 12-30 19:18 | [现在OVH ca区的 10G对等好开吗？](https://www.nodeseek.com/post-1169651-1) | NodeSeek |
+| 12-30 19:12 | [20r出已有7天挽留期的10x team，31号是20x team](https://www.nodeseek.com/post-1169650-1) | NodeSeek |
+| 12-30 19:06 | [反重力或者各大ai怎么破甲](https://www.nodeseek.com/post-1169649-1) | NodeSeek |
+| 12-30 19:06 | [过敏体质反重力](https://www.nodeseek.com/post-1169648-1) | NodeSeek |
+| 12-30 19:04 | [诸位，一年过去了，你们创造了什么没人用的大作品](https://www.nodeseek.com/post-1169647-1) | NodeSeek |
+| 12-30 19:04 | [dsh思考无限重复](https://www.nodeseek.com/post-1169646-1) | NodeSeek |
+| 12-30 19:03 | [有没有workbuddy重度用户](https://www.nodeseek.com/post-1169645-1) | NodeSeek |
+| 12-30 19:03 | [【高价收】OVH 美西 VPS-4 2027](https://www.nodeseek.com/post-1169644-1) | NodeSeek |
+| 12-30 19:02 | [[TQ] zouter jp](https://www.nodeseek.com/post-1169643-1) | NodeSeek |
+| 12-30 19:01 | [你们为什么用中转站？](https://www.nodeseek.com/post-1169642-1) | NodeSeek |
+| 12-30 18:56 | [【+110收】Zouter HK 首发 2T 年付99](https://www.nodeseek.com/post-1169641-1) | NodeSeek |
 | 12-30 18:55 | [zerocloud 住宅vps30几块一个月，为啥大家要抢100多一个月的](https://www.nodeseek.com/post-1169640-1) | NodeSeek |
 | 12-30 18:54 | [【NQ/TQ】野草云传输A](https://www.nodeseek.com/post-1169639-1) | NodeSeek |
-| 12-30 18:54 | [要2027年了，😐](https://www.nodeseek.com/post-1169638-1) | NodeSeek |
-| 12-30 18:53 | [求在美国的大佬帮忙激活一下 Tello eSIM](https://www.nodeseek.com/post-1169637-1) | NodeSeek |
-| 12-30 18:48 | [网络邻居太猛了](https://www.nodeseek.com/post-1169636-1) | NodeSeek |
-| 12-30 18:47 | [让我看看论坛里最有显存的男人，获胜者有鸡腿](https://www.nodeseek.com/post-1169635-1) | NodeSeek |
-| 12-30 18:46 | [自建 emby 私服，麻烦兄弟们体验下稳定性。](https://www.nodeseek.com/post-1169634-1) | NodeSeek |
-| 12-30 18:45 | [纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作](https://www.nodeseek.com/post-1169633-1) | NodeSeek |
 | 12-30 18:44 | [名称：哈利·波特与魔法石/哈利·波特/哈利波特(2026)【更02集】【4K.高码率】【内封简繁英】【杜比全景声】](https://t.me/yunpanxunlei/43465) | tg-yunpanxunlei |
-| 12-30 18:42 | [【香到离谱】No Ack 挪威/芬兰4C4G-50G无限流量 $3.94/季小鸡 老板通知免费换成SSD，这下真的超绝性价比了](https://www.nodeseek.com/post-1169632-1) | NodeSeek |
-| 12-30 18:42 | [溢价两千收瓦工，需要3.17年才能回本](https://www.nodeseek.com/post-1169631-1) | NodeSeek |
-| 12-30 18:41 | [【出】320出48u，币安内转，320/48=6.666](https://www.nodeseek.com/post-1169630-1) | NodeSeek |
-| 12-30 18:39 | [museOS](https://www.nodeseek.com/post-1169629-1) | NodeSeek |
 | 12-30 18:30 | [《漂流瓶》](https://t.me/YioveComplex/75864) | tg-yiove |
 | 12-30 18:30 | [《漂流瓶》](https://t.me/YioveComplex/75863) | tg-yiove |
 | 12-30 18:30 | [《漂流瓶》](https://t.me/YioveComplex/75862) | tg-yiove |
-| 12-30 18:29 | [问一下，六六云的家宽流量是双向计费还是单向的哦](https://www.nodeseek.com/post-1169628-1) | NodeSeek |
-| 12-30 18:28 | [收 DMIT LAX.AS3.T1.WEE $ 36.90 USD / 年繳 或者 LAX.AS3.T1.TINY  $ 6.90 USD / 月繳](https://www.nodeseek.com/post-1169627-1) | NodeSeek |
-| 12-30 18:28 | [【求购】带 Heavy 档老订阅的 Apple ID 整号，可改绑](https://www.nodeseek.com/post-1169626-1) | NodeSeek |
-| 12-30 18:27 | [【求购】带 SuperGrok 老价订阅的 Apple ID 整号，可改绑](https://www.nodeseek.com/post-1169625-1) | NodeSeek |
-| 12-30 18:26 | [🔥🔥午夜福利大赠送✨️✨️](https://www.nodeseek.com/post-1169624-1) | NodeSeek |
-| 12-30 18:24 | [【收】+500收PPFlight LIFT M 创始人](https://www.nodeseek.com/post-1169623-1) | NodeSeek |
-| 12-30 18:23 | [新年快乐，但是我没什么东西好抽奖](https://www.nodeseek.com/post-1169622-1) | NodeSeek |
 | 12-30 18:15 | [名称：美顺与长生(2026)【更08集】【4K.高码率】【内嵌简中】【爱情/年代】【黄轩/刘浩存】](https://t.me/yunpanxunlei/43464) | tg-yunpanxunlei |
 | 12-30 18:10 | [名称：大王别慌张2/大王别慌张 第二季(2026)【更20集】【4K.HDR】【内嵌简中】【喜剧/古装】【附第一季】](https://t.me/yunpanxunlei/43463) | tg-yunpanxunlei |
 | 12-30 18:00 | [名称：紫色大丽花(2026)【更09集】【4K.HQ.HDR/4K】【高码率】【内嵌简中】【贾静雯/陈靖可】](https://t.me/yunpanxunlei/43462) | tg-yunpanxunlei |

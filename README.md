@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-31 20:54Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-31 21:21Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,9 +8,15 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-31 20:52 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-31 20:52 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-31 20:52 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-31 21:19 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-31 21:19 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-31 21:19 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-31 21:15 | [Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 G…](https://www.nodeseek.com/post-1172454-1) | NodeSeek |
+| 12-31 21:11 | [名称：我们生活在南京](https://t.me/shareAliyun/103228) | tg-sharealiyun |
+| 12-31 21:10 | [阿里cdt号池](https://www.nodeseek.com/post-1172453-1) | NodeSeek |
+| 12-31 21:01 | [新年快乐！](https://www.nodeseek.com/post-1172452-1) | NodeSeek |
+| 12-31 20:56 | [有人知道 xtom 和 showfom 是什么关系吗](https://www.nodeseek.com/post-1172451-1) | NodeSeek |
+| 12-31 20:53 | [【带价来】收Netcup VPS 500、新2o类似套餐，接受溢价](https://www.nodeseek.com/post-1172450-1) | NodeSeek |
 | 12-31 20:52 | [PAYDAY 3（$0.00）](https://store.steampowered.com/app/1272080) | CheapShark |
 | 12-31 20:52 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 12-31 20:52 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
@@ -51,13 +57,7 @@
 | 12-31 20:52 | [Men of War: Assault Squad（$0.94）](https://store.steampowered.com/app/64000) | CheapShark |
 | 12-31 20:52 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
 | 12-31 20:52 | [Sniper Ghost Warrior 2（$1.00）](https://store.steampowered.com/app/34870) | CheapShark |
-| 12-31 20:48 | [qzz.io被封了吗](https://www.nodeseek.com/post-1172447-1) | NodeSeek |
-| 12-31 20:48 | [【快讯】Grok 5 分数出炉： AA 60分](https://www.nodeseek.com/post-1172446-1) | NodeSeek |
-| 12-31 20:44 | [Dmit，维护结束后，开始丢包。我真麻了。](https://www.nodeseek.com/post-1172445-1) | NodeSeek |
-| 12-31 20:40 | [40出个RakSmart SJC 双ISP NTT $1.81/月](https://www.nodeseek.com/post-1172444-1) | NodeSeek |
-| 12-31 20:36 | [溢价收 Netcup RS500 G12 Pro](https://www.nodeseek.com/post-1172443-1) | NodeSeek |
-| 12-31 20:32 | [「NQ+TQ」立陶宛5g网络静态家宽（是的你没听错）](https://www.nodeseek.com/post-1172442-1) | NodeSeek |
-| 12-31 20:30 | [Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calenda…](https://www.nodeseek.com/post-1172441-1) | NodeSeek |
+| 12-31 20:50 | [求推荐个洛杉矶服务器线路好价格划算的](https://www.nodeseek.com/post-1172449-1) | NodeSeek |
 
 ## 源状态
 

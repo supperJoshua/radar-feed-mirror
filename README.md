@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-31 05:08Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-31 05:36Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,32 +8,35 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-31 05:07 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-31 05:07 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-31 05:07 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-31 05:33 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-31 05:33 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-31 05:33 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-31 05:30 | [【击毙】发现一个疑似ai回帖](https://www.nodeseek.com/post-1170449-1) | NodeSeek |
+| 12-31 05:29 | [刚入手1个月的奶爸香港](https://www.nodeseek.com/post-1170448-1) | NodeSeek |
+| 12-31 05:28 | [【好答送鸡腿】ix 推荐](https://www.nodeseek.com/post-1170447-1) | NodeSeek |
+| 12-31 05:28 | [【出】 VPS.Taxi LA mini 10刀年付](https://www.nodeseek.com/post-1170446-1) | NodeSeek |
+| 12-31 05:27 | [名称：士兵荣耀 (2026)【更06集】【4K.HDR】【内封简中】【陈永胜/李昀锐】【剧情】](https://t.me/yunpanxunlei/43493) | tg-yunpanxunlei |
+| 12-31 05:27 | [muse 300亿成品号，也能赚钱啊，卖几十上百的难道是扎克伯格亲手注册的么？](https://www.nodeseek.com/post-1170445-1) | NodeSeek |
+| 12-31 05:27 | [我靠，手机丢了](https://www.nodeseek.com/post-1170444-1) | NodeSeek |
+| 12-31 05:25 | [SolidVPS的QEMU Guest Agent这是正常行为吗?](https://www.nodeseek.com/post-1170443-1) | NodeSeek |
+| 12-31 05:24 | [voxi英国手机号一不小心plan到期了，万能的MJJ能告诉我怎么办吗](https://www.nodeseek.com/post-1170442-1) | NodeSeek |
+| 12-31 05:24 | [【求助】infini 地址账单证明怎么弄](https://www.nodeseek.com/post-1170441-1) | NodeSeek |
+| 12-31 05:24 | [转入GIFFGAFF 求大佬指教](https://www.nodeseek.com/post-1170440-1) | NodeSeek |
+| 12-31 05:23 | [美国公司注册送1000美元额度大模型额度](https://www.nodeseek.com/post-1170439-1) | NodeSeek |
+| 12-31 05:22 | [18 元 移动绝唱卡（封车了早就，我只是问问）](https://www.nodeseek.com/post-1170438-1) | NodeSeek |
+| 12-31 05:20 | [Apple Store海外上架](https://www.nodeseek.com/post-1170437-1) | NodeSeek |
+| 12-31 05:19 | [出一台 racknerd  2C2G 5TB 服务器 洛杉矶，￥250/年](https://www.nodeseek.com/post-1170436-1) | NodeSeek |
+| 12-31 05:17 | [最近奶爸香港怎么了？](https://www.nodeseek.com/post-1170435-1) | NodeSeek |
+| 12-31 05:15 | [+300收 DMIT LAX AS3 EB POCKET](https://www.nodeseek.com/post-1170434-1) | NodeSeek |
+| 12-31 05:15 | [Zlibrary的镜像站直接开冲a/了](https://www.nodeseek.com/post-1170433-1) | NodeSeek |
+| 12-31 05:15 | [名称：广州风云 广州十三行(2026)【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【36集全】【剧情/古装】【朱亚文/俞灏明】](https://t.me/yunpanxunlei/43492) | tg-yunpanxunlei |
+| 12-31 05:15 | [【NQ】Taxi LA 512M](https://www.nodeseek.com/post-1170431-1) | NodeSeek |
+| 12-31 05:15 | [¥69 出一张 10刀 面值的美区苹果礼品卡](https://www.nodeseek.com/post-1170430-1) | NodeSeek |
+| 12-31 05:15 | [【NQ测试留档】Boil HiNet 500M](https://www.nodeseek.com/post-1170429-1) | NodeSeek |
+| 12-31 05:12 | [名称：紫色大丽花(2026)【4K.HDR.60fps】【内封简中】【12集全】【剧情】【贾静雯/陈靖可】](https://t.me/yunpanxunlei/43491) | tg-yunpanxunlei |
 | 12-31 05:05 | [名称：我们生活在南京 我们生活在南京(剧版) (2026)【4K.HDR.60fps】【DTS环绕声】【内封简中】【更03集】【剧情/科幻】【张子枫/马嘉祺】](https://t.me/yunpanxunlei/43490) | tg-yunpanxunlei |
-| 12-31 05:04 | [出一张k过的菲律宾smart esim卡](https://www.nodeseek.com/post-1170400-1) | NodeSeek |
-| 12-31 05:04 | [【IP质量测试】nextify 美西商宽](https://www.nodeseek.com/post-1170399-1) | NodeSeek |
 | 12-31 05:03 | [名称：我们生活在南京 (2026)剧情 科幻 张子枫 4KHQHDR60FPS 更新03集](https://t.me/yunpanxunlei/43489) | tg-yunpanxunlei |
-| 12-31 05:03 | [【收】高价收绿云 jp软银6666/1212/1313三年翻倍机](https://www.nodeseek.com/post-1170398-1) | NodeSeek |
-| 12-31 05:01 | [【NQ/TQ留档】HostHatch Cloud Compute Tokyo 1C2G 4＄monthly](https://www.nodeseek.com/post-1170397-1) | NodeSeek |
-| 12-31 05:01 | [现在还能直接买到神秘美国家宽吗，不想续费诺连老款cox了有大佬推荐一下吗](https://www.nodeseek.com/post-1170396-1) | NodeSeek |
 | 12-31 05:01 | [名称：隐瞒之事(2026)【4K.HDR.60fps】【内封简中】【更20集】【爱情/犯罪】【陈晓/杨子姗】](https://t.me/yunpanxunlei/43488) | tg-yunpanxunlei |
-| 12-31 05:00 | [接几个上号开一年的tg会员，明盘先口令170CNY，直接ns私信](https://www.nodeseek.com/post-1170395-1) | NodeSeek |
-| 12-31 05:00 | [GPT6.3 astra 已经实测变蠢了](https://www.nodeseek.com/post-1170394-1) | NodeSeek |
-| 12-31 05:00 | [测试](https://www.nodeseek.com/post-1170393-1) | NodeSeek |
-| 12-31 04:58 | [看错了](https://www.nodeseek.com/post-1170391-1) | NodeSeek |
-| 12-31 04:58 | [【快讯】DMIT HKG AN5补货](https://www.nodeseek.com/post-1170390-1) | NodeSeek |
-| 12-31 04:58 | [谁有 花木兰 1999 赵文卓版的资源](https://www.nodeseek.com/post-1170389-1) | NodeSeek |
-| 12-31 04:58 | [没忍住，还是给Dartnode升级了](https://www.nodeseek.com/post-1170388-1) | NodeSeek |
-| 12-31 04:57 | [【VPS.Town】【安全事件通报】关于部分节点异常入侵事件的处置说明与安全建议](https://www.nodeseek.com/post-1170387-1) | NodeSeek |
-| 12-31 04:55 | [大妈的机器IPv4的UDP没法用,有没有大佬同样遇到的](https://www.nodeseek.com/post-1170386-1) | NodeSeek |
-| 12-31 04:55 | [『抽奖』2026年最后一天了，那就抽个奖吧](https://www.nodeseek.com/post-1170385-1) | NodeSeek |
-| 12-31 04:54 | [求一个 SG/HK/AU 线路鸡 被狗妈搞怕了](https://www.nodeseek.com/post-1170384-1) | NodeSeek |
-| 12-31 04:54 | [Spotify 被清退了，Apple Music、网易云、QQ 音乐这些前一段都到期了，现在没有听的音乐了。现在有什么开源的音乐软件吗？能够直接听歌的](https://www.nodeseek.com/post-1170383-1) | NodeSeek |
-| 12-31 04:52 | [【1231】GPT、Gemini官方订阅代充 也出协议](https://www.nodeseek.com/post-1170380-1) | NodeSeek |
-| 12-31 04:52 | [大家都留着什么移动快乐鸡自用](https://www.nodeseek.com/post-1170379-1) | NodeSeek |
-| 12-31 04:52 | [剩余+8收Centrixnodes月付 0.64刀1C1G10GB10Gbps20TB流量](https://www.nodeseek.com/post-1170378-1) | NodeSeek |
 | 12-31 04:42 | [名称：凡人修仙传 年番4 (2026)【更206集】【4K .高码率】【内嵌简中】【动画/奇幻】【国漫】](https://t.me/yunpanxunlei/43487) | tg-yunpanxunlei |
 | 12-31 04:36 | [名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新20集](https://t.me/yunpanxunlei/43486) | tg-yunpanxunlei |
 | 12-31 04:34 | [名称：紫色大丽花 (2026) 贾静雯 4KHQHDR60FPS 更新10集](https://t.me/yunpanxunlei/43485) | tg-yunpanxunlei |
@@ -55,9 +58,6 @@
 | 12-31 03:13 | [名称：第一序列 第二季 (2026) [WEB-4K] [国语中字] [更至4集]](https://t.me/yunpanxunlei/43475) | tg-yunpanxunlei |
 | 12-31 03:12 | [名称：逆天邪神 年番(2026) 4K 更新至40集](https://t.me/yunpanxunlei/43474) | tg-yunpanxunlei |
 | 12-31 03:12 | [名称：逆天邪神 年番(2026) 4K 更新至40集](https://t.me/shareAliyun/103214) | tg-sharealiyun |
-| 12-31 03:12 | [Another Crabs Treasure（$0.00）](https://store.steampowered.com/app/1887840) | CheapShark |
-| 12-31 03:12 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
-| 12-31 03:12 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
 
 ## 源状态
 

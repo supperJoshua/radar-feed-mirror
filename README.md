@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-31 12:00Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-31 12:30Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,29 +8,31 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-31 11:57 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-31 11:57 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-31 11:57 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-31 11:54 | [豆包送麦当劳免费鸡腿](https://www.nodeseek.com/post-1171386-1) | NodeSeek |
-| 12-31 11:53 | [2026年终总结，跟风发一个](https://www.nodeseek.com/post-1171385-1) | NodeSeek |
-| 12-31 11:52 | [个人预测4大新模型AA榜单（非官方）](https://www.nodeseek.com/post-1171384-1) | NodeSeek |
-| 12-31 11:52 | [玻尔白嫖鸡死了](https://www.nodeseek.com/post-1171383-1) | NodeSeek |
-| 12-31 11:52 | [出-LAMHOSTING HGCLR-Zero 7.74r/月](https://www.nodeseek.com/post-1171382-1) | NodeSeek |
-| 12-31 11:52 | [收带美国大学内网v*n的邮箱](https://www.nodeseek.com/post-1171381-1) | NodeSeek |
-| 12-31 11:52 | [臭鸡蛋怎么回事？一直提示密码错误，重置后还提示](https://www.nodeseek.com/post-1171380-1) | NodeSeek |
-| 12-31 11:52 | [大妈新年有新年礼物吗](https://www.nodeseek.com/post-1171379-1) | NodeSeek |
-| 12-31 11:52 | [2026就这样结束了](https://www.nodeseek.com/post-1171378-1) | NodeSeek |
-| 12-31 11:52 | [NS 2026年度总结](https://www.nodeseek.com/post-1171377-1) | NodeSeek |
-| 12-31 11:50 | [前10给鸡腿~~在论坛住了九个月，发完这个帖，跨年再签个到就到六级啦~~](https://www.nodeseek.com/post-1171376-1) | NodeSeek |
-| 12-31 11:50 | [慢报，明天ChatGPT重置](https://www.nodeseek.com/post-1171375-1) | NodeSeek |
-| 12-31 11:50 | [银爬&睾丸网络 送两台 TPE-Seednet 家宽VPS](https://www.nodeseek.com/post-1171374-1) | NodeSeek |
-| 12-31 11:50 | [【出】总价320出台 EBSSystems美东Verizon家宽 1C2G $4.99/月](https://www.nodeseek.com/post-1171373-1) | NodeSeek |
-| 12-31 11:49 | [广电是真的啦](https://www.nodeseek.com/post-1171372-1) | NodeSeek |
-| 12-31 11:49 | [Starryblu的新年礼物。](https://www.nodeseek.com/post-1171371-1) | NodeSeek |
-| 12-31 11:48 | [muse 祝大家新年快乐](https://www.nodeseek.com/post-1171370-1) | NodeSeek |
-| 12-31 11:48 | [2026NodeSeek 个人年度总结留档](https://www.nodeseek.com/post-1171368-1) | NodeSeek |
-| 12-31 11:48 | [你们年度总结在哪找的啊](https://www.nodeseek.com/post-1171367-1) | NodeSeek |
-| 12-31 11:47 | [为啥这么多人发年度总结留档？](https://www.nodeseek.com/post-1171366-1) | NodeSeek |
+| 12-31 12:26 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-31 12:26 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-31 12:26 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-31 12:22 | [NodeSeek 2026年度总结](https://www.nodeseek.com/post-1171454-1) | NodeSeek |
+| 12-31 12:21 | [office 365 合租，车找人，年付30](https://www.nodeseek.com/post-1171453-1) | NodeSeek |
+| 12-31 12:20 | [准备看会跨年晚会，求一个好用的电视直播apk](https://www.nodeseek.com/post-1171452-1) | NodeSeek |
+| 12-31 12:20 | [【出】35出 shandun US Premium China Route 4刀/月，30M无限流量的，今天中午买的新机](https://www.nodeseek.com/post-1171451-1) | NodeSeek |
+| 12-31 12:20 | [claude怎么秒充秒被封，麻了我是家宽啊，有没有出gpt的道友](https://www.nodeseek.com/post-1171450-1) | NodeSeek |
+| 12-31 12:20 | [国模真香](https://www.nodeseek.com/post-1171449-1) | NodeSeek |
+| 12-31 12:20 | [可能收到黑U了，bybit喜提关户](https://www.nodeseek.com/post-1171448-1) | NodeSeek |
+| 12-31 12:20 | [求助关于日淘](https://www.nodeseek.com/post-1171447-1) | NodeSeek |
+| 12-31 12:19 | [是否还在为错过苦等已久的小鸡而痛苦 我这里专治拍断大腿](https://www.nodeseek.com/post-1171446-1) | NodeSeek |
+| 12-31 12:19 | [单身狗没有节日](https://www.nodeseek.com/post-1171445-1) | NodeSeek |
+| 12-31 12:18 | [NodeSeek 2026年度总结](https://www.nodeseek.com/post-1171444-1) | NodeSeek |
+| 12-31 12:17 | [【车找人】美区 Ultra 20X 反重力｜10x(二人位)590 / 5x(四人位)300](https://www.nodeseek.com/post-1171442-1) | NodeSeek |
+| 12-31 12:17 | [2027怎么过](https://www.nodeseek.com/post-1171441-1) | NodeSeek |
+| 12-31 12:15 | [论坛还会根据反馈调整背景](https://www.nodeseek.com/post-1171440-1) | NodeSeek |
+| 12-31 12:15 | [最后一天 带头开水（年度报告](https://www.nodeseek.com/post-1171439-1) | NodeSeek |
+| 12-31 12:15 | [【出】云悠三周年-香港荃湾Global 9.9/月](https://www.nodeseek.com/post-1171438-1) | NodeSeek |
+| 12-31 12:14 | [【NQ测试】Lightlayer SG 2026年最后一天 NQ测评留档](https://www.nodeseek.com/post-1171437-1) | NodeSeek |
+| 12-31 12:14 | [claude 开pro当天直接开ultra 是不是稳定接kyc然后直接gg送走？](https://www.nodeseek.com/post-1171436-1) | NodeSeek |
+| 12-31 12:14 | [过了今年，再收鸡](https://www.nodeseek.com/post-1171435-1) | NodeSeek |
+| 12-31 12:14 | [【NQ 测试】DMIT TYO.AS3.Pro.Shinagawa 10月的品川  vs 12月的品川](https://www.nodeseek.com/post-1171434-1) | NodeSeek |
+| 12-31 12:13 | [名称：欲望的陷阱 A Trap Called Desire (2026)【更89集】【1080p】【内嵌简中】【剧情 复仇 /全惠媛】](https://t.me/yunpanxunlei/43527) | tg-yunpanxunlei |
+| 12-31 11:59 | [名称：再见十八班 (2025) 【24集全】【4K.高码率】【内嵌简中】【剧情/青春】](https://t.me/yunpanxunlei/43526) | tg-yunpanxunlei |
 | 12-31 11:46 | [名称：士兵荣耀 (2026) [WEB-4K] [国语中字] [更至8集]](https://t.me/yunpanxunlei/43525) | tg-yunpanxunlei |
 | 12-31 11:45 | [名称：明日乐园 (2026) [WEB-4K] [国语中字] [更至12集]](https://t.me/yunpanxunlei/43524) | tg-yunpanxunlei |
 | 12-31 11:45 | [名称：新聊斋 (2026) [WEB-4K] [国语中字] [更至34集]](https://t.me/yunpanxunlei/43523) | tg-yunpanxunlei |
@@ -56,8 +58,6 @@
 | 12-31 11:32 | [Bury me, my Love（$0.47）](https://store.steampowered.com/app/808090) | CheapShark |
 | 12-31 11:32 | [Holy Potatoes! A Weapon Shop?!（$0.99）](https://store.steampowered.com/app/363600) | CheapShark |
 | 12-31 11:32 | [Bury me, my Love（$0.50）](https://store.steampowered.com/app/808090) | CheapShark |
-| 12-31 11:32 | [Shadowgrounds Survivor（$0.90）](https://store.steampowered.com/app/11200) | CheapShark |
-| 12-31 11:32 | [Yesterday（$0.72）](https://store.steampowered.com/app/205840) | CheapShark |
 
 ## 源状态
 

@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-31 03:14Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-31 03:45Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,9 +8,35 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-31 03:12 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-31 03:12 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-31 03:12 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-31 03:40 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-31 03:40 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-31 03:40 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-31 03:36 | [看到的能帮忙进来评论下吗？急需私信功能](https://www.nodeseek.com/post-1170226-1) | NodeSeek |
+| 12-31 03:35 | [怎样查看自己的muse绑定的邮箱是什么？](https://www.nodeseek.com/post-1170225-1) | NodeSeek |
+| 12-31 03:34 | [Seedance2.5有没有好的通道，求推荐](https://www.nodeseek.com/post-1170224-1) | NodeSeek |
+| 12-31 03:34 | [【NQ】nextifynow 3.95$/m家宽|商宽](https://www.nodeseek.com/post-1170223-1) | NodeSeek |
+| 12-31 03:34 | [2026年的最后一天迎来的不是放假通知](https://www.nodeseek.com/post-1170222-1) | NodeSeek |
+| 12-31 03:34 | [傻逼PowerShell](https://www.nodeseek.com/post-1170221-1) | NodeSeek |
+| 12-31 03:34 | [现在注册谷歌邮箱需要扫码是不是被风控了？](https://www.nodeseek.com/post-1170220-1) | NodeSeek |
+| 12-31 03:34 | [(买家委托)溢价130收netcup的老1o带账号](https://www.nodeseek.com/post-1170219-1) | NodeSeek |
+| 12-31 03:34 | [50出阿里云前置200Mbps轻量](https://www.nodeseek.com/post-1170218-1) | NodeSeek |
+| 12-31 03:33 | [为啥我的Gemini pro正常价格是869里拉](https://www.nodeseek.com/post-1170217-1) | NodeSeek |
+| 12-31 03:33 | [v6vps元旦八折活动开始了，附白天+晚高峰测速！](https://www.nodeseek.com/post-1170216-1) | NodeSeek |
+| 12-31 03:33 | [technovm 上新加坡，wawo同上游](https://www.nodeseek.com/post-1170215-1) | NodeSeek |
+| 12-31 03:32 | [目前有超轻量的markdown笔记app推荐吗](https://www.nodeseek.com/post-1170214-1) | NodeSeek |
+| 12-31 03:31 | [tg的表情包能不能搞到微信上](https://www.nodeseek.com/post-1170213-1) | NodeSeek |
+| 12-31 03:31 | [第一次中奖 NAT HK 一个月使用权](https://www.nodeseek.com/post-1170212-1) | NodeSeek |
+| 12-31 03:30 | [mjj 太疯狂了](https://www.nodeseek.com/post-1170211-1) | NodeSeek |
+| 12-31 03:29 | [出几个 10xteam 用到爆炸](https://www.nodeseek.com/post-1170210-1) | NodeSeek |
+| 12-31 03:28 | [我承认 Spotify 很好用](https://www.nodeseek.com/post-1170209-1) | NodeSeek |
+| 12-31 03:28 | [免费的克劳德居然给我弹验证了  小号注册还是秒弹....这个验证咋过？](https://www.nodeseek.com/post-1170208-1) | NodeSeek |
+| 12-31 03:28 | [[GEMINI拼车意向][懒得开车只是找车] 5x 不够用，20x有点多，10x试试水](https://www.nodeseek.com/post-1170207-1) | NodeSeek |
+| 12-31 03:25 | [名称：星门 (2026) [WEB-4K] [国语中字] [更至3集]](https://t.me/yunpanxunlei/43477) | tg-yunpanxunlei |
+| 12-31 03:23 | [名称：东大高武学院(2026)4K更新至25集完结](https://t.me/yunpanxunlei/43476) | tg-yunpanxunlei |
+| 12-31 03:23 | [名称：东大高武学院(2026)4K更新至25集完结](https://t.me/shareAliyun/103215) | tg-sharealiyun |
+| 12-31 03:13 | [名称：第一序列 第二季 (2026) [WEB-4K] [国语中字] [更至4集]](https://t.me/yunpanxunlei/43475) | tg-yunpanxunlei |
+| 12-31 03:12 | [名称：逆天邪神 年番(2026) 4K 更新至40集](https://t.me/yunpanxunlei/43474) | tg-yunpanxunlei |
+| 12-31 03:12 | [名称：逆天邪神 年番(2026) 4K 更新至40集](https://t.me/shareAliyun/103214) | tg-sharealiyun |
 | 12-31 03:12 | [Another Crabs Treasure（$0.00）](https://store.steampowered.com/app/1887840) | CheapShark |
 | 12-31 03:12 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 12-31 03:12 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
@@ -32,32 +58,6 @@
 | 12-31 03:12 | [Two Skateboards Driving Simulator（$0.00）](https://www.cheapshark.com/redirect?dealID=8avSWkczJeITfrggMLttjsB3WogZrrUGHfD9SQq4S0A%3D) | CheapShark |
 | 12-31 03:12 | [Bury me, my Love（$0.47）](https://store.steampowered.com/app/808090) | CheapShark |
 | 12-31 03:12 | [Holy Potatoes! A Weapon Shop?!（$0.99）](https://store.steampowered.com/app/363600) | CheapShark |
-| 12-31 03:12 | [Bury me, my Love（$0.50）](https://store.steampowered.com/app/808090) | CheapShark |
-| 12-31 03:12 | [Shadowgrounds Survivor（$0.90）](https://store.steampowered.com/app/11200) | CheapShark |
-| 12-31 03:12 | [Yesterday（$0.72）](https://store.steampowered.com/app/205840) | CheapShark |
-| 12-31 03:12 | [Final Exam（$0.75）](https://store.steampowered.com/app/233190) | CheapShark |
-| 12-31 03:12 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
-| 12-31 03:12 | [Ground Control II: Operation Exodus（$0.80）](https://store.steampowered.com/app/254840) | CheapShark |
-| 12-31 03:12 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-31 03:12 | [Yesterday（$0.75）](https://store.steampowered.com/app/205840) | CheapShark |
-| 12-31 03:12 | [X2: The Threat（$0.55）](https://store.steampowered.com/app/2800) | CheapShark |
-| 12-31 03:12 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
-| 12-31 03:12 | [Shadowgrounds Survivor（$1.00）](https://store.steampowered.com/app/11200) | CheapShark |
-| 12-31 03:12 | [Bound By Flame（$0.84）](https://store.steampowered.com/app/243930) | CheapShark |
-| 12-31 03:12 | [Together After Dark（$0.00）](https://store.steampowered.com/app/2708790) | CheapShark |
-| 12-31 03:12 | [Silverfall（$0.72）](https://store.steampowered.com/app/4420) | CheapShark |
-| 12-31 03:12 | [Wondering Heart（$0.00）](https://www.cheapshark.com/redirect?dealID=FgI2tN0xeo9le0BSrNFtUxFArDMdd73lvsK%2BOBjmbTM%3D) | CheapShark |
-| 12-31 03:12 | [Beholder（$0.99）](https://store.steampowered.com/app/475550) | CheapShark |
-| 12-31 03:12 | [Silverfall（$0.75）](https://store.steampowered.com/app/4420) | CheapShark |
-| 12-31 03:12 | [Men of War: Assault Squad（$0.94）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-31 03:12 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
-| 12-31 03:08 | [infini lite卡返现缩水了嘛](https://www.nodeseek.com/post-1170161-1) | NodeSeek |
-| 12-31 03:07 | [白丝cloudsilk德国9929线路居然不是K系的？](https://www.nodeseek.com/post-1170160-1) | NodeSeek |
-| 12-31 03:07 | [【出】30出v6vps HK v4优化，续费4.79刀](https://www.nodeseek.com/post-1170159-1) | NodeSeek |
-| 12-31 03:07 | [【出】云悠法兰克福 C.Std-Mini 续费¥15.99/月  20出](https://www.nodeseek.com/post-1170158-1) | NodeSeek |
-| 12-31 03:07 | [很难想象gtt sg到vultr之间发生了什么](https://www.nodeseek.com/post-1170157-1) | NodeSeek |
-| 12-31 03:06 | [每个月100e token，怎么使用划算些？](https://www.nodeseek.com/post-1170155-1) | NodeSeek |
-| 12-31 03:06 | [【出】35出WAWO HK-ipv6only-0.5G-18，27元/年，到期2027-10-20](https://www.nodeseek.com/post-1170154-1) | NodeSeek |
 
 ## 源状态
 

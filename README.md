@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-31 19:32Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2026-12-31 20:01Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,6 +8,21 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
+| 12-31 19:58 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 12-31 19:58 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 12-31 19:58 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 12-31 19:53 | [野草云 HKIX 国际互联留档](https://www.nodeseek.com/post-1172425-1) | NodeSeek |
+| 12-31 19:52 | [Zouter JP原生IP 国际互联留档](https://www.nodeseek.com/post-1172424-1) | NodeSeek |
+| 12-31 19:51 | [【收】云悠年付日本东京lite](https://www.nodeseek.com/post-1172423-1) | NodeSeek |
+| 12-31 19:50 | [Joysol JPB 国际互联留档](https://www.nodeseek.com/post-1172422-1) | NodeSeek |
+| 12-31 19:45 | [注册总算通过了～萌新报道～加入大家庭后首帖请教一下大家](https://www.nodeseek.com/post-1172421-1) | NodeSeek |
+| 12-31 19:45 | [【6r出】一个voxi优惠码](https://www.nodeseek.com/post-1172420-1) | NodeSeek |
+| 12-31 19:42 | [如何看待gemini的2个最强模型被黑？](https://www.nodeseek.com/post-1172419-1) | NodeSeek |
+| 12-31 19:41 | [【人找车】DMIT或搬瓦工 HK 电信CN2](https://www.nodeseek.com/post-1172418-1) | NodeSeek |
+| 12-31 19:38 | [参与的抽奖如果中了会有通知来通知你吗](https://www.nodeseek.com/post-1172417-1) | NodeSeek |
+| 12-31 19:38 | [Dmit断开了，1.1，03.38，路由器重启中，预计1h完成。](https://www.nodeseek.com/post-1172416-1) | NodeSeek |
+| 12-31 19:34 | [我去，哈基米网页版会生子代理了？](https://www.nodeseek.com/post-1172415-1) | NodeSeek |
+| 12-31 19:32 | [【NQ】nextifynow3.95刀](https://www.nodeseek.com/post-1172414-1) | NodeSeek |
 | 12-31 19:32 | [PAYDAY 3（$0.00）](https://store.steampowered.com/app/1272080) | CheapShark |
 | 12-31 19:32 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 12-31 19:32 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
@@ -43,21 +58,6 @@
 | 12-31 19:32 | [Together After Dark（$0.00）](https://store.steampowered.com/app/2708790) | CheapShark |
 | 12-31 19:32 | [Silverfall（$0.72）](https://store.steampowered.com/app/4420) | CheapShark |
 | 12-31 19:32 | [Wondering Heart（$0.00）](https://www.cheapshark.com/redirect?dealID=FgI2tN0xeo9le0BSrNFtUxFArDMdd73lvsK%2BOBjmbTM%3D) | CheapShark |
-| 12-31 19:32 | [Beholder（$0.99）](https://store.steampowered.com/app/475550) | CheapShark |
-| 12-31 19:32 | [Silverfall（$0.75）](https://store.steampowered.com/app/4420) | CheapShark |
-| 12-31 19:32 | [Men of War: Assault Squad（$0.94）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-31 19:32 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
-| 12-31 19:32 | [Sniper Ghost Warrior 2（$1.00）](https://store.steampowered.com/app/34870) | CheapShark |
-| 12-31 19:29 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-31 19:29 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-31 19:29 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-31 19:24 | [【收】大晚上收个 Aaitr 家宽](https://www.nodeseek.com/post-1172409-1) | NodeSeek |
-| 12-31 19:19 | [元旦求个大站💊](https://www.nodeseek.com/post-1172408-1) | NodeSeek |
-| 12-31 19:13 | [出两台boil 28u hkt服务器](https://www.nodeseek.com/post-1172407-1) | NodeSeek |
-| 12-31 19:12 | [人找车 spotify](https://www.nodeseek.com/post-1172406-1) | NodeSeek |
-| 12-31 19:11 | [刚才谁说大妈3点上特价机得 拉出去 打](https://www.nodeseek.com/post-1172405-1) | NodeSeek |
-| 12-31 19:07 | [[收] 绿云 GreenCloud 东京软银 BudgetKVMJP-3 / EPYCJP-2](https://www.nodeseek.com/post-1172404-1) | NodeSeek |
-| 12-31 19:02 | [元旦快乐，新的一年大家都没机荒](https://www.nodeseek.com/post-1172403-1) | NodeSeek |
 
 ## 源状态
 

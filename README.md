@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2027-01-01 20:02Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2027-01-01 20:31Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,9 +8,12 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 01-01 19:59 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 01-01 19:59 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 01-01 19:59 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 01-01 20:28 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 01-01 20:28 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 01-01 20:28 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 01-01 20:23 | [Servitro 德国法兰克福 KVM VPS 新年促销 → $12/年起](https://www.nodeseek.com/post-1174506-1) | NodeSeek |
+| 01-01 20:13 | [【出】港仔boil静态Hinet500M 总价150 23号到期](https://www.nodeseek.com/post-1174505-1) | NodeSeek |
+| 01-01 20:11 | [gpt降智分模型了，同个账号6.2sol不降智，其他都降智](https://www.nodeseek.com/post-1174504-1) | NodeSeek |
 | 01-01 19:59 | [PAYDAY 3（$0.00）](https://store.steampowered.com/app/1272080) | CheapShark |
 | 01-01 19:59 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 01-01 19:59 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
@@ -51,13 +54,10 @@
 | 01-01 19:59 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
 | 01-01 19:59 | [Sniper Ghost Warrior 2（$1.00）](https://store.steampowered.com/app/34870) | CheapShark |
 | 01-01 19:59 | [Blackguards 2（$0.99）](https://store.steampowered.com/app/314830) | CheapShark |
+| 01-01 19:58 | [bybit这是死了还是没死啊](https://www.nodeseek.com/post-1174503-1) | NodeSeek |
 | 01-01 19:53 | [新年快乐！！深夜发两个PICIX邀请码](https://www.nodeseek.com/post-1174502-1) | NodeSeek |
 | 01-01 19:50 | [现在 9.9的EBS 家宽还能买吗。。。](https://www.nodeseek.com/post-1174501-1) | NodeSeek |
 | 01-01 19:47 | [【收】bybit 6.68 收 20U](https://www.nodeseek.com/post-1174500-1) | NodeSeek |
-| 01-01 19:47 | [阿里云国际站](https://www.nodeseek.com/post-1174499-1) | NodeSeek |
-| 01-01 19:45 | [有没有大流量的✈️](https://www.nodeseek.com/post-1174498-1) | NodeSeek |
-| 01-01 19:42 | [[75折收]收shlii余额](https://www.nodeseek.com/post-1174496-1) | NodeSeek |
-| 01-01 19:40 | [30英镑开了一个月x Premium 居然没有grok5](https://www.nodeseek.com/post-1174495-1) | NodeSeek |
 
 ## 源状态
 

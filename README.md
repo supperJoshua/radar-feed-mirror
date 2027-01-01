@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2027-01-01 19:35Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2027-01-01 20:02Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,56 +8,56 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 01-01 19:31 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 01-01 19:31 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 01-01 19:31 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 01-01 19:22 | [grok5怎么样](https://www.nodeseek.com/post-1174491-1) | NodeSeek |
-| 01-01 19:21 | [meta送中的影响是什么](https://www.nodeseek.com/post-1174490-1) | NodeSeek |
-| 01-01 19:21 | [奈飞人找车 找长期](https://www.nodeseek.com/post-1174488-1) | NodeSeek |
-| 01-01 19:20 | [看了看自己的12台小鸡](https://www.nodeseek.com/post-1174487-1) | NodeSeek |
-| 01-01 19:13 | [100收ebssystems 5.99刀](https://www.nodeseek.com/post-1174486-1) | NodeSeek |
-| 01-01 19:08 | [有件事情不太理解](https://www.nodeseek.com/post-1174485-1) | NodeSeek |
-| 01-01 19:07 | [溢价1800收DMIT LAX.Pro.MALIBU](https://www.nodeseek.com/post-1174484-1) | NodeSeek |
-| 01-01 19:06 | [牛逼啊家人们Codex被路由到 5.6Luna了怎么办。。。](https://www.nodeseek.com/post-1174483-1) | NodeSeek |
-| 01-01 19:05 | [（分享）1000刀token（额度有限制），无有效期，$1250额度白嫖](https://www.nodeseek.com/post-1174482-1) | NodeSeek |
-| 01-01 19:05 | [【出】溢价20 PUSH出 云悠三周年洛杉矶 C.Lite 年付119.99](https://www.nodeseek.com/post-1174481-1) | NodeSeek |
-| 01-01 19:03 | [我有个严肃的问题问站友，拼车啥程度会被请喝茶？](https://www.nodeseek.com/post-1174480-1) | NodeSeek |
-| 01-01 18:59 | [各位感受一下这次GPT重置以后的额度大概相当于之前的多少](https://www.nodeseek.com/post-1174479-1) | NodeSeek |
-| 01-01 18:58 | [k系欧洲方向去程cn2丢包严重（附推荐优化办法）](https://www.nodeseek.com/post-1174478-1) | NodeSeek |
-| 01-01 18:58 | [收云悠 洛杉矶C.Lite - Mini三周年或者八折循环](https://www.nodeseek.com/post-1174477-1) | NodeSeek |
-| 01-01 18:54 | [GPT今天凌晨重置额度水分非常大](https://www.nodeseek.com/post-1174476-1) | NodeSeek |
-| 01-01 18:51 | [GPT 的 team 重置了](https://www.nodeseek.com/post-1174475-1) | NodeSeek |
-| 01-01 18:51 | [为什么dmit和搬瓦工的特价机溢价这么高？](https://www.nodeseek.com/post-1174474-1) | NodeSeek |
-| 01-01 18:49 | [香港大湾区蓝卡支持线上转eSIM了](https://www.nodeseek.com/post-1174471-1) | NodeSeek |
-| 01-01 18:48 | [舒服了 终于收到我想要的机器了](https://www.nodeseek.com/post-1174470-1) | NodeSeek |
-| 01-01 18:46 | [Bybit 卡地区有什么说法吗](https://www.nodeseek.com/post-1174469-1) | NodeSeek |
-| 01-01 18:30 | [《漂流瓶》](https://t.me/YioveComplex/75936) | tg-yiove |
-| 01-01 18:30 | [《漂流瓶》](https://t.me/YioveComplex/75935) | tg-yiove |
-| 01-01 18:30 | [《漂流瓶》](https://t.me/YioveComplex/75934) | tg-yiove |
-| 01-01 17:01 | [名称：我们生活在南京 (2026)【更04集】【4K.HQ.HDR】【高码率】【内封简中】【张子枫/马嘉祺】【剧情/科幻】](https://t.me/yunpanxunlei/43610) | tg-yunpanxunlei |
-| 01-01 16:53 | [名称：广州风云 (2026) 全36集 [4K][清代/剧情][朱亚文/俞灏明]/ 广州十三行](https://t.me/yunpanxunlei/43609) | tg-yunpanxunlei |
-| 01-01 16:51 | [名称：芳名三九 (2027) 更至04集 [4K][年代/创业][宋佳/高伟光/白客/李光洁]](https://t.me/yunpanxunlei/43608) | tg-yunpanxunlei |
-| 01-01 16:43 | [名称：新聊斋 (2026) 更至35集 [4K][志怪/奇幻][常华森/张淼怡]](https://t.me/yunpanxunlei/43607) | tg-yunpanxunlei |
-| 01-01 16:37 | [名称：隐瞒之事‎ (2026) 【更24集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】](https://t.me/yunpanxunlei/43606) | tg-yunpanxunlei |
-| 01-01 16:37 | [名称：明日乐园 (2026) 更新至13集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]](https://t.me/yunpanxunlei/43605) | tg-yunpanxunlei |
-| 01-01 16:35 | [名称：火旺 (2026) 【更07集】【4K.SDR】【内嵌简中】【动画/奇幻】](https://t.me/yunpanxunlei/43604) | tg-yunpanxunlei |
-| 01-01 16:30 | [名称：士兵荣耀 (2026) 更至10集 [4K][军旅][陈永胜/李昀锐]](https://t.me/yunpanxunlei/43603) | tg-yunpanxunlei |
-| 01-01 16:30 | [《漂流瓶》](https://t.me/YioveComplex/75933) | tg-yiove |
-| 01-01 16:30 | [《漂流瓶》](https://t.me/YioveComplex/75931) | tg-yiove |
-| 01-01 16:30 | [《漂流瓶》](https://t.me/YioveComplex/75932) | tg-yiove |
-| 01-01 16:29 | [名称：美顺与长生 (2026) 更至12集 [4K][剧情][黄轩/刘浩存]](https://t.me/yunpanxunlei/43602) | tg-yunpanxunlei |
-| 01-01 16:27 | [名称：我们生活在南京 (2026) 更至04集 [4K][科幻冒险末世][马嘉祺/张子枫]](https://t.me/yunpanxunlei/43601) | tg-yunpanxunlei |
-| 01-01 16:25 | [名称：紫色大丽花 (2026) 全12集完结 [4K][都市爱情][陈靖可/贾静雯]](https://t.me/yunpanxunlei/43600) | tg-yunpanxunlei |
-| 01-01 16:23 | [名称：隐瞒之事 (2026) 更至24集完结 [4K][悬疑/爱情/刑侦][陈晓/杨子姗]](https://t.me/yunpanxunlei/43599) | tg-yunpanxunlei |
-| 01-01 16:13 | [名称：启运丹田：开局签到至尊丹田 (2026) 更至45集 [4K/1080][国漫][奇幻/动画]](https://t.me/yunpanxunlei/43598) | tg-yunpanxunlei |
-| 01-01 16:11 | [名称：灵武大陆 (2026) 更至246集 [4K][国漫][奇幻/动画]](https://t.me/yunpanxunlei/43597) | tg-yunpanxunlei |
-| 01-01 16:08 | [名称：大主宰 年番2 (2026) 更至106集 [4K][国漫][奇幻/动画]](https://t.me/yunpanxunlei/43596) | tg-yunpanxunlei |
-| 01-01 16:06 | [名称：沧元图 (2026) 更新至110集 [4K][国漫][奇幻/动画]/ 沧元图3](https://t.me/yunpanxunlei/43595) | tg-yunpanxunlei |
-| 01-01 16:03 | [名称：镇魂街 第五季 (2026) 更至05集 [4K/H265][奇幻/国漫/动画]](https://t.me/yunpanxunlei/43594) | tg-yunpanxunlei |
-| 01-01 16:01 | [名称：火旺 (2026) 更至07集 [4K][国漫/奇幻/修仙]](https://t.me/yunpanxunlei/43593) | tg-yunpanxunlei |
-| 01-01 15:58 | [名称：斗罗大陆 II 绝世唐门 (2026) 更至186集 [4K][国漫][奇幻/动画]](https://t.me/yunpanxunlei/43592) | tg-yunpanxunlei |
-| 01-01 15:17 | [网易云音乐 随机 7 天会员](https://www.v2ex.com/t/1269339) | v2ex-free |
-| 01-01 14:30 | [《漂流瓶》](https://t.me/YioveComplex/75930) | tg-yiove |
+| 01-01 19:59 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 01-01 19:59 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 01-01 19:59 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 01-01 19:59 | [PAYDAY 3（$0.00）](https://store.steampowered.com/app/1272080) | CheapShark |
+| 01-01 19:59 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
+| 01-01 19:59 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
+| 01-01 19:59 | [Pix the Cat（$0.75）](https://store.steampowered.com/app/330180) | CheapShark |
+| 01-01 19:59 | [The Next BIG Thing（$0.72）](https://store.steampowered.com/app/58570) | CheapShark |
+| 01-01 19:59 | [X3: Reunion（$1.00）](https://store.steampowered.com/app/2810) | CheapShark |
+| 01-01 19:59 | [City Life 2008（$1.00）](https://store.steampowered.com/app/4460) | CheapShark |
+| 01-01 19:59 | [Runaway, A Road Adventure（$0.75）](https://store.steampowered.com/app/7210) | CheapShark |
+| 01-01 19:59 | [X: Beyond the Frontier（$0.50）](https://store.steampowered.com/app/2840) | CheapShark |
+| 01-01 19:59 | [Space Run（$0.75）](https://store.steampowered.com/app/275670) | CheapShark |
+| 01-01 19:59 | [Etherium（$1.00）](https://store.steampowered.com/app/245370) | CheapShark |
+| 01-01 19:59 | [X3: Reunion（$0.73）](https://store.steampowered.com/app/2810) | CheapShark |
+| 01-01 19:59 | [Evil Genius（$1.00）](https://store.steampowered.com/app/3720) | CheapShark |
+| 01-01 19:59 | [Bulb Boy（$0.89）](https://store.steampowered.com/app/390290) | CheapShark |
+| 01-01 19:59 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
+| 01-01 19:59 | [2064: Read Only Memories（$0.90）](https://store.steampowered.com/app/330820) | CheapShark |
+| 01-01 19:59 | [Two Skateboards Driving Simulator（$0.00）](https://www.cheapshark.com/redirect?dealID=8avSWkczJeITfrggMLttjsB3WogZrrUGHfD9SQq4S0A%3D) | CheapShark |
+| 01-01 19:59 | [Bury me, my Love（$0.47）](https://store.steampowered.com/app/808090) | CheapShark |
+| 01-01 19:59 | [Holy Potatoes! A Weapon Shop?!（$0.99）](https://store.steampowered.com/app/363600) | CheapShark |
+| 01-01 19:59 | [Bury me, my Love（$0.50）](https://store.steampowered.com/app/808090) | CheapShark |
+| 01-01 19:59 | [Shadowgrounds Survivor（$0.90）](https://store.steampowered.com/app/11200) | CheapShark |
+| 01-01 19:59 | [Yesterday（$0.72）](https://store.steampowered.com/app/205840) | CheapShark |
+| 01-01 19:59 | [Final Exam（$0.75）](https://store.steampowered.com/app/233190) | CheapShark |
+| 01-01 19:59 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
+| 01-01 19:59 | [Ground Control II: Operation Exodus（$0.80）](https://store.steampowered.com/app/254840) | CheapShark |
+| 01-01 19:59 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
+| 01-01 19:59 | [Yesterday（$0.75）](https://store.steampowered.com/app/205840) | CheapShark |
+| 01-01 19:59 | [X2: The Threat（$0.55）](https://store.steampowered.com/app/2800) | CheapShark |
+| 01-01 19:59 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
+| 01-01 19:59 | [Shadowgrounds Survivor（$1.00）](https://store.steampowered.com/app/11200) | CheapShark |
+| 01-01 19:59 | [Bound By Flame（$0.84）](https://store.steampowered.com/app/243930) | CheapShark |
+| 01-01 19:59 | [Together After Dark（$0.00）](https://store.steampowered.com/app/2708790) | CheapShark |
+| 01-01 19:59 | [Silverfall（$0.72）](https://store.steampowered.com/app/4420) | CheapShark |
+| 01-01 19:59 | [Wondering Heart（$0.00）](https://www.cheapshark.com/redirect?dealID=FgI2tN0xeo9le0BSrNFtUxFArDMdd73lvsK%2BOBjmbTM%3D) | CheapShark |
+| 01-01 19:59 | [Beholder（$0.99）](https://store.steampowered.com/app/475550) | CheapShark |
+| 01-01 19:59 | [Silverfall（$0.75）](https://store.steampowered.com/app/4420) | CheapShark |
+| 01-01 19:59 | [Men of War: Assault Squad（$0.94）](https://store.steampowered.com/app/64000) | CheapShark |
+| 01-01 19:59 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
+| 01-01 19:59 | [Sniper Ghost Warrior 2（$1.00）](https://store.steampowered.com/app/34870) | CheapShark |
+| 01-01 19:59 | [Blackguards 2（$0.99）](https://store.steampowered.com/app/314830) | CheapShark |
+| 01-01 19:53 | [新年快乐！！深夜发两个PICIX邀请码](https://www.nodeseek.com/post-1174502-1) | NodeSeek |
+| 01-01 19:50 | [现在 9.9的EBS 家宽还能买吗。。。](https://www.nodeseek.com/post-1174501-1) | NodeSeek |
+| 01-01 19:47 | [【收】bybit 6.68 收 20U](https://www.nodeseek.com/post-1174500-1) | NodeSeek |
+| 01-01 19:47 | [阿里云国际站](https://www.nodeseek.com/post-1174499-1) | NodeSeek |
+| 01-01 19:45 | [有没有大流量的✈️](https://www.nodeseek.com/post-1174498-1) | NodeSeek |
+| 01-01 19:42 | [[75折收]收shlii余额](https://www.nodeseek.com/post-1174496-1) | NodeSeek |
+| 01-01 19:40 | [30英镑开了一个月x Premium 居然没有grok5](https://www.nodeseek.com/post-1174495-1) | NodeSeek |
 
 ## 源状态
 

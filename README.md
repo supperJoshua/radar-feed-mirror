@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2027-01-01 23:28Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2027-01-01 23:54Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,9 +8,21 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 01-01 23:24 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 01-01 23:24 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 01-01 23:24 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 01-01 23:52 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 01-01 23:52 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 01-01 23:52 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 01-01 23:46 | [那个“我们生活在南京”有免费播放的软件么](https://www.nodeseek.com/post-1174555-1) | NodeSeek |
+| 01-01 23:45 | [MJJ关系发力了。哈基米重置](https://www.nodeseek.com/post-1174554-1) | NodeSeek |
+| 01-01 23:44 | [+130 收 DMIT HKG.AS3.Pro.TINY 月付39.9刀或 HKG.AS3.Pro.STARTER](https://www.nodeseek.com/post-1174553-1) | NodeSeek |
+| 01-01 23:43 | [反重力重置](https://www.nodeseek.com/post-1174552-1) | NodeSeek |
+| 01-01 23:40 | [现在工信部投入运营商还有用么？](https://www.nodeseek.com/post-1174551-1) | NodeSeek |
+| 01-01 23:39 | [反重力重置了！](https://www.nodeseek.com/post-1174550-1) | NodeSeek |
+| 01-01 23:38 | [100收个乌龟](https://www.nodeseek.com/post-1174549-1) | NodeSeek |
+| 01-01 23:34 | [【慢收】收点传家宝玩玩](https://www.nodeseek.com/post-1174548-1) | NodeSeek |
+| 01-01 23:31 | [Gemini 又重置](https://www.nodeseek.com/post-1174546-1) | NodeSeek |
+| 01-01 23:29 | [Cloudflare 的 Observability 能关闭或停止通知吗](https://www.nodeseek.com/post-1174545-1) | NodeSeek |
+| 01-01 23:22 | [龟壳面板选择](https://www.nodeseek.com/post-1174544-1) | NodeSeek |
+| 01-01 23:22 | [绷不住了，熬了一个通宵，刚刚洗完澡准备睡觉，gemini给我来这出。](https://www.nodeseek.com/post-1174543-1) | NodeSeek |
 | 01-01 23:14 | [Lightlayer SJC这几天的表现反超K系了？](https://www.nodeseek.com/post-1174541-1) | NodeSeek |
 | 01-01 23:06 | [不包push原价出vipcloud一周年特别版](https://www.nodeseek.com/post-1174539-1) | NodeSeek |
 | 01-01 23:03 | [【收】20收牛马云cloudnuim 不限地区 续费0.79$](https://www.nodeseek.com/post-1174538-1) | NodeSeek |
@@ -46,18 +58,6 @@
 | 01-01 22:58 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
 | 01-01 22:58 | [Shadowgrounds Survivor（$1.00）](https://store.steampowered.com/app/11200) | CheapShark |
 | 01-01 22:58 | [Bound By Flame（$0.84）](https://store.steampowered.com/app/243930) | CheapShark |
-| 01-01 22:58 | [Together After Dark（$0.00）](https://store.steampowered.com/app/2708790) | CheapShark |
-| 01-01 22:58 | [Silverfall（$0.72）](https://store.steampowered.com/app/4420) | CheapShark |
-| 01-01 22:58 | [Wondering Heart（$0.00）](https://www.cheapshark.com/redirect?dealID=FgI2tN0xeo9le0BSrNFtUxFArDMdd73lvsK%2BOBjmbTM%3D) | CheapShark |
-| 01-01 22:58 | [Beholder（$0.99）](https://store.steampowered.com/app/475550) | CheapShark |
-| 01-01 22:58 | [Silverfall（$0.75）](https://store.steampowered.com/app/4420) | CheapShark |
-| 01-01 22:58 | [Men of War: Assault Squad（$0.94）](https://store.steampowered.com/app/64000) | CheapShark |
-| 01-01 22:58 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
-| 01-01 22:58 | [Sniper Ghost Warrior 2（$1.00）](https://store.steampowered.com/app/34870) | CheapShark |
-| 01-01 22:58 | [Blackguards 2（$0.99）](https://store.steampowered.com/app/314830) | CheapShark |
-| 01-01 22:51 | [刚刚！谷歌反重力哈基米宣布额外重置 我还没用完呢](https://www.nodeseek.com/post-1174536-1) | NodeSeek |
-| 01-01 22:43 | [muse有哪些不重置数据破限的方法？](https://www.nodeseek.com/post-1174535-1) | NodeSeek |
-| 01-01 22:30 | [《漂流瓶》](https://t.me/YioveComplex/75942) | tg-yiove |
 
 ## 源状态
 

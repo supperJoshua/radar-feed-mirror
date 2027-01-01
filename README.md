@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2027-01-01 22:58Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2027-01-01 23:28Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,6 +8,13 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
+| 01-01 23:24 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 01-01 23:24 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 01-01 23:24 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 01-01 23:14 | [Lightlayer SJC这几天的表现反超K系了？](https://www.nodeseek.com/post-1174541-1) | NodeSeek |
+| 01-01 23:06 | [不包push原价出vipcloud一周年特别版](https://www.nodeseek.com/post-1174539-1) | NodeSeek |
+| 01-01 23:03 | [【收】20收牛马云cloudnuim 不限地区 续费0.79$](https://www.nodeseek.com/post-1174538-1) | NodeSeek |
+| 01-01 22:58 | [香港大湾区蓝卡成功转eSIM](https://www.nodeseek.com/post-1174537-1) | NodeSeek |
 | 01-01 22:58 | [PAYDAY 3（$0.00）](https://store.steampowered.com/app/1272080) | CheapShark |
 | 01-01 22:58 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 01-01 22:58 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
@@ -48,16 +55,9 @@
 | 01-01 22:58 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
 | 01-01 22:58 | [Sniper Ghost Warrior 2（$1.00）](https://store.steampowered.com/app/34870) | CheapShark |
 | 01-01 22:58 | [Blackguards 2（$0.99）](https://store.steampowered.com/app/314830) | CheapShark |
-| 01-01 22:54 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 01-01 22:54 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 01-01 22:54 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 01-01 22:51 | [刚刚！谷歌反重力哈基米宣布额外重置 我还没用完呢](https://www.nodeseek.com/post-1174536-1) | NodeSeek |
 | 01-01 22:43 | [muse有哪些不重置数据破限的方法？](https://www.nodeseek.com/post-1174535-1) | NodeSeek |
 | 01-01 22:30 | [《漂流瓶》](https://t.me/YioveComplex/75942) | tg-yiove |
-| 01-01 22:30 | [《漂流瓶》](https://t.me/YioveComplex/75941) | tg-yiove |
-| 01-01 22:30 | [《漂流瓶》](https://t.me/YioveComplex/75940) | tg-yiove |
-| 01-01 22:29 | [【出】OVH SYS-1|E2236|32G|2x1TB SSD| 上行1G 下行1G](https://www.nodeseek.com/post-1174534-1) | NodeSeek |
-| 01-01 22:27 | [币安内转收60u 6.67](https://www.nodeseek.com/post-1174533-1) | NodeSeek |
-| 01-01 22:13 | [muse很容易被封吗？](https://www.nodeseek.com/post-1174532-1) | NodeSeek |
 
 ## 源状态
 

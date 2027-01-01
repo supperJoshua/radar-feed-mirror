@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2026-12-31 23:08Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2027-01-01 00:30Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,23 +8,33 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 12-31 23:05 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 12-31 23:05 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 12-31 23:05 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 12-31 23:00 | [大妈真的恢复了吗？](https://www.nodeseek.com/post-1172492-1) | NodeSeek |
-| 12-31 23:00 | [Dmit用户真能忍啊。](https://www.nodeseek.com/post-1172491-1) | NodeSeek |
-| 12-31 22:58 | [这DMIT在干啥](https://www.nodeseek.com/post-1172490-1) | NodeSeek |
-| 12-31 22:50 | [有没有狗妈也炸了的？](https://www.nodeseek.com/post-1172489-1) | NodeSeek |
-| 12-31 22:48 | [今天早上9点GPT重置](https://www.nodeseek.com/post-1172487-1) | NodeSeek |
-| 12-31 22:45 | [有没有折腾过云电脑或者win服务器的](https://www.nodeseek.com/post-1172486-1) | NodeSeek |
-| 12-31 22:45 | [大妈这几天疯狂波动 今天凌晨更是直接炸了](https://www.nodeseek.com/post-1172485-1) | NodeSeek |
+| 01-01 00:27 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 01-01 00:27 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 01-01 00:27 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 01-01 00:21 | [目前家宽 at&t一哥是Lowendrack 吗？](https://www.nodeseek.com/post-1172538-1) | NodeSeek |
+| 01-01 00:21 | [+350 收 DigitalFyre LAX 9950X 8C8G 10U/月(已有digitalfyre账号)](https://www.nodeseek.com/post-1172537-1) | NodeSeek |
+| 01-01 00:21 | [抽了一晚上的奖，一个私信都没收到，早上看了一圈收藏，都没中](https://www.nodeseek.com/post-1172536-1) | NodeSeek |
+| 01-01 00:18 | [第一次见到这样的大妈](https://www.nodeseek.com/post-1172535-1) | NodeSeek |
+| 01-01 00:18 | [saliy没有怎么手机号了怎么办](https://www.nodeseek.com/post-1172534-1) | NodeSeek |
+| 01-01 00:17 | [dmit炸 那瓦工线路有没有炸 很好奇](https://www.nodeseek.com/post-1172533-1) | NodeSeek |
+| 01-01 00:16 | [【新年第一🐔】【NQ+TQ】破云 300HKD 2T CN2](https://www.nodeseek.com/post-1172532-1) | NodeSeek |
+| 01-01 00:13 | [大过年的还得一直维护机子，我真的要炸了](https://www.nodeseek.com/post-1172530-1) | NodeSeek |
+| 01-01 00:12 | [dmit好了](https://www.nodeseek.com/post-1172529-1) | NodeSeek |
+| 01-01 00:12 | [「DMIT」这是来自跨年的第一炮吗？](https://www.nodeseek.com/post-1172528-1) | NodeSeek |
+| 01-01 00:11 | [大妈这是新年第一打？](https://www.nodeseek.com/post-1172527-1) | NodeSeek |
+| 01-01 00:09 | [dmit开始恢复了](https://www.nodeseek.com/post-1172526-1) | NodeSeek |
+| 01-01 00:08 | [【快讯】DMIT遭受到攻击](https://www.nodeseek.com/post-1172525-1) | NodeSeek |
+| 01-01 00:08 | [大妈被打了吗](https://www.nodeseek.com/post-1172524-1) | NodeSeek |
+| 01-01 00:06 | [新年快乐，诸位，辛苦了](https://www.nodeseek.com/post-1172523-1) | NodeSeek |
+| 01-01 00:05 | [出一个玻利维亚的xplace](https://www.nodeseek.com/post-1172522-1) | NodeSeek |
+| 01-01 00:01 | [收 Taipei101 lax1](https://www.nodeseek.com/post-1172521-1) | NodeSeek |
+| 12-31 23:59 | [给MJJ 们拜个年](https://www.nodeseek.com/post-1172520-1) | NodeSeek |
+| 12-31 23:59 | [有什么可以绑定美区PayPal的手机号](https://www.nodeseek.com/post-1172519-1) | NodeSeek |
+| 12-31 23:56 | [dmit 有点过誉？](https://www.nodeseek.com/post-1172518-1) | NodeSeek |
 | 12-31 22:43 | [名称：《败者食尘：马尔克斯的孤独与爱情》(azw3+epub+mobi+pdf)](https://t.me/shareAliyun/103232) | tg-sharealiyun |
 | 12-31 22:42 | [名称：《适用于任何课堂的人工智能素养》(azw3+epub+mobi+pdf)](https://t.me/shareAliyun/103231) | tg-sharealiyun |
 | 12-31 22:42 | [名称：《三国门阀(全二册)》(azw3+epub+mobi+pdf)](https://t.me/shareAliyun/103230) | tg-sharealiyun |
 | 12-31 22:41 | [名称：《在欲望与审美之间：20世纪八九十年代台湾女性小说的欲望书写》(azw3+epub+mobi+pdf)](https://t.me/shareAliyun/103229) | tg-sharealiyun |
-| 12-31 22:40 | [新年第一炸：hosthatch 多机房内网nameserver故障](https://www.nodeseek.com/post-1172483-1) | NodeSeek |
-| 12-31 22:38 | [大妈更新完路由网络卡了](https://www.nodeseek.com/post-1172482-1) | NodeSeek |
-| 12-31 22:38 | [有没有订grok ultra的试一下grok5咋样](https://www.nodeseek.com/post-1172481-1) | NodeSeek |
 | 12-31 22:38 | [PAYDAY 3（$0.00）](https://store.steampowered.com/app/1272080) | CheapShark |
 | 12-31 22:38 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 12-31 22:38 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
@@ -48,16 +58,6 @@
 | 12-31 22:38 | [Bury me, my Love（$0.50）](https://store.steampowered.com/app/808090) | CheapShark |
 | 12-31 22:38 | [Shadowgrounds Survivor（$0.90）](https://store.steampowered.com/app/11200) | CheapShark |
 | 12-31 22:38 | [Yesterday（$0.72）](https://store.steampowered.com/app/205840) | CheapShark |
-| 12-31 22:38 | [Final Exam（$0.75）](https://store.steampowered.com/app/233190) | CheapShark |
-| 12-31 22:38 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
-| 12-31 22:38 | [Ground Control II: Operation Exodus（$0.80）](https://store.steampowered.com/app/254840) | CheapShark |
-| 12-31 22:38 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
-| 12-31 22:38 | [Yesterday（$0.75）](https://store.steampowered.com/app/205840) | CheapShark |
-| 12-31 22:38 | [X2: The Threat（$0.55）](https://store.steampowered.com/app/2800) | CheapShark |
-| 12-31 22:38 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
-| 12-31 22:38 | [Shadowgrounds Survivor（$1.00）](https://store.steampowered.com/app/11200) | CheapShark |
-| 12-31 22:38 | [Bound By Flame（$0.84）](https://store.steampowered.com/app/243930) | CheapShark |
-| 12-31 22:38 | [Together After Dark（$0.00）](https://store.steampowered.com/app/2708790) | CheapShark |
 
 ## 源状态
 

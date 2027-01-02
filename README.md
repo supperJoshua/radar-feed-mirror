@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2027-01-02 01:38Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2027-01-02 02:04Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,29 +8,36 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
-| 01-02 01:36 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 01-02 01:36 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 01-02 01:36 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 01-02 01:31 | [45包push出大大怪shlii加拿大动态家宽3折款](https://www.nodeseek.com/post-1174651-1) | NodeSeek |
-| 01-02 01:28 | [有没有jp，sg的v4移动快乐机推荐](https://www.nodeseek.com/post-1174649-1) | NodeSeek |
-| 01-02 01:28 | [复联5,4K流媒体版30G，5.1声道，百度网盘](https://www.nodeseek.com/post-1174648-1) | NodeSeek |
-| 01-02 01:27 | [免费送大家Sub2API体验 astra6.3，还有1000美金周限额，每天300美金到1.5日为止。](https://www.nodeseek.com/post-1174647-1) | NodeSeek |
-| 01-02 01:26 | [奇怪，TEAM重置了，PRO没重置？](https://www.nodeseek.com/post-1174646-1) | NodeSeek |
-| 01-02 01:26 | [开源极简的2FA验证器300kb，替代甲骨文验证器,mjj可以自己开发](https://www.nodeseek.com/post-1174645-1) | NodeSeek |
-| 01-02 01:25 | [现在AI这么厉害了，有没有可以代替外教教孩子初级口语的？](https://www.nodeseek.com/post-1174644-1) | NodeSeek |
-| 01-02 01:24 | [一个月500G流量根本用不完](https://www.nodeseek.com/post-1174643-1) | NodeSeek |
-| 01-02 01:24 | [gpt比Claude真的差很多吗？](https://www.nodeseek.com/post-1174642-1) | NodeSeek |
-| 01-02 01:24 | [大家买了美国鸡后，咋搭建节点才能播放8K？为啥我搭的鸡播放youtube时速度只能到](https://www.nodeseek.com/post-1174641-1) | NodeSeek |
-| 01-02 01:23 | [有没有老哥懂交易争议](https://www.nodeseek.com/post-1174640-1) | NodeSeek |
-| 01-02 01:23 | [他说codex装几个skill就可以卸载剪映了 是真的吗](https://www.nodeseek.com/post-1174639-1) | NodeSeek |
-| 01-02 01:22 | [gpt只知道一味地重置，感觉跟Claude还是差点意思啊；昨天排查个问题，GPT大半天没搞定，Claude3分钟搞定了](https://www.nodeseek.com/post-1174638-1) | NodeSeek |
-| 01-02 01:22 | [蘑菇见手青疑似跑路了](https://www.nodeseek.com/post-1174637-1) | NodeSeek |
-| 01-02 01:22 | [115又送18T长期空间了，之前领过周年礼的也可以看看](https://www.nodeseek.com/post-1174636-1) | NodeSeek |
-| 01-02 01:21 | [蘑菇，你搞什么？可怜我的白](https://www.nodeseek.com/post-1174635-1) | NodeSeek |
-| 01-02 01:21 | [Solare新加坡04能排队了，我排到#866；153 Sun还是换不了新加坡机](https://www.nodeseek.com/post-1174634-1) | NodeSeek |
-| 01-02 01:21 | [[2600出] po0 华南 1188 带对端39.9](https://www.nodeseek.com/post-1174633-1) | NodeSeek |
-| 01-02 01:20 | [复联5 4K 杜比](https://www.nodeseek.com/post-1174632-1) | NodeSeek |
-| 01-02 01:20 | [+10r出一个dartnode的29.99 4c8g](https://www.nodeseek.com/post-1174631-1) | NodeSeek |
+| 01-02 02:02 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 01-02 02:02 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 01-02 02:02 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 01-02 01:57 | [【出】 nosla 家人云 洛杉矶 1C/1G 年付 9929](https://www.nodeseek.com/post-1174683-1) | NodeSeek |
+| 01-02 01:57 | [有没有比较方便买到或收到的  稳定小水管(10-50M)线路机](https://www.nodeseek.com/post-1174682-1) | NodeSeek |
+| 01-02 01:57 | [人多，出个鸡。总价1850出DMIT CORONA](https://www.nodeseek.com/post-1174681-1) | NodeSeek |
+| 01-02 01:56 | [45 出 NextifyNow 3.95刀商宽](https://www.nodeseek.com/post-1174680-1) | NodeSeek |
+| 01-02 01:56 | [claude和gpt额度比较](https://www.nodeseek.com/post-1174679-1) | NodeSeek |
+| 01-02 01:55 | [沃达丰Gemini 2个月关门了？](https://www.nodeseek.com/post-1174678-1) | NodeSeek |
+| 01-02 01:55 | [神了，闲鱼最近把军用装备屏蔽掉了](https://www.nodeseek.com/post-1174677-1) | NodeSeek |
+| 01-02 01:55 | [名称：择日飞升 (2026) [WEB-4K] [国语中字] [更至27集]](https://t.me/yunpanxunlei/43616) | tg-yunpanxunlei |
+| 01-02 01:55 | [刚看土区Gemini pro首年70/月也很划算啊](https://www.nodeseek.com/post-1174676-1) | NodeSeek |
+| 01-02 01:54 | [[收] 稳定线路机 小水管 10-30-50M 都可以](https://www.nodeseek.com/post-1174675-1) | NodeSeek |
+| 01-02 01:54 | [名称：择日飞升(2026) 4K更新至27集](https://t.me/yunpanxunlei/43615) | tg-yunpanxunlei |
+| 01-02 01:54 | [名称：择日飞升(2026) 4K更新至27集](https://t.me/shareAliyun/103258) | tg-sharealiyun |
+| 01-02 01:53 | [溢价600收个Evoxt 马来西亚老款500g 月付2.84年付都行](https://www.nodeseek.com/post-1174674-1) | NodeSeek |
+| 01-02 01:52 | [名称：[ToonsHub] 转生为胖恶女后不知为何 被最终BOSS王子大人迷恋 [更至01话]](https://t.me/shareAliyun/103257) | tg-sharealiyun |
+| 01-02 01:52 | [重置雷达 O G 都重置](https://www.nodeseek.com/post-1174673-1) | NodeSeek |
+| 01-02 01:52 | [名称：恶魔纹章 デモンズ・クレスト (2026) [1080P] [英日双语] [内封多国字幕] [更至10集]](https://t.me/yunpanxunlei/43614) | tg-yunpanxunlei |
+| 01-02 01:51 | [有感而发，这个“寒冬”要怎么过](https://www.nodeseek.com/post-1174672-1) | NodeSeek |
+| 01-02 01:50 | [剩余价值出云悠洛杉矶C.Std.T - Basic](https://www.nodeseek.com/post-1174671-1) | NodeSeek |
+| 01-02 01:50 | [6.3 免费蹬，还有很多 继续，带aff](https://www.nodeseek.com/post-1174670-1) | NodeSeek |
+| 01-02 01:49 | [之前有个探针有三网延迟测试的叫什么来着](https://www.nodeseek.com/post-1174669-1) | NodeSeek |
+| 01-02 01:49 | [名称：末世孤雄 (2027) [1080P] [年龄限制版] [内嵌繁中] [更至1集]](https://t.me/yunpanxunlei/43613) | tg-yunpanxunlei |
+| 01-02 01:48 | [（继续出）80出 ShanDun HK Standard China Route 500GB 3.2刀/月](https://www.nodeseek.com/post-1174668-1) | NodeSeek |
+| 01-02 01:48 | [GPT 又重置了](https://www.nodeseek.com/post-1174667-1) | NodeSeek |
+| 01-02 01:47 | [agent2api 挺好,可以导入多个免费api](https://www.nodeseek.com/post-1174666-1) | NodeSeek |
+| 01-02 01:45 | [$15 美区 GPT 卡闲置转让，50 出](https://www.nodeseek.com/post-1174665-1) | NodeSeek |
+| 01-02 01:44 | [Hostdzire lax电信可以直连么，tq看着还行呐](https://www.nodeseek.com/post-1174664-1) | NodeSeek |
+| 01-02 01:42 | [名称：择日飞升 (2026)动画 奇幻 4KHDR高码 更新27集](https://t.me/yunpanxunlei/43612) | tg-yunpanxunlei |
 | 01-02 01:01 | [名称：欲望的陷阱 A Trap Called Desire (2026)【更90集】【1080p】【内嵌简中】【剧情 复仇 /全惠媛】](https://t.me/yunpanxunlei/43611) | tg-yunpanxunlei |
 | 01-02 00:30 | [《漂流瓶》](https://t.me/YioveComplex/75945) | tg-yiove |
 | 01-02 00:30 | [《漂流瓶》](https://t.me/YioveComplex/75944) | tg-yiove |
@@ -51,13 +58,6 @@
 | 01-01 22:58 | [Bulb Boy（$0.89）](https://store.steampowered.com/app/390290) | CheapShark |
 | 01-01 22:58 | [Men of War: Assault Squad（$1.00）](https://store.steampowered.com/app/64000) | CheapShark |
 | 01-01 22:58 | [2064: Read Only Memories（$0.90）](https://store.steampowered.com/app/330820) | CheapShark |
-| 01-01 22:58 | [Two Skateboards Driving Simulator（$0.00）](https://www.cheapshark.com/redirect?dealID=8avSWkczJeITfrggMLttjsB3WogZrrUGHfD9SQq4S0A%3D) | CheapShark |
-| 01-01 22:58 | [Bury me, my Love（$0.47）](https://store.steampowered.com/app/808090) | CheapShark |
-| 01-01 22:58 | [Holy Potatoes! A Weapon Shop?!（$0.99）](https://store.steampowered.com/app/363600) | CheapShark |
-| 01-01 22:58 | [Bury me, my Love（$0.50）](https://store.steampowered.com/app/808090) | CheapShark |
-| 01-01 22:58 | [Shadowgrounds Survivor（$0.90）](https://store.steampowered.com/app/11200) | CheapShark |
-| 01-01 22:58 | [Yesterday（$0.72）](https://store.steampowered.com/app/205840) | CheapShark |
-| 01-01 22:58 | [Final Exam（$0.75）](https://store.steampowered.com/app/233190) | CheapShark |
 
 ## 源状态
 

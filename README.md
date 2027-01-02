@@ -1,6 +1,6 @@
 # 资源雷达 · 海外源镜像
 
-自动抓取时间：**2027-01-02 03:26Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
+自动抓取时间：**2027-01-02 03:54Z** ｜ 本文由 GitHub Actions 生成，每 20 分钟刷新一次。
 
 手机直接看这里就行；完整筛选、分类、收藏在云主机的「资源雷达」里（`127.0.0.1:8788`）。
 
@@ -8,6 +8,31 @@
 
 | 时间 | 条目 | 来源 |
 |---|---|---|
+| 01-02 03:51 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
+| 01-02 03:51 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
+| 01-02 03:51 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
+| 01-02 03:47 | [溢价收 shandun US Premium China Route 三网优化，30M无限流量](https://www.nodeseek.com/post-1174850-1) | NodeSeek |
+| 01-02 03:47 | [怎么在外面流程看家里NAS上的视频？](https://www.nodeseek.com/post-1174849-1) | NodeSeek |
+| 01-02 03:47 | [【收】20收懒猫云 HK-Lite Basic 八折款，移动快乐鸡](https://www.nodeseek.com/post-1174848-1) | NodeSeek |
+| 01-02 03:46 | [怎么升等级](https://www.nodeseek.com/post-1174847-1) | NodeSeek |
+| 01-02 03:46 | [这东西真的能防住Claude吗](https://www.nodeseek.com/post-1174846-1) | NodeSeek |
+| 01-02 03:46 | [shandun uk3刀对等换DE3刀](https://www.nodeseek.com/post-1174845-1) | NodeSeek |
+| 01-02 03:45 | [muse验证](https://www.nodeseek.com/post-1174844-1) | NodeSeek |
+| 01-02 03:42 | [isvoro de 9929 30 元改邮出，15 元/月](https://www.nodeseek.com/post-1174843-1) | NodeSeek |
+| 01-02 03:41 | [一觉睡醒天塌了，微软抽风cnm,间接损失1000块](https://www.nodeseek.com/post-1174841-1) | NodeSeek |
+| 01-02 03:41 | [出 Boil HKT 28U 独享1Gbps 打机版](https://www.nodeseek.com/post-1174840-1) | NodeSeek |
+| 01-02 03:41 | [美西ATT家宽 除了干某云 还有其他选择吗？](https://www.nodeseek.com/post-1174839-1) | NodeSeek |
+| 01-02 03:40 | [跑路EMBY服的服主是不是随时可以从头再来](https://www.nodeseek.com/post-1174838-1) | NodeSeek |
+| 01-02 03:40 | [DMIT HKG EB月付39.9刀款V6已经实现三网精品优化线路](https://www.nodeseek.com/post-1174837-1) | NodeSeek |
+| 01-02 03:40 | [grok两周试用怎么领](https://www.nodeseek.com/post-1174836-1) | NodeSeek |
+| 01-02 03:40 | [关于shlii上的小鸡哪些流量不限](https://www.nodeseek.com/post-1174835-1) | NodeSeek |
+| 01-02 03:39 | [DMIT居然有TYO EB吗？](https://www.nodeseek.com/post-1174834-1) | NodeSeek |
+| 01-02 03:39 | [国模最近没什么动静啊](https://www.nodeseek.com/post-1174833-1) | NodeSeek |
+| 01-02 03:39 | [移动快乐鸡目前有啥推荐的](https://www.nodeseek.com/post-1174832-1) | NodeSeek |
+| 01-02 03:38 | [求大佬们推荐推荐](https://www.nodeseek.com/post-1174830-1) | NodeSeek |
+| 01-02 03:38 | [【出】总价300骨折出OrangeVps  SG新加坡 2c6g 40GB](https://www.nodeseek.com/post-1174829-1) | NodeSeek |
+| 01-02 03:34 | [名称：凡人修仙传：慕兰之战(2026) 4K高码 更新至207集](https://t.me/yunpanxunlei/43629) | tg-yunpanxunlei |
+| 01-02 03:34 | [名称：凡人修仙传：慕兰之战(2026) 4K高码 更新至207集](https://t.me/shareAliyun/103262) | tg-sharealiyun |
 | 01-02 03:26 | [PAYDAY 3（$0.00）](https://store.steampowered.com/app/1272080) | CheapShark |
 | 01-02 03:26 | [Courier of the Dead（$0.00）](https://www.cheapshark.com/redirect?dealID=Okz1GxxPj6RxykhoDzTgY%2Bq%2Fm3%2B1lxYANYA%2FoxX9Zgg%3D) | CheapShark |
 | 01-02 03:26 | [Runaway: A Twist of Fate（$0.75）](https://store.steampowered.com/app/58560) | CheapShark |
@@ -33,31 +58,6 @@
 | 01-02 03:26 | [Final Exam（$0.75）](https://store.steampowered.com/app/233190) | CheapShark |
 | 01-02 03:26 | [Pinlody Midnight Gold（$0.00）](https://www.cheapshark.com/redirect?dealID=QabMy1%2BlvMq4S5CaCFewJAUzS82sNZBR1BaSq0tpAH4%3D) | CheapShark |
 | 01-02 03:26 | [Ground Control II: Operation Exodus（$0.80）](https://store.steampowered.com/app/254840) | CheapShark |
-| 01-02 03:26 | [Men of War: Assault Squad（$0.99）](https://store.steampowered.com/app/64000) | CheapShark |
-| 01-02 03:26 | [Yesterday（$0.75）](https://store.steampowered.com/app/205840) | CheapShark |
-| 01-02 03:26 | [X2: The Threat（$0.55）](https://store.steampowered.com/app/2800) | CheapShark |
-| 01-02 03:26 | [Hitman 2: Silent Assassin（$0.89）](https://store.steampowered.com/app/6850) | CheapShark |
-| 01-02 03:26 | [Shadowgrounds Survivor（$1.00）](https://store.steampowered.com/app/11200) | CheapShark |
-| 01-02 03:26 | [Bound By Flame（$0.84）](https://store.steampowered.com/app/243930) | CheapShark |
-| 01-02 03:26 | [Together After Dark（$0.00）](https://store.steampowered.com/app/2708790) | CheapShark |
-| 01-02 03:26 | [Silverfall（$0.72）](https://store.steampowered.com/app/4420) | CheapShark |
-| 01-02 03:26 | [Wondering Heart（$0.00）](https://www.cheapshark.com/redirect?dealID=FgI2tN0xeo9le0BSrNFtUxFArDMdd73lvsK%2BOBjmbTM%3D) | CheapShark |
-| 01-02 03:26 | [Beholder（$0.99）](https://store.steampowered.com/app/475550) | CheapShark |
-| 01-02 03:26 | [Silverfall（$0.75）](https://store.steampowered.com/app/4420) | CheapShark |
-| 01-02 03:26 | [Men of War: Assault Squad（$0.94）](https://store.steampowered.com/app/64000) | CheapShark |
-| 01-02 03:26 | [World Splitter（$0.74）](https://www.cheapshark.com/redirect?dealID=BzlFDWwk7I69fZUJ0ET%2FTrpFK3zAVDrrKTb1iuoaI%2Fs%3D) | CheapShark |
-| 01-02 03:26 | [Sniper Ghost Warrior 2（$1.00）](https://store.steampowered.com/app/34870) | CheapShark |
-| 01-02 03:26 | [Blackguards 2（$0.99）](https://store.steampowered.com/app/314830) | CheapShark |
-| 01-02 03:21 | [Train Simulator Classic](https://store.steampowered.com/app/24010/Train_Simulator_Classic/) | Steam 限免 |
-| 01-02 03:21 | [The Holiday Express](https://store.steampowered.com/app/222621/The_Holiday_Express/) | Steam 限免 |
-| 01-02 03:21 | [Train Sim World® 7: Metrolink Holiday Train Pack](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/) | Steam 限免 |
-| 01-02 03:16 | [联通王卡免流host 抖音](https://www.nodeseek.com/post-1174793-1) | NodeSeek |
-| 01-02 03:16 | [各位大佬的小鸡都是怎么全球互联的？](https://www.nodeseek.com/post-1174792-1) | NodeSeek |
-| 01-02 03:16 | [chatgpt mac端怎么添加多个账号？](https://www.nodeseek.com/post-1174791-1) | NodeSeek |
-| 01-02 03:15 | [infini 地址证明需要是免税州嘛](https://www.nodeseek.com/post-1174790-1) | NodeSeek |
-| 01-02 03:15 | [有没有港泰能直连的HK机器推荐？](https://www.nodeseek.com/post-1174789-1) | NodeSeek |
-| 01-02 03:13 | [[讨论]deepseek禁止继续七天前的对话了，我复习资料还在对话里呢，这么导出哇](https://www.nodeseek.com/post-1174788-1) | NodeSeek |
-| 01-02 03:12 | [收华东po0，各款都可以私信，根据款式议价](https://www.nodeseek.com/post-1174787-1) | NodeSeek |
 
 ## 源状态
 
